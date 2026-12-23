@@ -1,0 +1,624 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Microduck HD-1910 图解装配教程</title><meta name="description" content="用 15 个飞特 HD-1910 舵机一步步组装 Microduck 机器鸭：腿、躯干、脖子和头部。每个舵机都有编号，每根线、每颗螺丝都画出来。"><meta property="og:title" content="Microduck HD-1910 图解装配教程"><meta property="og:description" content="用 15 个飞特 HD-1910 舵机一步步组装 Microduck 机器鸭：腿、躯干、脖子和头部。每个舵机都有编号，每根线、每颗螺丝都画出来。"><meta property="og:type" content="article"><meta property="og:image" content="https://makebriker.github.io/microduck-assembly-guide/img/cover.webp"><link rel="canonical" href="https://makebriker.github.io/microduck-assembly-guide/zh.html"><link rel="alternate" hreflang="en" href="https://makebriker.github.io/microduck-assembly-guide/en.html"><link rel="alternate" hreflang="de" href="https://makebriker.github.io/microduck-assembly-guide/de.html"><link rel="alternate" hreflang="es" href="https://makebriker.github.io/microduck-assembly-guide/es.html"><link rel="alternate" hreflang="ja" href="https://makebriker.github.io/microduck-assembly-guide/ja.html"><link rel="alternate" hreflang="ru" href="https://makebriker.github.io/microduck-assembly-guide/ru.html"><link rel="alternate" hreflang="zh" href="https://makebriker.github.io/microduck-assembly-guide/zh.html"><style>body{max-width:1100px;margin:0 auto;padding:16px;font:16px/1.5 system-ui,"DejaVu Sans","Liberation Sans",sans-serif;color:#111;background:#fff}img{display:block;max-width:100%;height:auto;margin:8px auto}h1{line-height:1.2;margin-top:1.4em}h1:first-child{margin-top:0}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #bbb;padding:4px 8px;text-align:left;vertical-align:top}blockquote{border-left:4px solid #d11;margin:12px 0;padding:2px 12px;background:#fff6f5}a{color:#0645ad}code{background:#f1f3f5;padding:0 4px;border-radius:4px;overflow-wrap:anywhere}section{border-top:1px solid #ddd;margin-top:28px}
+@page{size:A4 landscape;margin:11mm}@media print{body{max-width:none;padding:0;font-size:12px;line-height:1.4}table{display:table;width:100%;overflow:visible}tr{break-inside:avoid}section{break-before:page;break-inside:avoid;border:0;margin:0}section h2{margin:0 0 4px;font-size:17px}section img{max-height:122mm;margin:0 auto}section ol,section p{margin:3px 0}h1{font-size:22px}h1[id]{break-before:page}h1[id]+p+section{break-before:auto}h2,h3{break-after:avoid}img{max-height:100mm}td,th{padding:2px 8px}img[alt="Microduck HD-1910"]{max-height:78mm}p:has(>img[alt^="10–14"]){float:left;width:54%}p:has(>img[alt^="10–14"])+p+table{width:44%;margin-left:56%;break-inside:avoid}p:has(>img[alt^="10–14"])+p{margin-left:56%}body>h2{clear:both}body>h2:nth-of-type(n+2):nth-of-type(-n+4){break-before:page}body>h2,body>p,body>ul{margin:6px 0}li{margin:0}section+h1{break-before:page}}
+:lang(ja) body,body:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP","Noto Sans CJK JP",IPAPGothic,sans-serif}:lang(zh) body,body:lang(zh){font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",zhlocal,sans-serif}
+@font-face{font-family:zhlocal;src:local("WenQuanYi Zen Hei");font-weight:400}
+</style></head><body><h1>Microduck HD-1910 图解装配教程</h1>
+<p>用 15 个飞特 HD-1910 舵机一步步组装 Microduck 机器鸭：腿、躯干、脖子和头部。每个舵机都有编号，每根线、每颗螺丝都画出来。</p>
+<p>语言: <a href="en.html">English</a> · <a href="de.html">Deutsch</a> · <a href="es.html">Español</a> · <a href="ja.html">日本語</a> · <a href="ru.html">Русский</a> · <strong>简体中文</strong></p>
+<p><a href="index.html#zh">可旋转的 3D 版本</a> · <a href="pdf/microduck-hd1910-zh.pdf">可打印 PDF</a></p>
+<blockquote>
+<p>机器翻译，尚未经母语者校对。如有疑问，以英文版为准。</p>
+</blockquote>
+<blockquote>
+<p><strong>我们还没有在实机上装过：UNVERIFIED（未验证）。</strong> 零件位置来自 3D 文件，装配顺序参考 kissqy 的 HD-1910 实机照片和 kryakva 的教程。走线、电路板和电池只是示意。</p>
+</blockquote>
+<p><img loading="lazy" src="img/cover.webp" alt="Microduck HD-1910"></p>
+<p><strong>黄色编号</strong> = 当前要装的舵机。<strong>白色编号</strong> = 已经装好的舵机。<strong>虚线编号</strong> = 被其他零件挡住的舵机。<strong>红色</strong> = 螺丝。<strong>洋红色</strong> = 线缆。<strong>◎</strong> = 轴承。<strong>⎯</strong> = 舵机线。<strong>✓</strong> = 完成后的样子。左右以鸭子自身为准。</p>
+<h2>目录</h2>
+<ul>
+<li><a href="#R"><strong>右腿</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
+<li><a href="#L"><strong>左腿</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
+<li><a href="#T"><strong>躯干和髋部</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
+<li><a href="#H"><strong>脖子和头部</strong></a>: <a href="#H1">H1</a> <a href="#H2">H2</a> <a href="#H3">H3</a> <a href="#H4">H4</a> <a href="#H5">H5</a> <a href="#H6">H6</a> <a href="#H7">H7</a> <a href="#H8">H8</a> <a href="#H9">H9</a> <a href="#H10">H10</a> <a href="#H11">H11</a> <a href="#H12">H12</a> <a href="#H13">H13</a></li>
+</ul>
+<h2>舵机编号</h2>
+<p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
+<p><strong>一次只接一个</strong>舵机写编号，贴上标签，装配前把它回到中位 <strong>2048</strong>。同一条线上有两个相同编号的舵机时，绝不要写编号。</p>
+<table>
+<thead>
+<tr>
+<th>舵机</th>
+<th>关节</th>
+<th>舵盘朝向</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>10</strong></td>
+<td>右髋，旋转</td>
+<td>向下</td>
+</tr>
+<tr>
+<td><strong>11</strong></td>
+<td>右髋，侧摆</td>
+<td>向前</td>
+</tr>
+<tr>
+<td><strong>12</strong></td>
+<td>右髋，前后</td>
+<td>朝鸭子中线</td>
+</tr>
+<tr>
+<td><strong>13</strong></td>
+<td>右膝</td>
+<td>朝鸭子中线</td>
+</tr>
+<tr>
+<td><strong>14</strong></td>
+<td>右踝</td>
+<td>朝外侧</td>
+</tr>
+<tr>
+<td><strong>20</strong></td>
+<td>左髋，旋转</td>
+<td>向下</td>
+</tr>
+<tr>
+<td><strong>21</strong></td>
+<td>左髋，侧摆</td>
+<td>向前</td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td>左髋，前后</td>
+<td>朝鸭子中线</td>
+</tr>
+<tr>
+<td><strong>23</strong></td>
+<td>左膝</td>
+<td>朝鸭子中线</td>
+</tr>
+<tr>
+<td><strong>24</strong></td>
+<td>左踝</td>
+<td>朝外侧</td>
+</tr>
+<tr>
+<td><strong>30</strong></td>
+<td>脖子，前后</td>
+<td>向左</td>
+</tr>
+<tr>
+<td><strong>31</strong></td>
+<td>头部，点头</td>
+<td>向左</td>
+</tr>
+<tr>
+<td><strong>32</strong></td>
+<td>头部，转头</td>
+<td>向下</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>头部，侧倾</td>
+<td>向前</td>
+</tr>
+<tr>
+<td><strong>34</strong></td>
+<td>嘴</td>
+<td>向左</td>
+</tr>
+</tbody></table>
+<h2>接线</h2>
+<p><img loading="lazy" src="img/wiring.webp" alt="HUB → 10–14, 20–24, 30–34 → HAT"></p>
+<ul>
+<li>HUB 分出三条链：<strong>10 → 11 → 12 → 13 → 14</strong>、<strong>20 → 21 → 22 → 23 → 24</strong>，以及 <strong>30 → 31 → 32 → 33 → 34 → HAT</strong>。</li>
+<li>舵机上的两个插座完全相同，任意一个都可以当“输入”。</li>
+<li>HD-1910 引脚：<strong>1 信号，2 V，3 地</strong>。XL330 的顺序相反，所以 XL330 的线或转接头没有用万用表量过就不要用。</li>
+<li><strong>舵机 34 → HAT 需要交叉线</strong>（2.0 mm 插头转 2.5 mm 插头，1 脚和 3 脚对调）。第一次上电前先用万用表量。</li>
+<li>腿部电流从 HUB 直接到腿，绝不经过 HAT（最大 3 A）。</li>
+<li>在电池和 HUB 之间装一个 5 A 保险丝和一个开关。</li>
+<li>只在<strong>断电</strong>时插拔。HD-1910 的电压绝不能超过 <strong>8.4 V</strong>；充满的电池正好在这个上限。桌面调试请用 7.4 V 并限流。</li>
+</ul>
+<h2>开始之前</h2>
+<ul>
+<li>15 个舵机都已写好编号、贴好标签，并停在 2048。之后舵盘没有再动过。</li>
+<li>最后一步之前保持断电，电池不装入。</li>
+<li>后盘：舵机 <strong>30 和 31 的背面需要从动盘</strong>，因为有螺丝要拧进去。kryakva 把其他舵机的后盘拆掉。在我们的零件上 <strong>UNVERIFIED</strong>。</li>
+<li>用万用表量每根舵机线：只有 1–1、2–2、3–3 相通，其他都不通。所有导线都是黑色的，而且有些线是按“反向”出售的。</li>
+</ul>
+<p><strong>根据步骤统计.</strong> 螺丝: 11 × M2.5×6, 6 × M2×4, 102 × M2×5, 9 × M2×6, 4 × ⌀2.3–2.5 ?. 轴承: 3 × 10×15×3, 11 × 16×22×4. BOM 里没有 M2×4，需要另外购买。</p>
+<h2>螺丝长度很重要</h2>
+<p>舵盘只有 <strong>2.5 mm</strong> 厚，后面 0.5 mm 就是舵机外壳。螺丝太长会顶到外壳，<strong>卡死或损坏舵机</strong>。这些尺寸是根据飞特的 3D 模型和我们的打印件算出来的，没有一个在实物上试过（<strong>UNVERIFIED</strong>）。</p>
+<table>
+<thead>
+<tr>
+<th>位置</th>
+<th>步骤</th>
+<th>螺丝头下的塑料厚度</th>
+<th>拧入 / 可用深度</th>
+<th>使用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>拧入舵盘</td>
+<td>R2, R3, R6, T8, T10, H2, H5</td>
+<td>2.6–3.0 mm</td>
+<td>2.0–2.4 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>穿过较厚塑料，拧入舵盘或后盘</td>
+<td>H3, H11</td>
+<td>3.3–3.4 mm</td>
+<td>1.6–1.7 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>嘴装到舵盘上</td>
+<td>H8</td>
+<td>3.7–4.2 mm</td>
+<td>1.8–2.3 / 2.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>拧入舵机外壳</td>
+<td>R1, R4, T3, T7, H1, H4</td>
+<td>1.8–2.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>前板</td>
+<td>T9</td>
+<td>1.5 mm</td>
+<td>3.5 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>躯干底板和髋支架背面</td>
+<td>T1, T9</td>
+<td>0.8–1.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×4</strong></td>
+</tr>
+<tr>
+<td>躯干底板 + 电池架凸耳</td>
+<td>T3</td>
+<td>3.4 mm</td>
+<td>2.6 / 3.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>踝部装入脚</td>
+<td>R5</td>
+<td>1.5 mm</td>
+<td>4.5 / 12 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>塑料对塑料</td>
+<td>T6</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>塑料对塑料</td>
+<td>T7</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>塑料对塑料</td>
+<td>H7, H9, H12</td>
+<td>1.6–2.4 mm</td>
+<td>–</td>
+<td><strong>M2.5×6</strong></td>
+</tr>
+<tr>
+<td>大腿盖，舵机背面中心</td>
+<td>T11</td>
+<td>1.5 mm</td>
+<td>– / 4.1 mm</td>
+<td><strong>⌀2.3–2.5 ?</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>先用手试一颗螺丝。</strong> 如果螺丝头还没贴到面就变紧，退出来换短一点的。每装好一个舵盘连接，都用手转一下关节：手感必须和之前一样。</li>
+<li>塑料较厚的地方，M2×5 只能咬住 1.6 mm，M2×6 会拧入 2.6–2.7 mm。这已经穿过舵盘，但刚好还没碰到外壳。只有 M2×5 固定不住时才用它，而且要先用手试。</li>
+<li>BOM 里只有自攻螺丝。舵盘孔是 1.6 mm，这是 M2 <strong>机牙</strong>螺纹的常见底孔。先看一眼舵盘孔：如果有螺纹，就用机牙螺丝。</li>
+</ul>
+<h1 id="R">右腿</h1>
+<p>在桌面上组装，先不接躯干。</p>
+<section id="R1"><h2>R1. 舵机 12 和 13 装到大腿板</h2>
+<p><img loading="lazy" src="img/R1.webp" alt="R1"></p>
+<ol>
+<li>把舵机 <strong>12</strong> 和舵机 <strong>13</strong> 并排放好，舵盘朝同一方向。12 平躺，13 尾部朝上竖放。</li>
+<li>把 <code>upper_leg_rigidity_plate</code> 盖到两个舵盘上。每个舵盘都在各自圆环的正中。</li>
+<li>每个舵机两颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两个舵盘转动时都不碰到板子。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="R2"><h2>R2. 髋支架装到舵机 12</h2>
+<p><img loading="lazy" src="img/R2.webp" alt="R2"></p>
+<ol>
+<li>把 16×22×4 轴承压到 <code>hip_l</code> 的圆台肩上。</li>
+<li>舵机 12 在 2048：按图把 <code>hip_l</code> 装到舵盘上。第二个圆面朝鸭子前方。</li>
+<li>四颗螺丝，对角交替拧紧。轴承最后落在板子的圆环里。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 支架平贴在舵盘上，并能自由摆动。</p>
+<p>⚠ <strong>注意:</strong> 两条腿用的文件都叫 <code>hip_l</code>：它们是同一个零件，并不是左侧件。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="R3"><h2>R3. 小腿装到舵机 13</h2>
+<p><img loading="lazy" src="img/R3.webp" alt="R3"></p>
+<ol>
+<li>把 16×22×4 轴承压到 <code>leg</code> 的圆台肩上。</li>
+<li>舵机 13 在 2048：让小腿<strong>竖直向下</strong>。</li>
+<li>四个孔排成 X 形，不是 + 形。舵盘有 8 个孔，所以<strong>不用转动舵盘</strong>就能对上。四颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 在 2048 时膝盖是直的。</p>
+<p>⚠ <strong>注意:</strong> 如果孔对不上，请停下。不要为了凑孔去转舵盘或舵机。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="R4"><h2>R4. 舵机 14 装到小腿</h2>
+<p><img loading="lazy" src="img/R4.webp" alt="R4"></p>
+<ol>
+<li>舵机 <strong>14</strong> 装在小腿的<strong>内侧</strong>，舵盘<strong>朝外</strong>，背离小腿。</li>
+<li>它的背面中心对准小腿下端的圆轴。</li>
+<li>两颗螺丝穿过小腿拧入舵机。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 舵机 14 的两个插座都还够得着。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="R5"><h2>R5. 脚</h2>
+<p><img loading="lazy" src="img/R5.webp" alt="R5"></p>
+<ol>
+<li>把小的 10×15×3 轴承从里面压入 <code>ankle_right</code> 的<strong>内侧</strong>壁。</li>
+<li>把 <code>ankle_right</code> 放进 <code>foot_right</code>。从上面拧一颗 M2×6 螺丝。</li>
+<li>把软的 <code>sole_right</code> 套到底部。</li>
+</ol>
+<p>⚠ <strong>注意:</strong> 我们的 <code>ankle_right</code> 是一个整体的 U 形件。kissqy 的版本分成两件，所以照片看起来不一样。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="R6"><h2>R6. 脚装到舵机 14</h2>
+<p><img loading="lazy" src="img/R6.webp" alt="R6"></p>
+<ol>
+<li>把脚从下方送上来。小腿的圆轴插入小轴承，舵盘位于有四个孔的壁后面。</li>
+<li>舵机 14 在 2048：让脚底保持水平。</li>
+<li>从外侧拧四颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 脚能自由地前后摆动，在 2048 时脚底水平。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="R7"><h2>R7. 线缆 12 → 13 → 14</h2>
+<p><img loading="lazy" src="img/R7.webp" alt="R7"></p>
+<ol>
+<li>一根线从 12 <strong>下方</strong>的插座接到 13 <strong>前方</strong>的插座。</li>
+<li>一根线从 13 <strong>后方</strong>的插座接到 14 <strong>后方</strong>的插座。</li>
+<li>12 <strong>上方</strong>的插座留给步骤 T10。14 的另一个插座空着：它是这条链的末端。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 把膝和踝向两个方向都弯到底。线不会绷紧，也不会被夹住。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="L">左腿</h1>
+<p>右腿的镜像：用舵机 20–24 代替 10–14。</p>
+<section id="L1"><h2>L1. 舵机 22 和 23 装到大腿板</h2>
+<p><img loading="lazy" src="img/L1.webp" alt="L1"></p>
+<ol>
+<li>把舵机 <strong>22</strong> 和舵机 <strong>23</strong> 并排放好，舵盘朝同一方向。22 平躺，23 尾部朝上竖放。</li>
+<li>把 <code>upper_leg_rigidity_plate</code> 盖到两个舵盘上。每个舵盘都在各自圆环的正中。</li>
+<li>每个舵机两颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两个舵盘转动时都不碰到板子。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="L2"><h2>L2. 髋支架装到舵机 22</h2>
+<p><img loading="lazy" src="img/L2.webp" alt="L2"></p>
+<ol>
+<li>把 16×22×4 轴承压到 <code>hip_l</code> 的圆台肩上。</li>
+<li>舵机 22 在 2048：按图把 <code>hip_l</code> 装到舵盘上。第二个圆面朝鸭子前方。</li>
+<li>四颗螺丝，对角交替拧紧。轴承最后落在板子的圆环里。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 支架平贴在舵盘上，并能自由摆动。</p>
+<p>⚠ <strong>注意:</strong> 两条腿用的文件都叫 <code>hip_l</code>：它们是同一个零件，并不是左侧件。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="L3"><h2>L3. 小腿装到舵机 23</h2>
+<p><img loading="lazy" src="img/L3.webp" alt="L3"></p>
+<ol>
+<li>把 16×22×4 轴承压到 <code>leg</code> 的圆台肩上。</li>
+<li>舵机 23 在 2048：让小腿<strong>竖直向下</strong>。</li>
+<li>四个孔排成 X 形，不是 + 形。舵盘有 8 个孔，所以<strong>不用转动舵盘</strong>就能对上。四颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 在 2048 时膝盖是直的。</p>
+<p>⚠ <strong>注意:</strong> 如果孔对不上，请停下。不要为了凑孔去转舵盘或舵机。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="L4"><h2>L4. 舵机 24 装到小腿</h2>
+<p><img loading="lazy" src="img/L4.webp" alt="L4"></p>
+<ol>
+<li>舵机 <strong>24</strong> 装在小腿的<strong>内侧</strong>，舵盘<strong>朝外</strong>，背离小腿。</li>
+<li>它的背面中心对准小腿下端的圆轴。</li>
+<li>两颗螺丝穿过小腿拧入舵机。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 舵机 24 的两个插座都还够得着。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="L5"><h2>L5. 脚</h2>
+<p><img loading="lazy" src="img/L5.webp" alt="L5"></p>
+<ol>
+<li>把小的 10×15×3 轴承从里面压入 <code>ankle_left</code> 的<strong>内侧</strong>壁。</li>
+<li>把 <code>ankle_left</code> 放进 <code>foot_left</code>。从上面拧一颗 M2×6 螺丝。</li>
+<li>把软的 <code>sole_left</code> 套到底部。</li>
+</ol>
+<p>⚠ <strong>注意:</strong> 我们的 <code>ankle_left</code> 是一个整体的 U 形件。kissqy 的版本分成两件，所以照片看起来不一样。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="L6"><h2>L6. 脚装到舵机 24</h2>
+<p><img loading="lazy" src="img/L6.webp" alt="L6"></p>
+<ol>
+<li>把脚从下方送上来。小腿的圆轴插入小轴承，舵盘位于有四个孔的壁后面。</li>
+<li>舵机 24 在 2048：让脚底保持水平。</li>
+<li>从外侧拧四颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 脚能自由地前后摆动，在 2048 时脚底水平。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="L7"><h2>L7. 线缆 22 → 23 → 24</h2>
+<p><img loading="lazy" src="img/L7.webp" alt="L7"></p>
+<ol>
+<li>一根线从 22 <strong>下方</strong>的插座接到 23 <strong>前方</strong>的插座。</li>
+<li>一根线从 23 <strong>后方</strong>的插座接到 24 <strong>后方</strong>的插座。</li>
+<li>22 <strong>上方</strong>的插座留给步骤 T10。24 的另一个插座空着：它是这条链的末端。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 把膝和踝向两个方向都弯到底。线不会绷紧，也不会被夹住。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="T">躯干和髋部</h1>
+<p>先插好舵机线，再装会挡住插座的零件。本章最后装上双腿。</p>
+<section id="T1"><h2>T1. 舵机 10 和 20 装到躯干底板</h2>
+<p><img loading="lazy" src="img/T1.webp" alt="T1"></p>
+<ol>
+<li>把舵机 <strong>10</strong> 放进 <code>trunk_base</code> 的右侧开口，舵机 <strong>20</strong> 放进左侧开口，<strong>舵盘朝下</strong>穿过孔。前缘由小定位销定位。</li>
+<li>每个舵机从下方拧一颗 M2×4 螺丝到<strong>外侧</strong>后孔。</li>
+<li>两个<strong>内侧</strong>后孔先空着：步骤 T3 会用到。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 右是指鸭子自身的右侧。舵机在底板上方，舵盘在下方。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-01-studio.webp">torso-01</a></p>
+</section><section id="T2"><h2>T2. 腿部线缆穿过槽口</h2>
+<p><img loading="lazy" src="img/T2.webp" alt="T2"></p>
+<ol>
+<li>在舵机 10 的<strong>内侧</strong>插座插一根线，在舵机 20 的内侧插座也插一根。</li>
+<li>两根线都向下穿过底板上的槽口。分别标上 <strong>11</strong> 和 <strong>21</strong>。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两根线都垂在底板下方，不碰舵盘。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-02-studio.webp">torso-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-03-studio.webp">torso-03</a></p>
+</section><section id="T3"><h2>T3. 电池架</h2>
+<p><img loading="lazy" src="img/T3.webp" alt="T3"></p>
+<ol>
+<li>把 <code>power_support</code> 从后方装上。下凸耳在底板下面，上凸耳压在舵机上面。</li>
+<li>从下方拧两颗 M2×6 螺丝，穿过底板和凸耳。</li>
+<li>从上方拧两颗 M2×5 螺丝到舵机里。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 电池架是直的，腿部线缆没有被凸耳夹住。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a></p>
+</section><section id="T4"><h2>T4. HUB 及其线缆</h2>
+<p><img loading="lazy" src="img/T4.webp" alt="T4"></p>
+<ol>
+<li>把 HUB 横放在舵机 10 和 20 上。</li>
+<li>从 HUB 各接一根线到 10 和 20 的<strong>外侧</strong>插座。</li>
+<li>第三根线向上通往脖子。标上 <strong>30</strong>。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 合上任何零件之前先量 HUB：V 和 G 之间没有短路，引脚顺序与舵机一致。</p>
+<p>⚠ <strong>注意:</strong> 图中的 HUB 只是示意。kissqy 用螺丝把 HUB 固定在自己的支架上；我们的 HUB 套件在这里怎么固定仍是 <strong>UNVERIFIED</strong>。焊接面不能碰到金属。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp">torso-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp">torso-05</a></p>
+</section><section id="T5"><h2>T5. 姿态传感器（IMU）</h2>
+<p><img loading="lazy" src="img/T5.webp" alt="T5"></p>
+<ol>
+<li>把 BNO085 板平贴固定在电池架正面，紧靠躯干底板下方。它必须完全不能晃动。</li>
+<li>先焊好或插好它的四芯线：3V3、GND、SDA、SCL。</li>
+<li>这根线沿着脖子线，向上穿过底板的槽口，最后接到头部的 HAT。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 板子固定牢靠、方正。记下板上箭头的朝向：软件需要用到。</p>
+<p>⚠ <strong>注意:</strong> 电池架上有四个小孔，间距 21.2 × 25.7 mm。我们的两孔板能不能装上仍是 <strong>UNVERIFIED</strong>。如果用总线 IMU（编号 200），则插到 HUB 上。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp">torso-06</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp">torso-08</a></p>
+</section><section id="T6"><h2>T6. 电池取电板</h2>
+<p><img loading="lazy" src="img/T6.webp" alt="T6"></p>
+<ol>
+<li>把香蕉取电板插入电池架顶部的槽里，两根金色插针朝向电池仓内。</li>
+<li>用 <code>banana_pcb_locker</code> 和两颗 M2×5 螺丝锁住。</li>
+<li>把红黑线接到 HUB：+ 接 V，− 接 G。保险丝和开关就装在这对线上。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 用万用表量：+ 通到 V，− 通到 G，两者之间不相通。</p>
+<p>⚠ <strong>注意:</strong> 以丝印和万用表为准，不要看线的颜色。电池先不要装。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-11-studio.webp">torso-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-rear-white.jpg">banana-battery-rear-white</a></p>
+</section><section id="T7"><h2>T7. 身体外壳</h2>
+<p><img loading="lazy" src="img/T7.webp" alt="T7"></p>
+<ol>
+<li>先合上 <code>left_shell</code>，再合上 <code>right_shell</code>。脖子线和 IMU 线从顶部引出。</li>
+<li>每片外壳从上方拧一颗 M2×5，拧入舵机 10 和 20 的后部。</li>
+<li>背面一颗 M2×6 把两片外壳连在一起。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两根金色插针伸进电池仓，不碰外壳。没有线被夹住，电池通道畅通。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-12-studio.webp">torso-12</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-13-studio.webp">torso-13</a></p>
+</section><section id="T8"><h2>T8. 髋支架</h2>
+<p><img loading="lazy" src="img/T8.webp" alt="T8"></p>
+<ol>
+<li>把 16×22×4 轴承压到每个 <code>yaw2roll</code> 的圆台肩上。</li>
+<li>舵机 10 和 20 在 2048：把支架装到舵盘上，开口朝<strong>前</strong>。让线 11 和 21 从支架旁边绕过。</li>
+<li>每个支架从下方拧四颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两个支架都能自由转动。</p>
+<p>⚠ <strong>注意:</strong> 要在装舵机 11 和 21 之前完成：它们会挡住这些螺丝。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-14-studio.webp">torso-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-15-studio.webp">torso-15</a></p>
+</section><section id="T9"><h2>T9. 舵机 11 和 21</h2>
+<p><img loading="lazy" src="img/T9.webp" alt="T9"></p>
+<ol>
+<li>把舵机 <strong>11</strong> 滑入右支架，<strong>21</strong> 滑入左支架，<strong>舵盘朝前</strong>，尾部朝下。</li>
+<li>每个舵机从<strong>背面</strong>拧两颗 M2×4 螺丝。</li>
+<li>前板 <code>bearing_roll</code>：上面两颗 M2×5 拧入支架，下面两颗拧入舵机。然后把 16×22×4 轴承压到它的圆环上。</li>
+<li>把预留的线插入 11 和 21 的<strong>外侧</strong>插座。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两侧髋部左右摆动时都不会扯到线。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-16-studio.webp">torso-16</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-17-studio.webp">torso-17</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-18-studio.webp">torso-18</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-19-studio.webp">torso-19</a></p>
+</section><section id="T10"><h2>T10. 装上双腿</h2>
+<p><img loading="lazy" src="img/T10.webp" alt="T10"></p>
+<ol>
+<li>舵机 11、12、21 和 22 在 2048：让每条腿竖直向下。</li>
+<li>把 <code>hip_l</code> 装到 11（右腿）或 21（左腿）的舵盘上。每侧从<strong>前面</strong>拧四颗螺丝。</li>
+<li>一根线从 11 的<strong>内侧</strong>插座越过腿的上方，接到 12 <strong>上方</strong>的插座。21 到 22 同样处理。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 让每条腿向外、向内、向前、向后摆动。线始终不会绷紧。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-14-studio.webp">leg-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-15-studio.webp">leg-15</a></p>
+</section><section id="T11"><h2>T11. 大腿盖</h2>
+<p><img loading="lazy" src="img/T11.webp" alt="T11"></p>
+<ol>
+<li>先检查所有腿部线缆：盖子会遮住 12 和 22 的插座。</li>
+<li>从外侧装上 <code>right_upper_leg</code> 和 <code>left_upper_leg</code>。</li>
+<li>在舵机 12、13、22 和 23 的背面中心各拧一颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 再把髋和膝弯到底检查一次。</p>
+<p>⚠ <strong>注意:</strong> 这颗螺丝的尺寸是 <strong>UNVERIFIED</strong>。孔深只有约 4.1 mm，M2.5×6 看起来长了 0.4 mm。kryakva 在自己的盖子上用 M2.3×4。不要硬拧。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-16-studio.webp">leg-16</a></p>
+</section><h1 id="H">脖子和头部</h1>
+<p>脖子和头部在桌面上装好，再整体装到躯干上。</p>
+<section id="H1"><h2>H1. 脖子：舵机 30 和 31</h2>
+<p><img loading="lazy" src="img/H1.webp" alt="H1"></p>
+<ol>
+<li>舵机 <strong>30</strong> 在下，尾部朝上；舵机 <strong>31</strong> 在上，尾部朝下；两个舵盘都朝<strong>左</strong>。</li>
+<li>两侧各一块 <code>neck</code> 板，每块四颗 M2×5 螺丝。</li>
+<li>一根短线连接 30 和 31。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两个舵机都保留后盘。两个舵盘和两个后盘都能自由转动。</p>
+</section><section id="H2"><h2>H2. 脖子叉架装到舵机 32</h2>
+<p><img loading="lazy" src="img/H2.webp" alt="H2"></p>
+<ol>
+<li>舵机 <strong>32</strong>：舵盘朝<strong>下</strong>，尾部朝鸭子右侧。</li>
+<li>从下方装上 16×22×4 轴承和 <code>neck_pitch</code>。舵机 32 在 2048：叉口朝下，左右各一臂。</li>
+<li>从下方在两臂之间拧四颗螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 叉架能自由转动。</p>
+<p>⚠ <strong>注意:</strong> 原版机器人用舵机 32 上的一块附加板（<code>yaw_bearing_surface</code>）固定这个轴承。我们的打印件里没有这块板，所以轴承靠什么固定仍是 <strong>UNVERIFIED</strong>。这一步要在装脖子之前做：脖子会挡住螺丝。</p>
+</section><section id="H3"><h2>H3. 头部支架装到舵机 33</h2>
+<p><img loading="lazy" src="img/H3.webp" alt="H3"></p>
+<ol>
+<li>舵机 <strong>33</strong>：舵盘朝<strong>前</strong>，尾部朝鸭子右侧。</li>
+<li>先把第一个 16×22×4 轴承套到舵盘一侧，再把 <code>yaw_roll_motion</code> 装到舵盘上。舵机 33 在 2048：支架保持水平。</li>
+<li>从前面拧四颗螺丝，然后把第二个轴承压到前轴上。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 支架在两个轴承里都能自由转动。</p>
+<p>⚠ <strong>注意:</strong> 要在装舵机 32 之前完成：它会挡住这些螺丝。</p>
+</section><section id="H4"><h2>H4. 舵机 32 装入头部支架</h2>
+<p><img loading="lazy" src="img/H4.webp" alt="H4"></p>
+<ol>
+<li>把舵机 <strong>32</strong> 连同叉架向上推入 <code>yaw_roll_motion</code>。</li>
+<li>从上方拧四颗螺丝。</li>
+<li>一根线连接 32 和 33。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 用手转动 32 和 33。线的余量对两个动作都够。</p>
+</section><section id="H5"><h2>H5. 脖子装入叉架</h2>
+<p><img loading="lazy" src="img/H5.webp" alt="H5"></p>
+<ol>
+<li>把脖子顶部向上推入 <code>neck_pitch</code> 的两臂之间。舵机 31 在 2048：脖子与叉架成一直线。</li>
+<li>从左侧拧四颗螺丝到 31 的舵盘，从右侧拧四颗到它的后盘。</li>
+<li>一根线连接 31 和 32。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 让头部支架点头和转动。线不能卡在叉架里。</p>
+</section><section id="H6"><h2>H6. 装入头部下壳</h2>
+<p><img loading="lazy" src="img/H6.webp" alt="H6"></p>
+<ol>
+<li>把 10×15×3 轴承压入 <code>bottom_head_shell</code> 在鸭子<strong>右侧</strong>的侧壁。</li>
+<li>把脖子从开口放下去。前后两个侧倾轴承落入半圆形座里。</li>
+<li>把舵机 <strong>34</strong> 放进左侧的托座，舵盘朝<strong>左</strong>。</li>
+<li>一根线连接 33 和 34。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 两个侧倾轴承都完全落座。头部能自由侧倾。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/head-lower-shell-studio.webp">head-lower-shell</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-bearing-studio.webp">beak-bearing</a></p>
+</section><section id="H7"><h2>H7. 舵机压架</h2>
+<p><img loading="lazy" src="img/H7.webp" alt="H7"></p>
+<ol>
+<li>把 <code>motor_support</code> 盖在舵机 33、34 和轴承上。</li>
+<li>从上方拧四颗 M2.5×6 螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 舵机 34 不能动，头部仍能自由侧倾。如果发卡，松开螺丝，重新放好轴承。</p>
+</section><section id="H8"><h2>H8. 嘴</h2>
+<p><img loading="lazy" src="img/H8.webp" alt="H8"></p>
+<ol>
+<li>用双面胶把软的 <code>jaw_soft</code> 贴到 <code>jaw</code> 上。</li>
+<li>把嘴从下方装上。它的销轴插入右侧的小轴承，四个孔对准左侧 34 的舵盘。</li>
+<li>舵机 34 在 2048：嘴是闭合的。从左侧拧四颗 M2×6 螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 嘴开合时没有摩擦。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-installed-studio.webp">beak-installed</a></p>
+</section><section id="H9"><h2>H9. 脸部：眼睛、传感器、主控</h2>
+<p><img loading="lazy" src="img/H9.webp" alt="H9"></p>
+<ol>
+<li>把眼睛零件 <code>noenoeil</code> 用胶水或胶带固定到 <code>face_part</code>。</li>
+<li>先装 ToF 测距传感器，再装摄像头。</li>
+<li>把摄像头排线插入 ZERO 3W，然后用四颗 M2.5×6 固定 ZERO。</li>
+<li>把 HAT 插到 ZERO 的排针上，再把 ToF 的四根线插到 HAT。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 排线插正并锁好，没有金属碰到 ZERO 的背面。</p>
+<p>⚠ <strong>注意:</strong> 对照你的 HAT 和传感器上的丝印核对插头顺序。通用四芯线的颜色没有统一标准。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/01-tof-mount.jpg">01-tof-mount</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/02-camera-ribbon.jpg">02-camera-ribbon</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/03-zero-clearance.jpg">03-zero-clearance</a></p>
+</section><section id="H10"><h2>H10. 脸部和喇叭装入头部</h2>
+<p><img loading="lazy" src="img/H10.webp" alt="H10"></p>
+<ol>
+<li>把装好的脸部放进下壳前端。不要用螺丝固定：两片头壳会夹住它。</li>
+<li>把喇叭平放固定在舵机压架后方、舵机 33 上方，并插到 HAT。</li>
+<li>用<strong>交叉线</strong>从 34 的空插座接到 HAT。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 再量一次交叉线：电池电压只能出现在中间那个引脚。</p>
+<p>⚠ <strong>注意:</strong> 喇叭的黑线<strong>不是</strong>地线。绝不要把它接到 G。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/04-hat-wiring.jpg">04-hat-wiring</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/05-head-overview.jpg">05-head-overview</a></p>
+</section><section id="H11"><h2>H11. 头部装到躯干</h2>
+<p><img loading="lazy" src="img/H11.webp" alt="H11"></p>
+<ol>
+<li>把脖子放到身体外壳的两个耳片之间。舵机 30 在 2048：脖子的角度如图。</li>
+<li>从左侧拧四颗螺丝到 30 的舵盘，从右侧拧四颗到它的后盘。</li>
+<li>把预留的 HUB 线插入 30 的空插座。</li>
+<li>把 IMU 线沿脖子向上引到 HAT。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 让脖子和头部走完整个行程。两根线都不会绷紧。每个关节都留一个松弛的线圈。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg">05-head-neck</a></p>
+</section><section id="H12"><h2>H12. 合上头部</h2>
+<p><img loading="lazy" src="img/H12.webp" alt="H12"></p>
+<ol>
+<li>用双面胶把 <code>soft_mouth_top</code> 贴到前缘下方。</li>
+<li>盖上 <code>top_head_shell</code>，它会夹住脸部。</li>
+<li>从下方拧三颗 M2.5×6 螺丝。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 没有线被夹住。嘴、点头、转头和侧倾仍能自由活动。</p>
+</section><section id="H13"><h2>H13. 装电池并首次上电</h2>
+<p><img loading="lazy" src="img/H13.webp" alt="H13"></p>
+<ol>
+<li>把鸭子放在<strong>支架</strong>上，双脚悬空，开关关闭。</li>
+<li>量电池电压：绝不能超过 <strong>8.4 V</strong>。</li>
+<li>把 NP-F550 从下方向上滑入，直到两根金色插针插进它的触点。</li>
+<li>打开开关，<strong>先测试急停</strong>。之后才能校准和运动。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 没有任何部件发热，Studio 列出全部 15 个舵机。</p>
+<p>⚠ <strong>注意:</strong> 有异味、发热或舵机卡住：立即关掉开关并取出电池。</p>
+<p>实物照片（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-front-white.jpg">banana-battery-front-white</a></p>
+</section><h1>其他现成教程</h1>
+<table>
+<thead>
+<tr>
+<th>教程</th>
+<th>内容</th>
+<th>注意差别</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/kissqy/Microduck-kissqy">kissqy/Microduck-kissqy</a></td>
+<td>HD-1910 实机装配照片最好的一份</td>
+<td>使用自己的打印件，部分与我们的不同</td>
+</tr>
+<tr>
+<td><a href="https://github.com/axsystemshq/kryakva">axsystemshq/kryakva</a></td>
+<td>HD-1910 交互式 3D 教程，英文和俄文</td>
+<td>零件重新设计过：螺丝长度不适用于我们的零件</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lsk0522/microduck">lsk0522/microduck</a></td>
+<td>35 页韩文 PDF，附螺丝表</td>
+<td>针对原版 XL330 零件</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fanhao375/microduck-replica-cad">fanhao375/microduck-replica-cad</a></td>
+<td>我们打印件的来源，附 21 页说明书</td>
+<td>展示零件视图，而不是步骤</td>
+</tr>
+</tbody></table>
+<h1>致谢与许可</h1>
+<p><strong>CC BY-NC-SA 4.0</strong>：注明出处并采用相同许可即可分享和修改，<strong>禁止商业用途</strong>。完整来源列表见 <a href="LICENSE.html">LICENSE.md</a>。非官方项目：与 Pollen Robotics 或飞特没有关联。</p>
+</body></html>

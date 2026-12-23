@@ -1,0 +1,624 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Microduck HD-1910: Bauanleitung in Bildern</title><meta name="description" content="Der Roboter Microduck mit 15 Feetech-Servos HD-1910, Schritt für Schritt: Beine, Rumpf, Hals und Kopf. Jedes Servo ist nummeriert, jedes Kabel und jede Schraube ist zu sehen."><meta property="og:title" content="Microduck HD-1910: Bauanleitung in Bildern"><meta property="og:description" content="Der Roboter Microduck mit 15 Feetech-Servos HD-1910, Schritt für Schritt: Beine, Rumpf, Hals und Kopf. Jedes Servo ist nummeriert, jedes Kabel und jede Schraube ist zu sehen."><meta property="og:type" content="article"><meta property="og:image" content="https://makebriker.github.io/microduck-assembly-guide/img/cover.webp"><link rel="canonical" href="https://makebriker.github.io/microduck-assembly-guide/de.html"><link rel="alternate" hreflang="en" href="https://makebriker.github.io/microduck-assembly-guide/en.html"><link rel="alternate" hreflang="de" href="https://makebriker.github.io/microduck-assembly-guide/de.html"><link rel="alternate" hreflang="es" href="https://makebriker.github.io/microduck-assembly-guide/es.html"><link rel="alternate" hreflang="ja" href="https://makebriker.github.io/microduck-assembly-guide/ja.html"><link rel="alternate" hreflang="ru" href="https://makebriker.github.io/microduck-assembly-guide/ru.html"><link rel="alternate" hreflang="zh" href="https://makebriker.github.io/microduck-assembly-guide/zh.html"><style>body{max-width:1100px;margin:0 auto;padding:16px;font:16px/1.5 system-ui,"DejaVu Sans","Liberation Sans",sans-serif;color:#111;background:#fff}img{display:block;max-width:100%;height:auto;margin:8px auto}h1{line-height:1.2;margin-top:1.4em}h1:first-child{margin-top:0}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #bbb;padding:4px 8px;text-align:left;vertical-align:top}blockquote{border-left:4px solid #d11;margin:12px 0;padding:2px 12px;background:#fff6f5}a{color:#0645ad}code{background:#f1f3f5;padding:0 4px;border-radius:4px;overflow-wrap:anywhere}section{border-top:1px solid #ddd;margin-top:28px}
+@page{size:A4 landscape;margin:11mm}@media print{body{max-width:none;padding:0;font-size:12px;line-height:1.4}table{display:table;width:100%;overflow:visible}tr{break-inside:avoid}section{break-before:page;break-inside:avoid;border:0;margin:0}section h2{margin:0 0 4px;font-size:17px}section img{max-height:122mm;margin:0 auto}section ol,section p{margin:3px 0}h1{font-size:22px}h1[id]{break-before:page}h1[id]+p+section{break-before:auto}h2,h3{break-after:avoid}img{max-height:100mm}td,th{padding:2px 8px}img[alt="Microduck HD-1910"]{max-height:78mm}p:has(>img[alt^="10–14"]){float:left;width:54%}p:has(>img[alt^="10–14"])+p+table{width:44%;margin-left:56%;break-inside:avoid}p:has(>img[alt^="10–14"])+p{margin-left:56%}body>h2{clear:both}body>h2:nth-of-type(n+2):nth-of-type(-n+4){break-before:page}body>h2,body>p,body>ul{margin:6px 0}li{margin:0}section+h1{break-before:page}}
+:lang(ja) body,body:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP","Noto Sans CJK JP",IPAPGothic,sans-serif}:lang(zh) body,body:lang(zh){font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",zhlocal,sans-serif}
+@font-face{font-family:zhlocal;src:local("WenQuanYi Zen Hei");font-weight:400}
+</style></head><body><h1>Microduck HD-1910: Bauanleitung in Bildern</h1>
+<p>Der Roboter Microduck mit 15 Feetech-Servos HD-1910, Schritt für Schritt: Beine, Rumpf, Hals und Kopf. Jedes Servo ist nummeriert, jedes Kabel und jede Schraube ist zu sehen.</p>
+<p>Sprache: <a href="en.html">English</a> · <strong>Deutsch</strong> · <a href="es.html">Español</a> · <a href="ja.html">日本語</a> · <a href="ru.html">Русский</a> · <a href="zh.html">简体中文</a></p>
+<p><a href="index.html#de">Drehbare 3D-Version</a> · <a href="pdf/microduck-hd1910-de.pdf">PDF zum Drucken</a></p>
+<blockquote>
+<p>Maschinelle Übersetzung, noch nicht von Muttersprachlern geprüft. Bei Unklarheiten gilt der englische Text.</p>
+</blockquote>
+<blockquote>
+<p><strong>Von uns noch nicht an echter Hardware gebaut: UNVERIFIED (nicht geprüft).</strong> Die Positionen stammen aus den 3D-Dateien. Die Reihenfolge folgt kissqys Fotos einer echten HD-1910-Ente und der Anleitung von kryakva. Kabelwege, Platinen und Akku sind nur ungefähr gezeichnet.</p>
+</blockquote>
+<p><img loading="lazy" src="img/cover.webp" alt="Microduck HD-1910"></p>
+<p><strong>Gelbe Nummer</strong> = Servo, an dem du gerade arbeitest. <strong>Weiße Nummer</strong> = schon eingebautes Servo. <strong>Gestrichelte Nummer</strong> = Servo hinter anderen Teilen. <strong>Rot</strong> = Schrauben. <strong>Magenta</strong> = Kabel. <strong>◎</strong> = Kugellager. <strong>⎯</strong> = Servokabel. <strong>✓</strong> = so sieht es fertig aus. Links und rechts gelten aus Sicht der Ente.</p>
+<h2>Inhalt</h2>
+<ul>
+<li><a href="#R"><strong>Rechtes Bein</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
+<li><a href="#L"><strong>Linkes Bein</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
+<li><a href="#T"><strong>Rumpf und Hüften</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
+<li><a href="#H"><strong>Hals und Kopf</strong></a>: <a href="#H1">H1</a> <a href="#H2">H2</a> <a href="#H3">H3</a> <a href="#H4">H4</a> <a href="#H5">H5</a> <a href="#H6">H6</a> <a href="#H7">H7</a> <a href="#H8">H8</a> <a href="#H9">H9</a> <a href="#H10">H10</a> <a href="#H11">H11</a> <a href="#H12">H12</a> <a href="#H13">H13</a></li>
+</ul>
+<h2>Servonummern</h2>
+<p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
+<p>Gib jedem Servo seine Nummer, <strong>immer nur einem auf einmal</strong>, klebe ein Etikett darauf und stelle es vor dem Einbau auf die Mitte, <strong>2048</strong>. Schreibe nie eine Nummer, solange zwei Servos mit gleicher Nummer am selben Kabel hängen.</p>
+<table>
+<thead>
+<tr>
+<th>Servo</th>
+<th>Gelenk</th>
+<th>Horn zeigt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>10</strong></td>
+<td>rechte Hüfte, drehen</td>
+<td>nach unten</td>
+</tr>
+<tr>
+<td><strong>11</strong></td>
+<td>rechte Hüfte, seitlich</td>
+<td>nach vorn</td>
+</tr>
+<tr>
+<td><strong>12</strong></td>
+<td>rechte Hüfte, vor/zurück</td>
+<td>zur Mitte der Ente</td>
+</tr>
+<tr>
+<td><strong>13</strong></td>
+<td>rechtes Knie</td>
+<td>zur Mitte der Ente</td>
+</tr>
+<tr>
+<td><strong>14</strong></td>
+<td>rechter Knöchel</td>
+<td>nach außen</td>
+</tr>
+<tr>
+<td><strong>20</strong></td>
+<td>linke Hüfte, drehen</td>
+<td>nach unten</td>
+</tr>
+<tr>
+<td><strong>21</strong></td>
+<td>linke Hüfte, seitlich</td>
+<td>nach vorn</td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td>linke Hüfte, vor/zurück</td>
+<td>zur Mitte der Ente</td>
+</tr>
+<tr>
+<td><strong>23</strong></td>
+<td>linkes Knie</td>
+<td>zur Mitte der Ente</td>
+</tr>
+<tr>
+<td><strong>24</strong></td>
+<td>linker Knöchel</td>
+<td>nach außen</td>
+</tr>
+<tr>
+<td><strong>30</strong></td>
+<td>Hals, vor/zurück</td>
+<td>nach links</td>
+</tr>
+<tr>
+<td><strong>31</strong></td>
+<td>Kopf, nicken</td>
+<td>nach links</td>
+</tr>
+<tr>
+<td><strong>32</strong></td>
+<td>Kopf, drehen</td>
+<td>nach unten</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>Kopf, seitlich neigen</td>
+<td>nach vorn</td>
+</tr>
+<tr>
+<td><strong>34</strong></td>
+<td>Schnabel</td>
+<td>nach links</td>
+</tr>
+</tbody></table>
+<h2>Verkabelung</h2>
+<p><img loading="lazy" src="img/wiring.webp" alt="HUB → 10–14, 20–24, 30–34 → HAT"></p>
+<ul>
+<li>Vom HUB gehen drei Ketten ab: <strong>10 → 11 → 12 → 13 → 14</strong>, <strong>20 → 21 → 22 → 23 → 24</strong> und <strong>30 → 31 → 32 → 33 → 34 → HAT</strong>.</li>
+<li>Die beiden Buchsen an einem Servo sind gleich: Jede kann der „Eingang“ sein.</li>
+<li>Pins am HD-1910: <strong>1 Signal, 2 V, 3 Masse</strong>. Beim XL330 ist die Reihenfolge umgekehrt. Verwende also nie ein XL330-Kabel oder einen Adapter, ohne ihn durchzumessen.</li>
+<li><strong>Servo 34 → HAT braucht ein gekreuztes Kabel</strong> (2.0-mm-Stecker auf 2.5-mm-Stecker, Pins 1 und 3 vertauscht). Miss es vor dem ersten Einschalten durch.</li>
+<li>Der Strom für die Beine fließt vom HUB direkt in die Beine, nie durch den HAT (höchstens 3 A).</li>
+<li>Setze eine 5-A-Sicherung und einen Schalter zwischen Akku und HUB.</li>
+<li>Stecke Kabel nur bei <strong>ausgeschaltetem</strong> Strom ein und aus. Ein HD-1910 darf nie mehr als <strong>8.4 V</strong> bekommen; ein voller Akku liegt genau an dieser Grenze. Nimm auf der Werkbank 7.4 V mit Strombegrenzung.</li>
+</ul>
+<h2>Bevor du anfängst</h2>
+<ul>
+<li>Alle 15 Servos haben ihre Nummer, sind beschriftet und stehen auf 2048. Die Hörner wurden seitdem nicht bewegt.</li>
+<li>Der Strom ist aus und der Akku bleibt bis zum letzten Schritt draußen.</li>
+<li>Hintere Scheiben: Die Servos <strong>30 und 31 brauchen die passive Scheibe auf der Rückseite</strong>, weil dort Schrauben hineingehen. kryakva nimmt sie von den anderen Servos ab. An unseren Teilen <strong>UNVERIFIED</strong>.</li>
+<li>Miss jedes Servokabel durch: Nur 1–1, 2–2 und 3–3 sind verbunden, sonst nichts. Alle Adern sind schwarz, und manche Kabel werden als „reverse“ (umgekehrt) verkauft.</li>
+</ul>
+<p><strong>Aus den Schritten gezählt.</strong> Schrauben: 11 × M2.5×6, 6 × M2×4, 102 × M2×5, 9 × M2×6, 4 × ⌀2.3–2.5 ?. Kugellager: 3 × 10×15×3, 11 × 16×22×4. M2×4 steht nicht in der BOM: extra kaufen.</p>
+<h2>Die Schraubenlänge ist wichtig</h2>
+<p>Das Horn ist nur <strong>2.5 mm</strong> dick, und 0.5 mm dahinter beginnt das Servogehäuse. Eine zu lange Schraube drückt auf das Gehäuse und <strong>blockiert oder beschädigt das Servo</strong>. Die Größen sind aus Feetechs 3D-Modell und unseren Druckteilen berechnet; keine wurde an echten Teilen probiert (<strong>UNVERIFIED</strong>).</p>
+<table>
+<thead>
+<tr>
+<th>Wo</th>
+<th>Schritte</th>
+<th>Kunststoff unter dem Kopf</th>
+<th>Geht hinein / Platz</th>
+<th>Nimm</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>In ein Horn</td>
+<td>R2, R3, R6, T8, T10, H2, H5</td>
+<td>2.6–3.0 mm</td>
+<td>2.0–2.4 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Durch dickeren Kunststoff in ein Horn oder eine hintere Scheibe</td>
+<td>H3, H11</td>
+<td>3.3–3.4 mm</td>
+<td>1.6–1.7 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Schnabel auf sein Horn</td>
+<td>H8</td>
+<td>3.7–4.2 mm</td>
+<td>1.8–2.3 / 2.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>In ein Servogehäuse</td>
+<td>R1, R4, T3, T7, H1, H4</td>
+<td>1.8–2.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Frontplatte</td>
+<td>T9</td>
+<td>1.5 mm</td>
+<td>3.5 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Rumpfplatte und Rückseite des Hüfthalters</td>
+<td>T1, T9</td>
+<td>0.8–1.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×4</strong></td>
+</tr>
+<tr>
+<td>Rumpfplatte + Lasche des Akkuhalters</td>
+<td>T3</td>
+<td>3.4 mm</td>
+<td>2.6 / 3.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Knöchel in den Fuß</td>
+<td>R5</td>
+<td>1.5 mm</td>
+<td>4.5 / 12 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Kunststoff in Kunststoff</td>
+<td>T6</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Kunststoff in Kunststoff</td>
+<td>T7</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Kunststoff in Kunststoff</td>
+<td>H7, H9, H12</td>
+<td>1.6–2.4 mm</td>
+<td>–</td>
+<td><strong>M2.5×6</strong></td>
+</tr>
+<tr>
+<td>Oberschenkeldeckel, hintere Mitte des Servos</td>
+<td>T11</td>
+<td>1.5 mm</td>
+<td>– / 4.1 mm</td>
+<td><strong>⌀2.3–2.5 ?</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Probiere zuerst eine Schraube</strong> von Hand. Wird sie schwergängig, bevor der Kopf aufliegt, nimm sie heraus und verwende eine kürzere. Drehe das Gelenk nach jeder Hornverbindung von Hand: Es muss sich anfühlen wie vorher.</li>
+<li>Wo der dickere Kunststoff einer M2×5 nur 1.6 mm Halt lässt, ginge M2×6 um 2.6–2.7 mm hinein. Das ist weiter als das Horn, endet aber knapp vor dem Gehäuse. Nimm sie nur, wenn M2×5 nicht hält, und erst nach einer Probe von Hand.</li>
+<li>Die BOM nennt nur selbstschneidende Schrauben. Die Hornlöcher messen 1.6 mm, das übliche Maß für ein <strong>metrisches</strong> M2-Gewinde. Schau zuerst in ein Hornloch: Siehst du ein Gewinde, nimm dort metrische Schrauben.</li>
+</ul>
+<h1 id="R">Rechtes Bein</h1>
+<p>Auf der Werkbank, ohne den Rumpf.</p>
+<section id="R1"><h2>R1. Servos 12 und 13 an die Oberschenkelplatte</h2>
+<p><img loading="lazy" src="img/R1.webp" alt="R1"></p>
+<ol>
+<li>Lege Servo <strong>12</strong> und Servo <strong>13</strong> nebeneinander, Hörner in dieselbe Richtung. 12 liegt flach, 13 steht mit dem Ende nach oben.</li>
+<li>Setze <code>upper_leg_rigidity_plate</code> über beide Hörner. Jedes Horn sitzt in der Mitte seines Rings.</li>
+<li>Zwei Schrauben in jedes Servo.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Hörner drehen sich, ohne die Platte zu berühren.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="R2"><h2>R2. Hüfthalter an Servo 12</h2>
+<p><img loading="lazy" src="img/R2.webp" alt="R2"></p>
+<ol>
+<li>Drücke ein Kugellager 16×22×4 auf den runden Absatz von <code>hip_l</code>.</li>
+<li>Servo 12 auf 2048: Setze <code>hip_l</code> wie gezeichnet auf das Horn. Die zweite runde Fläche zeigt zur Vorderseite der Ente.</li>
+<li>Vier Schrauben, über Kreuz. Das Lager sitzt am Ende im Ring der Platte.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Halter liegt flach auf dem Horn und schwingt frei.</p>
+<p>⚠ <strong>Hinweis:</strong> Die Datei heißt für beide Beine <code>hip_l</code>: Es ist dasselbe Teil, kein linkes.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="R3"><h2>R3. Unterschenkel an Servo 13</h2>
+<p><img loading="lazy" src="img/R3.webp" alt="R3"></p>
+<ol>
+<li>Drücke ein Kugellager 16×22×4 auf den runden Absatz von <code>leg</code>.</li>
+<li>Servo 13 auf 2048: Halte den Unterschenkel <strong>gerade nach unten</strong>.</li>
+<li>Die vier Löcher bilden ein X, kein +. Das Horn hat 8 Löcher, sie passen also, <strong>ohne das Horn zu bewegen</strong>. Vier Schrauben.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Bei 2048 ist das Knie gerade.</p>
+<p>⚠ <strong>Hinweis:</strong> Passen die Löcher nicht, hör auf. Drehe nicht das Horn oder das Servo, damit es passt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="R4"><h2>R4. Servo 14 an den Unterschenkel</h2>
+<p><img loading="lazy" src="img/R4.webp" alt="R4"></p>
+<ol>
+<li>Servo <strong>14</strong> kommt an die <strong>Innenseite</strong> des Unterschenkels, das Horn zeigt <strong>nach außen</strong>, vom Unterschenkel weg.</li>
+<li>Seine hintere Mitte liegt auf dem runden Zapfen unten am Unterschenkel.</li>
+<li>Zwei Schrauben durch den Unterschenkel in das Servo.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Buchsen von Servo 14 sind noch erreichbar.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="R5"><h2>R5. Der Fuß</h2>
+<p><img loading="lazy" src="img/R5.webp" alt="R5"></p>
+<ol>
+<li>Drücke das kleine Kugellager 10×15×3 von innen in die <strong>innere</strong> Wand von <code>ankle_right</code>.</li>
+<li>Setze <code>ankle_right</code> in <code>foot_right</code>. Eine Schraube M2×6 von oben.</li>
+<li>Ziehe die weiche <code>sole_right</code> über die Unterseite.</li>
+</ol>
+<p>⚠ <strong>Hinweis:</strong> Unser <code>ankle_right</code> ist ein einziges U-förmiges Teil. Bei kissqy sind es zwei Teile, deshalb sehen die Fotos anders aus.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="R6"><h2>R6. Fuß an Servo 14</h2>
+<p><img loading="lazy" src="img/R6.webp" alt="R6"></p>
+<ol>
+<li>Führe den Fuß von unten heran. Der Zapfen des Unterschenkels geht in das kleine Lager, das Horn hinter die Wand mit vier Löchern.</li>
+<li>Servo 14 auf 2048: Halte die Sohle waagerecht.</li>
+<li>Vier Schrauben von außen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Fuß kippt frei nach vorn und hinten, und bei 2048 ist die Sohle waagerecht.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="R7"><h2>R7. Kabel 12 → 13 → 14</h2>
+<p><img loading="lazy" src="img/R7.webp" alt="R7"></p>
+<ol>
+<li>Ein Kabel von der <strong>unteren</strong> Buchse von 12 zur <strong>vorderen</strong> Buchse von 13.</li>
+<li>Ein Kabel von der <strong>hinteren</strong> Buchse von 13 zur <strong>hinteren</strong> Buchse von 14.</li>
+<li>Lass die <strong>obere</strong> Buchse von 12 für Schritt T10 frei. Die andere Buchse von 14 bleibt leer: Dort endet die Kette.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beuge Knie und Knöchel in beide Richtungen bis zum Anschlag. Kein Kabel spannt oder wird eingeklemmt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="L">Linkes Bein</h1>
+<p>Das Spiegelbild des rechten Beins: Servos 20–24 statt 10–14.</p>
+<section id="L1"><h2>L1. Servos 22 und 23 an die Oberschenkelplatte</h2>
+<p><img loading="lazy" src="img/L1.webp" alt="L1"></p>
+<ol>
+<li>Lege Servo <strong>22</strong> und Servo <strong>23</strong> nebeneinander, Hörner in dieselbe Richtung. 22 liegt flach, 23 steht mit dem Ende nach oben.</li>
+<li>Setze <code>upper_leg_rigidity_plate</code> über beide Hörner. Jedes Horn sitzt in der Mitte seines Rings.</li>
+<li>Zwei Schrauben in jedes Servo.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Hörner drehen sich, ohne die Platte zu berühren.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="L2"><h2>L2. Hüfthalter an Servo 22</h2>
+<p><img loading="lazy" src="img/L2.webp" alt="L2"></p>
+<ol>
+<li>Drücke ein Kugellager 16×22×4 auf den runden Absatz von <code>hip_l</code>.</li>
+<li>Servo 22 auf 2048: Setze <code>hip_l</code> wie gezeichnet auf das Horn. Die zweite runde Fläche zeigt zur Vorderseite der Ente.</li>
+<li>Vier Schrauben, über Kreuz. Das Lager sitzt am Ende im Ring der Platte.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Halter liegt flach auf dem Horn und schwingt frei.</p>
+<p>⚠ <strong>Hinweis:</strong> Die Datei heißt für beide Beine <code>hip_l</code>: Es ist dasselbe Teil, kein linkes.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="L3"><h2>L3. Unterschenkel an Servo 23</h2>
+<p><img loading="lazy" src="img/L3.webp" alt="L3"></p>
+<ol>
+<li>Drücke ein Kugellager 16×22×4 auf den runden Absatz von <code>leg</code>.</li>
+<li>Servo 23 auf 2048: Halte den Unterschenkel <strong>gerade nach unten</strong>.</li>
+<li>Die vier Löcher bilden ein X, kein +. Das Horn hat 8 Löcher, sie passen also, <strong>ohne das Horn zu bewegen</strong>. Vier Schrauben.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Bei 2048 ist das Knie gerade.</p>
+<p>⚠ <strong>Hinweis:</strong> Passen die Löcher nicht, hör auf. Drehe nicht das Horn oder das Servo, damit es passt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="L4"><h2>L4. Servo 24 an den Unterschenkel</h2>
+<p><img loading="lazy" src="img/L4.webp" alt="L4"></p>
+<ol>
+<li>Servo <strong>24</strong> kommt an die <strong>Innenseite</strong> des Unterschenkels, das Horn zeigt <strong>nach außen</strong>, vom Unterschenkel weg.</li>
+<li>Seine hintere Mitte liegt auf dem runden Zapfen unten am Unterschenkel.</li>
+<li>Zwei Schrauben durch den Unterschenkel in das Servo.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Buchsen von Servo 24 sind noch erreichbar.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="L5"><h2>L5. Der Fuß</h2>
+<p><img loading="lazy" src="img/L5.webp" alt="L5"></p>
+<ol>
+<li>Drücke das kleine Kugellager 10×15×3 von innen in die <strong>innere</strong> Wand von <code>ankle_left</code>.</li>
+<li>Setze <code>ankle_left</code> in <code>foot_left</code>. Eine Schraube M2×6 von oben.</li>
+<li>Ziehe die weiche <code>sole_left</code> über die Unterseite.</li>
+</ol>
+<p>⚠ <strong>Hinweis:</strong> Unser <code>ankle_left</code> ist ein einziges U-förmiges Teil. Bei kissqy sind es zwei Teile, deshalb sehen die Fotos anders aus.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="L6"><h2>L6. Fuß an Servo 24</h2>
+<p><img loading="lazy" src="img/L6.webp" alt="L6"></p>
+<ol>
+<li>Führe den Fuß von unten heran. Der Zapfen des Unterschenkels geht in das kleine Lager, das Horn hinter die Wand mit vier Löchern.</li>
+<li>Servo 24 auf 2048: Halte die Sohle waagerecht.</li>
+<li>Vier Schrauben von außen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Fuß kippt frei nach vorn und hinten, und bei 2048 ist die Sohle waagerecht.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="L7"><h2>L7. Kabel 22 → 23 → 24</h2>
+<p><img loading="lazy" src="img/L7.webp" alt="L7"></p>
+<ol>
+<li>Ein Kabel von der <strong>unteren</strong> Buchse von 22 zur <strong>vorderen</strong> Buchse von 23.</li>
+<li>Ein Kabel von der <strong>hinteren</strong> Buchse von 23 zur <strong>hinteren</strong> Buchse von 24.</li>
+<li>Lass die <strong>obere</strong> Buchse von 22 für Schritt T10 frei. Die andere Buchse von 24 bleibt leer: Dort endet die Kette.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beuge Knie und Knöchel in beide Richtungen bis zum Anschlag. Kein Kabel spannt oder wird eingeklemmt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="T">Rumpf und Hüften</h1>
+<p>Stecke die Servokabel ein, bevor Teile sie verdecken. Die Beine kommen am Ende dieses Kapitels dran.</p>
+<section id="T1"><h2>T1. Servos 10 und 20 auf die Rumpfplatte</h2>
+<p><img loading="lazy" src="img/T1.webp" alt="T1"></p>
+<ol>
+<li>Setze Servo <strong>10</strong> in die rechte Öffnung von <code>trunk_base</code> und Servo <strong>20</strong> in die linke, <strong>Hörner nach UNTEN</strong> durch die Löcher. Kleine Stifte legen die Vorderkanten fest.</li>
+<li>Je eine Schraube M2×4 von unten in das <strong>äußere</strong> hintere Loch jedes Servos.</li>
+<li>Lass die beiden <strong>inneren</strong> hinteren Löcher leer: Schritt T3 braucht sie.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Rechts ist aus Sicht der Ente gemeint. Die Servos stehen über der Platte, die Hörner darunter.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-01-studio.webp">torso-01</a></p>
+</section><section id="T2"><h2>T2. Beinkabel durch den Schlitz</h2>
+<p><img loading="lazy" src="img/T2.webp" alt="T2"></p>
+<ol>
+<li>Stecke ein Kabel in die <strong>innere</strong> Buchse von Servo 10 und eines in die innere Buchse von Servo 20.</li>
+<li>Führe beide durch den Schlitz in der Platte nach unten. Beschrifte sie mit <strong>11</strong> und <strong>21</strong>.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Kabel hängen unter der Platte und berühren die Hörner nicht.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-02-studio.webp">torso-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-03-studio.webp">torso-03</a></p>
+</section><section id="T3"><h2>T3. Akkuhalter</h2>
+<p><img loading="lazy" src="img/T3.webp" alt="T3"></p>
+<ol>
+<li>Führe <code>power_support</code> von hinten heran. Die unteren Laschen kommen unter die Platte, die oberen über die Servos.</li>
+<li>Zwei Schrauben M2×6 von unten durch Platte und Lasche.</li>
+<li>Zwei Schrauben M2×5 von oben in die Servos.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Halter steht gerade, und die Beinkabel sind nicht unter den Laschen eingeklemmt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a></p>
+</section><section id="T4"><h2>T4. HUB und seine Kabel</h2>
+<p><img loading="lazy" src="img/T4.webp" alt="T4"></p>
+<ol>
+<li>Lege den HUB quer über die Servos 10 und 20.</li>
+<li>Je ein Kabel vom HUB zu den <strong>äußeren</strong> Buchsen von 10 und 20.</li>
+<li>Ein drittes Kabel geht nach oben zum Hals. Beschrifte es mit <strong>30</strong>.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Miss den HUB, bevor du etwas schließt: kein Kurzschluss zwischen V und G und dieselbe Pin-Reihenfolge wie an den Servos.</p>
+<p>⚠ <strong>Hinweis:</strong> Der HUB im Bild ist nur ein Platzhalter. kissqy schraubt seinen HUB an einen eigenen Halter; wie unser HUB-Bausatz hier befestigt wird, ist <strong>UNVERIFIED</strong>. Die Lötseite darf kein Metall berühren.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp">torso-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp">torso-05</a></p>
+</section><section id="T5"><h2>T5. Lagesensor (IMU)</h2>
+<p><img loading="lazy" src="img/T5.webp" alt="T5"></p>
+<ol>
+<li>Befestige die BNO085-Platine flach vorn am Akkuhalter, direkt unter der Rumpfplatte. Sie darf sich überhaupt nicht bewegen.</li>
+<li>Löte oder stecke zuerst ihr vieradriges Kabel an: 3V3, GND, SDA, SCL.</li>
+<li>Führe dieses Kabel neben dem Halskabel durch den Schlitz in der Platte nach oben. Es endet am HAT im Kopf.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Die Platine sitzt fest und gerade. Notiere, wohin ihre Pfeile zeigen: Die Software braucht das.</p>
+<p>⚠ <strong>Hinweis:</strong> Der Halter hat vier kleine Löcher im Abstand 21.2 × 25.7 mm. Ob unsere Platine mit zwei Löchern passt, ist <strong>UNVERIFIED</strong>. Eine Bus-IMU (Nummer 200) wird stattdessen am HUB eingesteckt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp">torso-06</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp">torso-08</a></p>
+</section><section id="T6"><h2>T6. Kontaktplatine für den Akku</h2>
+<p><img loading="lazy" src="img/T6.webp" alt="T6"></p>
+<ol>
+<li>Setze die Bananenplatine in den Schlitz oben am Halter, die beiden goldenen Stifte zeigen in das Akkufach.</li>
+<li>Sichere sie mit <code>banana_pcb_locker</code> und zwei Schrauben M2×5.</li>
+<li>Führe die rote und die schwarze Ader zum HUB: + an V, − an G. Sicherung und Schalter kommen in dieses Adernpaar.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Nachmessen: + kommt an V an, − an G, und beide sind nicht miteinander verbunden.</p>
+<p>⚠ <strong>Hinweis:</strong> Richte dich nach dem Aufdruck und dem Messgerät, nicht nach den Farben. Der Akku bleibt draußen.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-11-studio.webp">torso-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-rear-white.jpg">banana-battery-rear-white</a></p>
+</section><section id="T7"><h2>T7. Rumpfschalen</h2>
+<p><img loading="lazy" src="img/T7.webp" alt="T7"></p>
+<ol>
+<li>Schließe zuerst <code>left_shell</code>, dann <code>right_shell</code>. Hals- und IMU-Kabel kommen oben heraus.</li>
+<li>Je eine M2×5 von oben durch jede Schale in die Rückseite der Servos 10 und 20.</li>
+<li>Eine M2×6 hinten verbindet die beiden Schalen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide goldenen Stifte ragen in das Fach, ohne eine Schale zu berühren. Kein Kabel ist eingeklemmt. Der Weg für den Akku ist frei.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-12-studio.webp">torso-12</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-13-studio.webp">torso-13</a></p>
+</section><section id="T8"><h2>T8. Hüfthalter unten</h2>
+<p><img loading="lazy" src="img/T8.webp" alt="T8"></p>
+<ol>
+<li>Drücke ein Kugellager 16×22×4 auf den runden Absatz jedes <code>yaw2roll</code>.</li>
+<li>Servos 10 und 20 auf 2048: Setze die Halter auf die Hörner, offene Seite nach <strong>vorn</strong>. Führe die Kabel 11 und 21 an den Haltern vorbei.</li>
+<li>Je vier Schrauben von unten.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Halter drehen sich frei.</p>
+<p>⚠ <strong>Hinweis:</strong> Mach das vor den Servos 11 und 21: Sie verdecken diese Schrauben.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-14-studio.webp">torso-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-15-studio.webp">torso-15</a></p>
+</section><section id="T9"><h2>T9. Servos 11 und 21</h2>
+<p><img loading="lazy" src="img/T9.webp" alt="T9"></p>
+<ol>
+<li>Schiebe Servo <strong>11</strong> in den rechten Halter und <strong>21</strong> in den linken, <strong>Hörner nach vorn</strong>, Enden nach unten.</li>
+<li>Je zwei Schrauben M2×4 von <strong>hinten</strong>.</li>
+<li>Frontplatte <code>bearing_roll</code>: zwei M2×5 oben in den Halter, zwei unten in das Servo. Drücke dann das Kugellager 16×22×4 auf ihren Ring.</li>
+<li>Stecke die wartenden Kabel in die <strong>äußeren</strong> Buchsen von 11 und 21.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Hüften schwingen seitlich, ohne am Kabel zu ziehen.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-16-studio.webp">torso-16</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-17-studio.webp">torso-17</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-18-studio.webp">torso-18</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-19-studio.webp">torso-19</a></p>
+</section><section id="T10"><h2>T10. Beine einhängen</h2>
+<p><img loading="lazy" src="img/T10.webp" alt="T10"></p>
+<ol>
+<li>Servos 11, 12, 21 und 22 auf 2048: Halte jedes Bein gerade nach unten.</li>
+<li>Setze <code>hip_l</code> auf das Horn von 11 (rechtes Bein) oder 21 (linkes Bein). Je vier Schrauben von <strong>vorn</strong>.</li>
+<li>Ein Kabel von der <strong>inneren</strong> Buchse von 11 oben über das Bein zur <strong>oberen</strong> Buchse von 12. Ebenso von 21 zu 22.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Schwenke jedes Bein nach außen, innen, vorn und hinten. Das Kabel spannt nie.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-14-studio.webp">leg-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-15-studio.webp">leg-15</a></p>
+</section><section id="T11"><h2>T11. Oberschenkeldeckel</h2>
+<p><img loading="lazy" src="img/T11.webp" alt="T11"></p>
+<ol>
+<li>Prüfe zuerst alle Beinkabel: Die Deckel verschließen die Buchsen von 12 und 22.</li>
+<li>Setze <code>right_upper_leg</code> und <code>left_upper_leg</code> von außen auf.</li>
+<li>Je eine Schraube in die hintere Mitte der Servos 12, 13, 22 und 23.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beuge Hüften und Knie noch einmal bis zum Anschlag.</p>
+<p>⚠ <strong>Hinweis:</strong> Diese Schraubengröße ist <strong>UNVERIFIED</strong>. Das Loch ist nur etwa 4.1 mm tief, und M2.5×6 scheint 0.4 mm zu lang zu sein. kryakva nimmt am eigenen Deckel M2.3×4. Nicht mit Gewalt eindrehen.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-16-studio.webp">leg-16</a></p>
+</section><h1 id="H">Hals und Kopf</h1>
+<p>Hals und Kopf entstehen auf der Werkbank und kommen als Ganzes auf den Rumpf.</p>
+<section id="H1"><h2>H1. Hals: Servos 30 und 31</h2>
+<p><img loading="lazy" src="img/H1.webp" alt="H1"></p>
+<ol>
+<li>Servo <strong>30</strong> unten mit dem Ende nach oben, Servo <strong>31</strong> darüber mit dem Ende nach unten, beide Hörner nach <strong>links</strong>.</li>
+<li>Auf jede Seite eine <code>neck</code>-Platte mit je vier Schrauben M2×5.</li>
+<li>Ein kurzes Kabel zwischen 30 und 31.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Servos behalten ihre hintere Scheibe. Beide Hörner und beide Scheiben drehen sich frei.</p>
+</section><section id="H2"><h2>H2. Halsgabel an Servo 32</h2>
+<p><img loading="lazy" src="img/H2.webp" alt="H2"></p>
+<ol>
+<li>Servo <strong>32</strong>: Horn nach <strong>unten</strong>, Ende zur rechten Seite der Ente.</li>
+<li>Setze das Kugellager 16×22×4 und <code>neck_pitch</code> von unten auf. Servo 32 auf 2048: Die Gabel öffnet sich nach unten, ein Arm links und einer rechts.</li>
+<li>Vier Schrauben von unten, zwischen den Armen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Die Gabel dreht sich frei.</p>
+<p>⚠ <strong>Hinweis:</strong> Beim Originalroboter hält eine zusätzliche Platte an Servo 32 dieses Lager (<code>yaw_bearing_surface</code>). In unserem Drucksatz fehlt sie; was das Lager hält, ist also <strong>UNVERIFIED</strong>. Mach diesen Schritt, bevor der Hals hineinkommt: Er verdeckt die Schrauben.</p>
+</section><section id="H3"><h2>H3. Kopfhalter an Servo 33</h2>
+<p><img loading="lazy" src="img/H3.webp" alt="H3"></p>
+<ol>
+<li>Servo <strong>33</strong>: Horn nach <strong>vorn</strong>, Ende zur rechten Seite der Ente.</li>
+<li>Schiebe das erste Kugellager 16×22×4 über die Hornseite, dann <code>yaw_roll_motion</code> auf das Horn. Servo 33 auf 2048: Der Halter ist waagerecht.</li>
+<li>Vier Schrauben von vorn. Drücke dann das zweite Lager auf den vorderen Zapfen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Halter dreht sich frei in beiden Lagern.</p>
+<p>⚠ <strong>Hinweis:</strong> Mach das, bevor Servo 32 hineinkommt: Es verdeckt diese Schrauben.</p>
+</section><section id="H4"><h2>H4. Servo 32 in den Kopfhalter</h2>
+<p><img loading="lazy" src="img/H4.webp" alt="H4"></p>
+<ol>
+<li>Schiebe Servo <strong>32</strong> mit seiner Gabel von unten in <code>yaw_roll_motion</code>.</li>
+<li>Vier Schrauben von oben.</li>
+<li>Ein Kabel zwischen 32 und 33.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Drehe 32 und 33 von Hand. Das Kabel lässt für beide genug Spiel.</p>
+</section><section id="H5"><h2>H5. Hals in die Gabel</h2>
+<p><img loading="lazy" src="img/H5.webp" alt="H5"></p>
+<ol>
+<li>Schiebe das obere Ende des Halses zwischen die Arme von <code>neck_pitch</code>. Servo 31 auf 2048: Hals und Gabel bilden eine Linie.</li>
+<li>Vier Schrauben von links in das Horn von 31, vier von rechts in seine hintere Scheibe.</li>
+<li>Ein Kabel zwischen 31 und 32.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Nicke und drehe den Kopfhalter. Das Kabel darf nicht in der Gabel hängen bleiben.</p>
+</section><section id="H6"><h2>H6. In die untere Kopfschale</h2>
+<p><img loading="lazy" src="img/H6.webp" alt="H6"></p>
+<ol>
+<li>Drücke das Kugellager 10×15×3 in die aus Sicht der Ente <strong>rechte</strong> Seitenwand von <code>bottom_head_shell</code>.</li>
+<li>Senke den Hals durch die Öffnung. Das vordere und das hintere Lager für die Neigung fallen in ihre halbrunden Sitze.</li>
+<li>Setze Servo <strong>34</strong> links in seine Aufnahme, Horn nach <strong>links</strong>.</li>
+<li>Ein Kabel zwischen 33 und 34.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Beide Neigungslager sitzen ganz unten. Der Kopf neigt sich frei zur Seite.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/head-lower-shell-studio.webp">head-lower-shell</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-bearing-studio.webp">beak-bearing</a></p>
+</section><section id="H7"><h2>H7. Servohalter</h2>
+<p><img loading="lazy" src="img/H7.webp" alt="H7"></p>
+<ol>
+<li>Lege <code>motor_support</code> über die Servos 33 und 34 und die Lager.</li>
+<li>Vier Schrauben M2.5×6 von oben.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Servo 34 kann sich nicht bewegen, und der Kopf neigt sich weiter frei. Klemmt er, löse die Schrauben und setze die Lager neu ein.</p>
+</section><section id="H8"><h2>H8. Schnabel</h2>
+<p><img loading="lazy" src="img/H8.webp" alt="H8"></p>
+<ol>
+<li>Klebe die weiche <code>jaw_soft</code> mit doppelseitigem Klebeband auf <code>jaw</code>.</li>
+<li>Führe den Schnabel von unten heran. Sein Stift geht rechts in das kleine Lager, seine vier Löcher kommen links auf das Horn von 34.</li>
+<li>Servo 34 auf 2048: Der Schnabel ist geschlossen. Vier Schrauben M2×6 von links.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Der Schnabel öffnet und schließt, ohne zu reiben.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-installed-studio.webp">beak-installed</a></p>
+</section><section id="H9"><h2>H9. Gesicht: Auge, Sensoren, Computer</h2>
+<p><img loading="lazy" src="img/H9.webp" alt="H9"></p>
+<ol>
+<li>Klebe das Augenteil <code>noenoeil</code> in <code>face_part</code>.</li>
+<li>Zuerst den ToF-Abstandssensor, dann die Kamera.</li>
+<li>Stecke das Flachbandkabel der Kamera in den ZERO 3W. Schraube den ZERO danach mit vier M2.5×6 fest.</li>
+<li>Stecke den HAT auf die Stifte des ZERO. Schließe die vier ToF-Adern am HAT an.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Das Flachbandkabel sitzt gerade und ist verriegelt, und kein Metall berührt die Rückseite des ZERO.</p>
+<p>⚠ <strong>Hinweis:</strong> Vergleiche die Steckerbelegung mit dem Aufdruck auf deinem HAT und Sensor. Bei einfachen vieradrigen Kabeln sind die Farben nicht genormt.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/01-tof-mount.jpg">01-tof-mount</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/02-camera-ribbon.jpg">02-camera-ribbon</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/03-zero-clearance.jpg">03-zero-clearance</a></p>
+</section><section id="H10"><h2>H10. Gesicht und Lautsprecher in den Kopf</h2>
+<p><img loading="lazy" src="img/H10.webp" alt="H10"></p>
+<ol>
+<li>Setze das fertige Gesicht vorn in die untere Schale. Nicht anschrauben: Die beiden Kopfschalen klemmen es fest.</li>
+<li>Befestige den Lautsprecher flach hinter dem Servohalter, über Servo 33, und stecke ihn am HAT ein.</li>
+<li><strong>Gekreuztes Kabel</strong> von der freien Buchse von 34 zum HAT.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Miss das gekreuzte Kabel noch einmal: Akkuspannung darf nur am mittleren Pin anliegen.</p>
+<p>⚠ <strong>Hinweis:</strong> Die schwarze Lautsprecherader ist <strong>nicht</strong> Masse. Verbinde sie nie mit G.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/04-hat-wiring.jpg">04-hat-wiring</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/05-head-overview.jpg">05-head-overview</a></p>
+</section><section id="H11"><h2>H11. Kopf auf den Rumpf</h2>
+<p><img loading="lazy" src="img/H11.webp" alt="H11"></p>
+<ol>
+<li>Senke den Hals zwischen die beiden Ohren der Rumpfschalen. Servo 30 auf 2048: Der Hals steht wie gezeichnet.</li>
+<li>Vier Schrauben von links in das Horn von 30, vier von rechts in seine hintere Scheibe.</li>
+<li>Stecke das wartende HUB-Kabel in die freie Buchse von 30.</li>
+<li>Führe das IMU-Kabel am Hals entlang hinauf zum HAT.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Bewege Hals und Kopf über den ganzen Bereich. Keines der Kabel spannt. Lass an jedem Gelenk eine lockere Schlaufe.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg">05-head-neck</a></p>
+</section><section id="H12"><h2>H12. Kopf schließen</h2>
+<p><img loading="lazy" src="img/H12.webp" alt="H12"></p>
+<ol>
+<li>Klebe <code>soft_mouth_top</code> mit doppelseitigem Klebeband unter die Vorderkante.</li>
+<li>Setze <code>top_head_shell</code> auf. Sie klemmt das Gesicht fest.</li>
+<li>Drei Schrauben M2.5×6 von unten.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Kein Kabel ist eingeklemmt. Schnabel, Nicken, Drehen und Neigen gehen weiterhin leicht.</p>
+</section><section id="H13"><h2>H13. Akku und erstes Einschalten</h2>
+<p><img loading="lazy" src="img/H13.webp" alt="H13"></p>
+<ol>
+<li>Setze die Ente auf einen <strong>Ständer</strong>, die Füße in der Luft. Schalter aus.</li>
+<li>Miss den Akku: nie über <strong>8.4 V</strong>.</li>
+<li>Schiebe den NP-F550 von unten hinein, bis beide goldenen Stifte in seinen Kontakten sitzen.</li>
+<li>Schalte ein und <strong>teste zuerst den Not-Aus</strong>. Erst danach kalibrieren und bewegen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Nichts wird warm, und Studio zeigt alle 15 Servos.</p>
+<p>⚠ <strong>Hinweis:</strong> Geruch, Hitze oder ein klemmendes Servo: sofort ausschalten und den Akku herausnehmen.</p>
+<p>Echte Fotos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-front-white.jpg">banana-battery-front-white</a></p>
+</section><h1>Andere fertige Anleitungen</h1>
+<table>
+<thead>
+<tr>
+<th>Anleitung</th>
+<th>Was es ist</th>
+<th>Achte auf den Unterschied</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/kissqy/Microduck-kissqy">kissqy/Microduck-kissqy</a></td>
+<td>Die besten Fotos eines echten HD-1910-Aufbaus</td>
+<td>Eigene Druckteile, einige weichen von unseren ab</td>
+</tr>
+<tr>
+<td><a href="https://github.com/axsystemshq/kryakva">axsystemshq/kryakva</a></td>
+<td>Interaktive 3D-Anleitung für HD-1910, Englisch und Russisch</td>
+<td>Neu gestaltete Teile: Ihre Schraubenlängen gelten nicht für unsere</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lsk0522/microduck">lsk0522/microduck</a></td>
+<td>PDF auf Koreanisch, 35 Seiten, mit Schraubentabelle</td>
+<td>Für die Originalteile mit XL330</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fanhao375/microduck-replica-cad">fanhao375/microduck-replica-cad</a></td>
+<td>Quelle unserer Druckteile, mit Handbuch von 21 Seiten</td>
+<td>Zeigt Teileansichten, keine Schritte</td>
+</tr>
+</tbody></table>
+<h1>Quellen und Lizenz</h1>
+<p><strong>CC BY-NC-SA 4.0</strong>: Teilen und Anpassen ist mit Namensnennung und unter derselben Lizenz erlaubt, <strong>keine kommerzielle Nutzung</strong>. Die vollständige Quellenliste steht in <a href="LICENSE.html">LICENSE.md</a>. Inoffiziell: keine Verbindung zu Pollen Robotics oder Feetech.</p>
+</body></html>

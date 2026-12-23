@@ -1,0 +1,624 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Microduck HD-1910 図解組み立てガイド</title><meta name="description" content="Feetech HD-1910 サーボ 15 個を使うアヒル型ロボット Microduck の組み立てを、脚、胴体、首、頭の順に図で説明します。すべてのサーボに番号を付け、ケーブルとねじもすべて示しています。"><meta property="og:title" content="Microduck HD-1910 図解組み立てガイド"><meta property="og:description" content="Feetech HD-1910 サーボ 15 個を使うアヒル型ロボット Microduck の組み立てを、脚、胴体、首、頭の順に図で説明します。すべてのサーボに番号を付け、ケーブルとねじもすべて示しています。"><meta property="og:type" content="article"><meta property="og:image" content="https://makebriker.github.io/microduck-assembly-guide/img/cover.webp"><link rel="canonical" href="https://makebriker.github.io/microduck-assembly-guide/ja.html"><link rel="alternate" hreflang="en" href="https://makebriker.github.io/microduck-assembly-guide/en.html"><link rel="alternate" hreflang="de" href="https://makebriker.github.io/microduck-assembly-guide/de.html"><link rel="alternate" hreflang="es" href="https://makebriker.github.io/microduck-assembly-guide/es.html"><link rel="alternate" hreflang="ja" href="https://makebriker.github.io/microduck-assembly-guide/ja.html"><link rel="alternate" hreflang="ru" href="https://makebriker.github.io/microduck-assembly-guide/ru.html"><link rel="alternate" hreflang="zh" href="https://makebriker.github.io/microduck-assembly-guide/zh.html"><style>body{max-width:1100px;margin:0 auto;padding:16px;font:16px/1.5 system-ui,"DejaVu Sans","Liberation Sans",sans-serif;color:#111;background:#fff}img{display:block;max-width:100%;height:auto;margin:8px auto}h1{line-height:1.2;margin-top:1.4em}h1:first-child{margin-top:0}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #bbb;padding:4px 8px;text-align:left;vertical-align:top}blockquote{border-left:4px solid #d11;margin:12px 0;padding:2px 12px;background:#fff6f5}a{color:#0645ad}code{background:#f1f3f5;padding:0 4px;border-radius:4px;overflow-wrap:anywhere}section{border-top:1px solid #ddd;margin-top:28px}
+@page{size:A4 landscape;margin:11mm}@media print{body{max-width:none;padding:0;font-size:12px;line-height:1.4}table{display:table;width:100%;overflow:visible}tr{break-inside:avoid}section{break-before:page;break-inside:avoid;border:0;margin:0}section h2{margin:0 0 4px;font-size:17px}section img{max-height:122mm;margin:0 auto}section ol,section p{margin:3px 0}h1{font-size:22px}h1[id]{break-before:page}h1[id]+p+section{break-before:auto}h2,h3{break-after:avoid}img{max-height:100mm}td,th{padding:2px 8px}img[alt="Microduck HD-1910"]{max-height:78mm}p:has(>img[alt^="10–14"]){float:left;width:54%}p:has(>img[alt^="10–14"])+p+table{width:44%;margin-left:56%;break-inside:avoid}p:has(>img[alt^="10–14"])+p{margin-left:56%}body>h2{clear:both}body>h2:nth-of-type(n+2):nth-of-type(-n+4){break-before:page}body>h2,body>p,body>ul{margin:6px 0}li{margin:0}section+h1{break-before:page}}
+:lang(ja) body,body:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP","Noto Sans CJK JP",IPAPGothic,sans-serif}:lang(zh) body,body:lang(zh){font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",zhlocal,sans-serif}
+@font-face{font-family:zhlocal;src:local("WenQuanYi Zen Hei");font-weight:400}
+</style></head><body><h1>Microduck HD-1910 図解組み立てガイド</h1>
+<p>Feetech HD-1910 サーボ 15 個を使うアヒル型ロボット Microduck の組み立てを、脚、胴体、首、頭の順に図で説明します。すべてのサーボに番号を付け、ケーブルとねじもすべて示しています。</p>
+<p>言語: <a href="en.html">English</a> · <a href="de.html">Deutsch</a> · <a href="es.html">Español</a> · <strong>日本語</strong> · <a href="ru.html">Русский</a> · <a href="zh.html">简体中文</a></p>
+<p><a href="index.html#ja">回転できる 3D 版</a> · <a href="pdf/microduck-hd1910-ja.pdf">印刷用 PDF</a></p>
+<blockquote>
+<p>機械翻訳です。母語話者による確認はまだ済んでいません。不明な点は英語版が正となります。</p>
+</blockquote>
+<blockquote>
+<p><strong>実機ではまだ組み立てていません：UNVERIFIED（未検証）。</strong> 部品の位置は 3D ファイルから、順序は kissqy の HD-1910 実機写真と kryakva のガイドから取っています。ケーブル、基板、バッテリーの描き方はおおよそです。</p>
+</blockquote>
+<p><img loading="lazy" src="img/cover.webp" alt="Microduck HD-1910"></p>
+<p><strong>黄色の番号</strong> = いま扱うサーボ。<strong>白い番号</strong> = 取り付け済みのサーボ。<strong>破線の番号</strong> = 他の部品に隠れたサーボ。<strong>赤</strong> = ねじ。<strong>マゼンタ</strong> = ケーブル。<strong>◎</strong> = ベアリング。<strong>⎯</strong> = サーボケーブル。<strong>✓</strong> = 完成した状態。左右はアヒル自身から見た向きです。</p>
+<h2>目次</h2>
+<ul>
+<li><a href="#R"><strong>右脚</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
+<li><a href="#L"><strong>左脚</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
+<li><a href="#T"><strong>胴体と股関節</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
+<li><a href="#H"><strong>首と頭</strong></a>: <a href="#H1">H1</a> <a href="#H2">H2</a> <a href="#H3">H3</a> <a href="#H4">H4</a> <a href="#H5">H5</a> <a href="#H6">H6</a> <a href="#H7">H7</a> <a href="#H8">H8</a> <a href="#H9">H9</a> <a href="#H10">H10</a> <a href="#H11">H11</a> <a href="#H12">H12</a> <a href="#H13">H13</a></li>
+</ul>
+<h2>サーボ番号</h2>
+<p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
+<p>番号は<strong>必ず 1 個ずつ</strong>書き込み、ラベルを貼り、組み立て前に中央の <strong>2048</strong> に合わせます。同じ番号のサーボが 2 個つながった状態では、絶対に番号を書き込まないでください。</p>
+<table>
+<thead>
+<tr>
+<th>サーボ</th>
+<th>関節</th>
+<th>ホーンの向き</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>10</strong></td>
+<td>右股関節、旋回</td>
+<td>下</td>
+</tr>
+<tr>
+<td><strong>11</strong></td>
+<td>右股関節、左右</td>
+<td>前</td>
+</tr>
+<tr>
+<td><strong>12</strong></td>
+<td>右股関節、前後</td>
+<td>アヒルの中心側</td>
+</tr>
+<tr>
+<td><strong>13</strong></td>
+<td>右膝</td>
+<td>アヒルの中心側</td>
+</tr>
+<tr>
+<td><strong>14</strong></td>
+<td>右足首</td>
+<td>外側</td>
+</tr>
+<tr>
+<td><strong>20</strong></td>
+<td>左股関節、旋回</td>
+<td>下</td>
+</tr>
+<tr>
+<td><strong>21</strong></td>
+<td>左股関節、左右</td>
+<td>前</td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td>左股関節、前後</td>
+<td>アヒルの中心側</td>
+</tr>
+<tr>
+<td><strong>23</strong></td>
+<td>左膝</td>
+<td>アヒルの中心側</td>
+</tr>
+<tr>
+<td><strong>24</strong></td>
+<td>左足首</td>
+<td>外側</td>
+</tr>
+<tr>
+<td><strong>30</strong></td>
+<td>首、前後</td>
+<td>左</td>
+</tr>
+<tr>
+<td><strong>31</strong></td>
+<td>頭、うなずき</td>
+<td>左</td>
+</tr>
+<tr>
+<td><strong>32</strong></td>
+<td>頭、左右の回転</td>
+<td>下</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>頭、横への傾き</td>
+<td>前</td>
+</tr>
+<tr>
+<td><strong>34</strong></td>
+<td>くちばし</td>
+<td>左</td>
+</tr>
+</tbody></table>
+<h2>配線</h2>
+<p><img loading="lazy" src="img/wiring.webp" alt="HUB → 10–14, 20–24, 30–34 → HAT"></p>
+<ul>
+<li>HUB から 3 本の列が出ます：<strong>10 → 11 → 12 → 13 → 14</strong>、<strong>20 → 21 → 22 → 23 → 24</strong>、<strong>30 → 31 → 32 → 33 → 34 → HAT</strong>。</li>
+<li>サーボの 2 つのコネクターは同じもので、どちらを「入力」にしてもかまいません。</li>
+<li>HD-1910 のピン：<strong>1 信号、2 V、3 グランド</strong>。XL330 は順序が逆なので、XL330 用のケーブルや変換アダプターはテスターで確かめずに使わないでください。</li>
+<li><strong>サーボ 34 → HAT にはクロスケーブルが必要です</strong>（2.0 mm プラグから 2.5 mm プラグ、1 番ピンと 3 番ピンを入れ替え）。初めて通電する前にテスターで確認します。</li>
+<li>脚の電流は HUB から脚へ直接流し、HAT には決して通しません（最大 3 A）。</li>
+<li>バッテリーと HUB の間に 5 A のヒューズとスイッチを入れます。</li>
+<li>抜き挿しは必ず電源を<strong>切って</strong>行います。HD-1910 に <strong>8.4 V</strong> を超える電圧をかけてはいけません。満充電のバッテリーはちょうどこの上限です。作業台では電流制限付きの 7.4 V を使います。</li>
+</ul>
+<h2>始める前に</h2>
+<ul>
+<li>15 個のサーボすべてに番号とラベルが付き、2048 で止まっている。その後ホーンを動かしていない。</li>
+<li>最後の手順まで電源は切り、バッテリーは外しておく。</li>
+<li>背面ディスク：サーボ <strong>30 と 31 は背面に従動ディスクが必要</strong>です。そこにねじが入るためです。kryakva は他のサーボからこれを外しています。私たちの部品では <strong>UNVERIFIED</strong> です。</li>
+<li>サーボケーブルを 1 本ずつテスターで確認する：1–1、2–2、3–3 だけがつながっていること。線はすべて黒で、「リバース」品として売られているケーブルもあります。</li>
+</ul>
+<p><strong>手順から集計.</strong> ねじ: 11 × M2.5×6, 6 × M2×4, 102 × M2×5, 9 × M2×6, 4 × ⌀2.3–2.5 ?. ベアリング: 3 × 10×15×3, 11 × 16×22×4. M2×4 は BOM にないので、別に購入してください。</p>
+<h2>ねじの長さは重要です</h2>
+<p>ホーンの厚さは <strong>2.5 mm</strong> しかなく、その 0.5 mm 奥にサーボのケースがあります。長すぎるねじはケースを押し、<strong>サーボを固着または破損させます</strong>。寸法は Feetech の 3D モデルと私たちの印刷部品から計算したもので、実物では一つも試していません（<strong>UNVERIFIED</strong>）。</p>
+<table>
+<thead>
+<tr>
+<th>場所</th>
+<th>手順</th>
+<th>ねじ頭の下の樹脂</th>
+<th>入る深さ / 余裕</th>
+<th>使うねじ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ホーンへ</td>
+<td>R2, R3, R6, T8, T10, H2, H5</td>
+<td>2.6–3.0 mm</td>
+<td>2.0–2.4 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>厚めの樹脂を通してホーンまたは背面ディスクへ</td>
+<td>H3, H11</td>
+<td>3.3–3.4 mm</td>
+<td>1.6–1.7 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>くちばしをホーンへ</td>
+<td>H8</td>
+<td>3.7–4.2 mm</td>
+<td>1.8–2.3 / 2.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>サーボのケースへ</td>
+<td>R1, R4, T3, T7, H1, H4</td>
+<td>1.8–2.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>前面プレート</td>
+<td>T9</td>
+<td>1.5 mm</td>
+<td>3.5 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>胴体プレートと股関節ブラケットの背面</td>
+<td>T1, T9</td>
+<td>0.8–1.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×4</strong></td>
+</tr>
+<tr>
+<td>胴体プレート + バッテリーホルダーのツメ</td>
+<td>T3</td>
+<td>3.4 mm</td>
+<td>2.6 / 3.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>足首を足へ</td>
+<td>R5</td>
+<td>1.5 mm</td>
+<td>4.5 / 12 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>樹脂から樹脂へ</td>
+<td>T6</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>樹脂から樹脂へ</td>
+<td>T7</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>樹脂から樹脂へ</td>
+<td>H7, H9, H12</td>
+<td>1.6–2.4 mm</td>
+<td>–</td>
+<td><strong>M2.5×6</strong></td>
+</tr>
+<tr>
+<td>太ももカバー、サーボ背面の中心</td>
+<td>T11</td>
+<td>1.5 mm</td>
+<td>– / 4.1 mm</td>
+<td><strong>⌀2.3–2.5 ?</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>まず 1 本だけ手で試します。</strong> 頭が着く前に固くなったら、抜いて短いものに替えます。ホーンを留めるたびに関節を手で回し、前と同じ感触であることを確かめます。</li>
+<li>樹脂が厚い場所では M2×5 のかかりは 1.6 mm しかなく、M2×6 なら 2.6–2.7 mm 入ります。これはホーンを抜けますが、ケースの直前で止まります。M2×5 で固定できないときだけ、手で試してから使ってください。</li>
+<li>BOM にはタッピングねじしかありません。ホーンの穴は 1.6 mm で、M2 の<strong>小ねじ</strong>用ねじ山によくある寸法です。先に穴をのぞき、ねじ山が見えたら小ねじを使います。</li>
+</ul>
+<h1 id="R">右脚</h1>
+<p>胴体とは別に、作業台の上で組み立てます。</p>
+<section id="R1"><h2>R1. サーボ 12 と 13 を太ももプレートへ</h2>
+<p><img loading="lazy" src="img/R1.webp" alt="R1"></p>
+<ol>
+<li>サーボ <strong>12</strong> と <strong>13</strong> を、ホーンを同じ向きにして並べます。12 は横向き、13 は尾部を上にして立てます。</li>
+<li><code>upper_leg_rigidity_plate</code> を両方のホーンにかぶせます。各ホーンが輪の中央に来ます。</li>
+<li>サーボごとにねじを 2 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 両方のホーンがプレートに触れずに回る。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="R2"><h2>R2. 股関節ブラケットをサーボ 12 へ</h2>
+<p><img loading="lazy" src="img/R2.webp" alt="R2"></p>
+<ol>
+<li>16×22×4 ベアリングを <code>hip_l</code> の丸い段にはめます。</li>
+<li>サーボ 12 は 2048：図のとおり <code>hip_l</code> をホーンに載せます。もう一つの丸い面がアヒルの前を向きます。</li>
+<li>ねじ 4 本を対角の順に締めます。ベアリングはプレートの輪の中に収まります。</li>
+</ol>
+<p>✓ <strong>確認:</strong> ブラケットがホーンに平らに密着し、軽く揺れる。</p>
+<p>⚠ <strong>注意:</strong> ファイル名は両脚とも <code>hip_l</code> です。同じ部品で、左用ではありません。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="R3"><h2>R3. すねをサーボ 13 へ</h2>
+<p><img loading="lazy" src="img/R3.webp" alt="R3"></p>
+<ol>
+<li>16×22×4 ベアリングを <code>leg</code> の丸い段にはめます。</li>
+<li>サーボ 13 は 2048：すねを<strong>真下</strong>に向けます。</li>
+<li>4 つの穴は + ではなく X の形に並びます。ホーンには穴が 8 個あるので、<strong>ホーンを動かさなくても</strong>合います。ねじ 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 2048 で膝がまっすぐになる。</p>
+<p>⚠ <strong>注意:</strong> 穴が合わないときは止めてください。合わせるためにホーンやサーボを回してはいけません。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="R4"><h2>R4. サーボ 14 をすねへ</h2>
+<p><img loading="lazy" src="img/R4.webp" alt="R4"></p>
+<ol>
+<li>サーボ <strong>14</strong> はすねの<strong>内側</strong>に付け、ホーンはすねと反対の<strong>外向き</strong>にします。</li>
+<li>背面の中心を、すねの下端にある丸い軸に合わせます。</li>
+<li>すねを通してサーボにねじを 2 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> サーボ 14 の両方のコネクターにまだ手が届く。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="R5"><h2>R5. 足</h2>
+<p><img loading="lazy" src="img/R5.webp" alt="R5"></p>
+<ol>
+<li>小さい 10×15×3 ベアリングを、<code>ankle_right</code> の<strong>内側</strong>の壁に中から押し込みます。</li>
+<li><code>ankle_right</code> を <code>foot_right</code> に入れます。上から M2×6 ねじを 1 本。</li>
+<li>柔らかい <code>sole_right</code> を底にかぶせます。</li>
+</ol>
+<p>⚠ <strong>注意:</strong> 私たちの <code>ankle_right</code> は U 字形の一体部品です。kissqy の版は 2 部品なので、写真では形が違います。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="R6"><h2>R6. 足をサーボ 14 へ</h2>
+<p><img loading="lazy" src="img/R6.webp" alt="R6"></p>
+<ol>
+<li>足を下から近づけます。すねの軸を小さいベアリングに入れ、ホーンを 4 つ穴の壁の裏に合わせます。</li>
+<li>サーボ 14 は 2048：足裏を水平に保ちます。</li>
+<li>外側からねじを 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 足が前後に軽く動き、2048 で足裏が水平になる。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="R7"><h2>R7. ケーブル 12 → 13 → 14</h2>
+<p><img loading="lazy" src="img/R7.webp" alt="R7"></p>
+<ol>
+<li>1 本目を 12 の<strong>下側</strong>のコネクターから 13 の<strong>前側</strong>のコネクターへ。</li>
+<li>もう 1 本を 13 の<strong>後ろ側</strong>のコネクターから 14 の<strong>後ろ側</strong>のコネクターへ。</li>
+<li>12 の<strong>上側</strong>のコネクターは手順 T10 のために空けておきます。14 の残りのコネクターは列の終わりなので空のままです。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 膝と足首を両方向に限界まで曲げる。ケーブルが張ったり挟まれたりしない。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="L">左脚</h1>
+<p>右脚の左右対称です。サーボは 10–14 の代わりに 20–24 を使います。</p>
+<section id="L1"><h2>L1. サーボ 22 と 23 を太ももプレートへ</h2>
+<p><img loading="lazy" src="img/L1.webp" alt="L1"></p>
+<ol>
+<li>サーボ <strong>22</strong> と <strong>23</strong> を、ホーンを同じ向きにして並べます。22 は横向き、23 は尾部を上にして立てます。</li>
+<li><code>upper_leg_rigidity_plate</code> を両方のホーンにかぶせます。各ホーンが輪の中央に来ます。</li>
+<li>サーボごとにねじを 2 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 両方のホーンがプレートに触れずに回る。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="L2"><h2>L2. 股関節ブラケットをサーボ 22 へ</h2>
+<p><img loading="lazy" src="img/L2.webp" alt="L2"></p>
+<ol>
+<li>16×22×4 ベアリングを <code>hip_l</code> の丸い段にはめます。</li>
+<li>サーボ 22 は 2048：図のとおり <code>hip_l</code> をホーンに載せます。もう一つの丸い面がアヒルの前を向きます。</li>
+<li>ねじ 4 本を対角の順に締めます。ベアリングはプレートの輪の中に収まります。</li>
+</ol>
+<p>✓ <strong>確認:</strong> ブラケットがホーンに平らに密着し、軽く揺れる。</p>
+<p>⚠ <strong>注意:</strong> ファイル名は両脚とも <code>hip_l</code> です。同じ部品で、左用ではありません。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="L3"><h2>L3. すねをサーボ 23 へ</h2>
+<p><img loading="lazy" src="img/L3.webp" alt="L3"></p>
+<ol>
+<li>16×22×4 ベアリングを <code>leg</code> の丸い段にはめます。</li>
+<li>サーボ 23 は 2048：すねを<strong>真下</strong>に向けます。</li>
+<li>4 つの穴は + ではなく X の形に並びます。ホーンには穴が 8 個あるので、<strong>ホーンを動かさなくても</strong>合います。ねじ 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 2048 で膝がまっすぐになる。</p>
+<p>⚠ <strong>注意:</strong> 穴が合わないときは止めてください。合わせるためにホーンやサーボを回してはいけません。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="L4"><h2>L4. サーボ 24 をすねへ</h2>
+<p><img loading="lazy" src="img/L4.webp" alt="L4"></p>
+<ol>
+<li>サーボ <strong>24</strong> はすねの<strong>内側</strong>に付け、ホーンはすねと反対の<strong>外向き</strong>にします。</li>
+<li>背面の中心を、すねの下端にある丸い軸に合わせます。</li>
+<li>すねを通してサーボにねじを 2 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> サーボ 24 の両方のコネクターにまだ手が届く。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="L5"><h2>L5. 足</h2>
+<p><img loading="lazy" src="img/L5.webp" alt="L5"></p>
+<ol>
+<li>小さい 10×15×3 ベアリングを、<code>ankle_left</code> の<strong>内側</strong>の壁に中から押し込みます。</li>
+<li><code>ankle_left</code> を <code>foot_left</code> に入れます。上から M2×6 ねじを 1 本。</li>
+<li>柔らかい <code>sole_left</code> を底にかぶせます。</li>
+</ol>
+<p>⚠ <strong>注意:</strong> 私たちの <code>ankle_left</code> は U 字形の一体部品です。kissqy の版は 2 部品なので、写真では形が違います。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="L6"><h2>L6. 足をサーボ 24 へ</h2>
+<p><img loading="lazy" src="img/L6.webp" alt="L6"></p>
+<ol>
+<li>足を下から近づけます。すねの軸を小さいベアリングに入れ、ホーンを 4 つ穴の壁の裏に合わせます。</li>
+<li>サーボ 24 は 2048：足裏を水平に保ちます。</li>
+<li>外側からねじを 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 足が前後に軽く動き、2048 で足裏が水平になる。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="L7"><h2>L7. ケーブル 22 → 23 → 24</h2>
+<p><img loading="lazy" src="img/L7.webp" alt="L7"></p>
+<ol>
+<li>1 本目を 22 の<strong>下側</strong>のコネクターから 23 の<strong>前側</strong>のコネクターへ。</li>
+<li>もう 1 本を 23 の<strong>後ろ側</strong>のコネクターから 24 の<strong>後ろ側</strong>のコネクターへ。</li>
+<li>22 の<strong>上側</strong>のコネクターは手順 T10 のために空けておきます。24 の残りのコネクターは列の終わりなので空のままです。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 膝と足首を両方向に限界まで曲げる。ケーブルが張ったり挟まれたりしない。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="T">胴体と股関節</h1>
+<p>部品で隠れる前にサーボケーブルを挿します。脚はこの章の最後に取り付けます。</p>
+<section id="T1"><h2>T1. サーボ 10 と 20 を胴体プレートへ</h2>
+<p><img loading="lazy" src="img/T1.webp" alt="T1"></p>
+<ol>
+<li>サーボ <strong>10</strong> を <code>trunk_base</code> の右の開口に、サーボ <strong>20</strong> を左の開口に置き、<strong>ホーンを下向き</strong>に穴へ通します。前の縁は小さなピンで位置が決まります。</li>
+<li>各サーボの<strong>外側</strong>の後ろ穴に、下から M2×4 ねじを 1 本ずつ。</li>
+<li><strong>内側</strong>の後ろ穴 2 つは空けておきます。手順 T3 で使います。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 右はアヒル自身の右。サーボはプレートの上、ホーンは下にある。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-01-studio.webp">torso-01</a></p>
+</section><section id="T2"><h2>T2. 脚のケーブルを溝に通す</h2>
+<p><img loading="lazy" src="img/T2.webp" alt="T2"></p>
+<ol>
+<li>サーボ 10 の<strong>内側</strong>のコネクターに 1 本、サーボ 20 の内側のコネクターに 1 本挿します。</li>
+<li>両方ともプレートの溝から下へ通します。<strong>11</strong> と <strong>21</strong> のラベルを付けます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 両方のケーブルがプレートの下に垂れ、ホーンに触れない。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-02-studio.webp">torso-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-03-studio.webp">torso-03</a></p>
+</section><section id="T3"><h2>T3. バッテリーホルダー</h2>
+<p><img loading="lazy" src="img/T3.webp" alt="T3"></p>
+<ol>
+<li><code>power_support</code> を後ろから合わせます。下のツメはプレートの下、上のツメはサーボの上に来ます。</li>
+<li>下からプレートとツメを通して M2×6 ねじを 2 本。</li>
+<li>上からサーボに M2×5 ねじを 2 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> ホルダーがまっすぐ立ち、脚のケーブルがツメに挟まれていない。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a></p>
+</section><section id="T4"><h2>T4. HUB とケーブル</h2>
+<p><img loading="lazy" src="img/T4.webp" alt="T4"></p>
+<ol>
+<li>HUB をサーボ 10 と 20 の上に渡して置きます。</li>
+<li>HUB から 10 と 20 の<strong>外側</strong>のコネクターへ 1 本ずつ。</li>
+<li>もう 1 本は首へ向けて上に出します。<strong>30</strong> のラベルを付けます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 閉じる前に HUB をテスターで確認する：V と G の間に短絡がなく、ピンの順序がサーボと同じ。</p>
+<p>⚠ <strong>注意:</strong> 図の HUB は仮の形です。kissqy は自作のホルダーにねじ留めしています。私たちの HUB キットの固定方法は <strong>UNVERIFIED</strong> です。はんだ面を金属に触れさせないでください。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp">torso-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp">torso-05</a></p>
+</section><section id="T5"><h2>T5. 姿勢センサー（IMU）</h2>
+<p><img loading="lazy" src="img/T5.webp" alt="T5"></p>
+<ol>
+<li>BNO085 基板を、バッテリーホルダーの前面、胴体プレートのすぐ下に平らに固定します。まったく動かないようにします。</li>
+<li>先に 4 芯ケーブルをはんだ付けするか挿しておきます：3V3、GND、SDA、SCL。</li>
+<li>そのケーブルを首のケーブルと並べて、プレートの溝から上へ通します。行き先は頭の HAT です。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 基板がしっかり、まっすぐ付いている。矢印の向きをメモする（ソフトウェアで必要）。</p>
+<p>⚠ <strong>注意:</strong> ホルダーには小さな穴が 4 つ、21.2 × 25.7 mm 間隔であります。2 つ穴の私たちの基板が合うかは <strong>UNVERIFIED</strong> です。バス接続の IMU（番号 200）の場合は HUB に挿します。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp">torso-06</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp">torso-08</a></p>
+</section><section id="T6"><h2>T6. バッテリー接点基板</h2>
+<p><img loading="lazy" src="img/T6.webp" alt="T6"></p>
+<ol>
+<li>バナナ基板をホルダー上部の溝に入れ、金色のピン 2 本をバッテリー室の側へ向けます。</li>
+<li><code>banana_pcb_locker</code> と M2×5 ねじ 2 本で固定します。</li>
+<li>赤と黒の線を HUB へつなぎます：+ は V、− は G。ヒューズとスイッチはこの 2 本の間に入れます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> テスターで確認する：+ は V に、− は G に届き、互いにはつながっていない。</p>
+<p>⚠ <strong>注意:</strong> 線の色ではなく、基板の表示とテスターを信じてください。バッテリーはまだ入れません。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-11-studio.webp">torso-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-rear-white.jpg">banana-battery-rear-white</a></p>
+</section><section id="T7"><h2>T7. 胴体の外装</h2>
+<p><img loading="lazy" src="img/T7.webp" alt="T7"></p>
+<ol>
+<li>先に <code>left_shell</code>、次に <code>right_shell</code> を閉じます。首と IMU のケーブルは上から出します。</li>
+<li>上から各外装を通して、サーボ 10 と 20 の後部に M2×5 を 1 本ずつ。</li>
+<li>背面の M2×6 を 1 本で左右の外装をつなぎます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 金色のピンが 2 本とも外装に触れずにバッテリー室へ出ている。ケーブルの挟み込みがなく、バッテリーの通り道が空いている。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-12-studio.webp">torso-12</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-13-studio.webp">torso-13</a></p>
+</section><section id="T8"><h2>T8. 股関節ブラケット</h2>
+<p><img loading="lazy" src="img/T8.webp" alt="T8"></p>
+<ol>
+<li>各 <code>yaw2roll</code> の丸い段に 16×22×4 ベアリングをはめます。</li>
+<li>サーボ 10 と 20 は 2048：開いた側を<strong>前</strong>に向けてブラケットをホーンに載せます。ケーブル 11 と 21 はブラケットの脇を通します。</li>
+<li>それぞれ下からねじを 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 両方のブラケットが軽く回る。</p>
+<p>⚠ <strong>注意:</strong> サーボ 11 と 21 より先に行います。後ではねじが隠れます。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-14-studio.webp">torso-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-15-studio.webp">torso-15</a></p>
+</section><section id="T9"><h2>T9. サーボ 11 と 21</h2>
+<p><img loading="lazy" src="img/T9.webp" alt="T9"></p>
+<ol>
+<li>サーボ <strong>11</strong> を右のブラケットに、<strong>21</strong> を左のブラケットに滑り込ませます。<strong>ホーンは前</strong>、尾部は下。</li>
+<li>それぞれ<strong>後ろ</strong>から M2×4 ねじを 2 本。</li>
+<li>前面プレート <code>bearing_roll</code>：上の M2×5 2 本はブラケットへ、下の 2 本はサーボへ。その後、輪に 16×22×4 ベアリングをはめます。</li>
+<li>待たせておいたケーブルを 11 と 21 の<strong>外側</strong>のコネクターに挿します。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 左右の股関節を横に振ってもケーブルが引っ張られない。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-16-studio.webp">torso-16</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-17-studio.webp">torso-17</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-18-studio.webp">torso-18</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-19-studio.webp">torso-19</a></p>
+</section><section id="T10"><h2>T10. 脚を取り付ける</h2>
+<p><img loading="lazy" src="img/T10.webp" alt="T10"></p>
+<ol>
+<li>サーボ 11、12、21、22 は 2048：各脚を真下に向けます。</li>
+<li><code>hip_l</code> を 11（右脚）または 21（左脚）のホーンに載せます。それぞれ<strong>前</strong>からねじを 4 本。</li>
+<li>1 本のケーブルを 11 の<strong>内側</strong>のコネクターから脚の上を越えて 12 の<strong>上側</strong>のコネクターへ。21 から 22 も同様です。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 各脚を外、内、前、後ろに振る。ケーブルが一度も張らない。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-14-studio.webp">leg-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-15-studio.webp">leg-15</a></p>
+</section><section id="T11"><h2>T11. 太ももカバー</h2>
+<p><img loading="lazy" src="img/T11.webp" alt="T11"></p>
+<ol>
+<li>先に脚のケーブルをすべて確認します。カバーは 12 と 22 のコネクターをふさぎます。</li>
+<li><code>right_upper_leg</code> と <code>left_upper_leg</code> を外側から付けます。</li>
+<li>サーボ 12、13、22、23 の背面中心にねじを 1 本ずつ。</li>
+</ol>
+<p>✓ <strong>確認:</strong> もう一度、股関節と膝を限界まで曲げる。</p>
+<p>⚠ <strong>注意:</strong> このねじの寸法は <strong>UNVERIFIED</strong> です。穴の深さは約 4.1 mm しかなく、M2.5×6 は 0.4 mm 長すぎるようです。kryakva は自作カバーに M2.3×4 を使っています。無理に締めないでください。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-16-studio.webp">leg-16</a></p>
+</section><h1 id="H">首と頭</h1>
+<p>首と頭は作業台で組み立て、ひとまとまりで胴体に載せます。</p>
+<section id="H1"><h2>H1. 首：サーボ 30 と 31</h2>
+<p><img loading="lazy" src="img/H1.webp" alt="H1"></p>
+<ol>
+<li>サーボ <strong>30</strong> は下で尾部を上に、サーボ <strong>31</strong> は上で尾部を下にし、ホーンは両方とも<strong>左</strong>へ向けます。</li>
+<li>左右に <code>neck</code> プレートを 1 枚ずつ、それぞれ M2×5 ねじ 4 本。</li>
+<li>30 と 31 の間に短いケーブルを 1 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 両方のサーボに背面ディスクが残っている。両方のホーンとディスクが軽く回る。</p>
+</section><section id="H2"><h2>H2. 首のフォークをサーボ 32 へ</h2>
+<p><img loading="lazy" src="img/H2.webp" alt="H2"></p>
+<ol>
+<li>サーボ <strong>32</strong>：ホーンは<strong>下</strong>、尾部はアヒルの右側。</li>
+<li>16×22×4 ベアリングと <code>neck_pitch</code> を下から付けます。サーボ 32 は 2048：フォークは下に開き、腕が左右に来ます。</li>
+<li>腕の間に、下からねじを 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> フォークが軽く回る。</p>
+<p>⚠ <strong>注意:</strong> 元のロボットでは、サーボ 32 に付く追加プレート（<code>yaw_bearing_surface</code>）がこのベアリングを支えます。私たちの印刷部品にはこのプレートがなく、何がベアリングを支えるかは <strong>UNVERIFIED</strong> です。首を入れるとねじが隠れるので、先にこの手順を行います。</p>
+</section><section id="H3"><h2>H3. 頭のブラケットをサーボ 33 へ</h2>
+<p><img loading="lazy" src="img/H3.webp" alt="H3"></p>
+<ol>
+<li>サーボ <strong>33</strong>：ホーンは<strong>前</strong>、尾部はアヒルの右側。</li>
+<li>1 個目の 16×22×4 ベアリングをホーン側に通し、次に <code>yaw_roll_motion</code> をホーンに載せます。サーボ 33 は 2048：ブラケットは水平。</li>
+<li>前からねじを 4 本。その後、2 個目のベアリングを前の軸にはめます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> ブラケットが両方のベアリングの中で軽く回る。</p>
+<p>⚠ <strong>注意:</strong> サーボ 32 を入れる前に行います。後ではねじが隠れます。</p>
+</section><section id="H4"><h2>H4. サーボ 32 を頭のブラケットへ</h2>
+<p><img loading="lazy" src="img/H4.webp" alt="H4"></p>
+<ol>
+<li>サーボ <strong>32</strong> をフォークごと下から <code>yaw_roll_motion</code> に押し込みます。</li>
+<li>上からねじを 4 本。</li>
+<li>32 と 33 の間にケーブルを 1 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 32 と 33 を手で回す。どちらの動きにもケーブルの余裕がある。</p>
+</section><section id="H5"><h2>H5. 首をフォークへ</h2>
+<p><img loading="lazy" src="img/H5.webp" alt="H5"></p>
+<ol>
+<li>首の上端を <code>neck_pitch</code> の腕の間に下から押し込みます。サーボ 31 は 2048：首とフォークが一直線。</li>
+<li>左から 31 のホーンにねじ 4 本、右から背面ディスクに 4 本。</li>
+<li>31 と 32 の間にケーブルを 1 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 頭のブラケットをうなずかせ、回す。ケーブルがフォークに引っかからない。</p>
+</section><section id="H6"><h2>H6. 頭の下側シェルへ</h2>
+<p><img loading="lazy" src="img/H6.webp" alt="H6"></p>
+<ol>
+<li>10×15×3 ベアリングを、<code>bottom_head_shell</code> のアヒルから見て<strong>右</strong>の側壁に押し込みます。</li>
+<li>首を開口から下ろします。前後の傾き用ベアリングが半円の受けに収まります。</li>
+<li>サーボ <strong>34</strong> を左の受けに置き、ホーンを<strong>左</strong>へ向けます。</li>
+<li>33 と 34 の間にケーブルを 1 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 傾き用ベアリングが 2 個とも奥まで収まっている。頭が横に軽く傾く。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/head-lower-shell-studio.webp">head-lower-shell</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-bearing-studio.webp">beak-bearing</a></p>
+</section><section id="H7"><h2>H7. サーボ押さえ</h2>
+<p><img loading="lazy" src="img/H7.webp" alt="H7"></p>
+<ol>
+<li><code>motor_support</code> をサーボ 33、34 とベアリングの上に載せます。</li>
+<li>上から M2.5×6 ねじを 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> サーボ 34 が動かず、頭はまだ軽く傾く。引っかかる場合はねじを緩め、ベアリングを入れ直す。</p>
+</section><section id="H8"><h2>H8. くちばし</h2>
+<p><img loading="lazy" src="img/H8.webp" alt="H8"></p>
+<ol>
+<li>柔らかい <code>jaw_soft</code> を両面テープで <code>jaw</code> に貼ります。</li>
+<li>くちばしを下から近づけます。ピンは右の小さいベアリングへ、4 つの穴は左の 34 のホーンへ。</li>
+<li>サーボ 34 は 2048：くちばしは閉じた状態。左から M2×6 ねじを 4 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> くちばしがこすれずに開閉する。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-installed-studio.webp">beak-installed</a></p>
+</section><section id="H9"><h2>H9. 顔：目、センサー、コンピューター</h2>
+<p><img loading="lazy" src="img/H9.webp" alt="H9"></p>
+<ol>
+<li>目の部品 <code>noenoeil</code> を <code>face_part</code> に接着剤かテープで付けます。</li>
+<li>先に ToF 距離センサー、次にカメラを付けます。</li>
+<li>カメラのフラットケーブルを ZERO 3W に挿します。その後、ZERO を M2.5×6 ねじ 4 本で留めます。</li>
+<li>HAT を ZERO のピンに挿します。ToF の線 4 本を HAT につなぎます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> フラットケーブルがまっすぐ入ってロックされ、ZERO の裏に金属が触れていない。</p>
+<p>⚠ <strong>注意:</strong> HAT とセンサーの表示でコネクターの順序を確認してください。汎用の 4 芯ケーブルの色は統一されていません。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/01-tof-mount.jpg">01-tof-mount</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/02-camera-ribbon.jpg">02-camera-ribbon</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/03-zero-clearance.jpg">03-zero-clearance</a></p>
+</section><section id="H10"><h2>H10. 顔とスピーカーを頭へ</h2>
+<p><img loading="lazy" src="img/H10.webp" alt="H10"></p>
+<ol>
+<li>完成した顔を下側シェルの前部に置きます。ねじ留めはしません。上下のシェルが挟んで固定します。</li>
+<li>スピーカーをサーボ押さえの後ろ、サーボ 33 の上に平らに固定し、HAT に挿します。</li>
+<li>34 の空いたコネクターから HAT へ<strong>クロスケーブル</strong>をつなぎます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> クロスケーブルをもう一度テスターで確認する：バッテリー電圧が出るのは中央のピンだけ。</p>
+<p>⚠ <strong>注意:</strong> スピーカーの黒い線はグランドでは<strong>ありません</strong>。絶対に G につながないでください。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/04-hat-wiring.jpg">04-hat-wiring</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/05-head-overview.jpg">05-head-overview</a></p>
+</section><section id="H11"><h2>H11. 頭を胴体へ</h2>
+<p><img loading="lazy" src="img/H11.webp" alt="H11"></p>
+<ol>
+<li>首を胴体外装の 2 つの耳の間に下ろします。サーボ 30 は 2048：首は図の角度。</li>
+<li>左から 30 のホーンにねじ 4 本、右から背面ディスクに 4 本。</li>
+<li>待たせておいた HUB のケーブルを 30 の空いたコネクターに挿します。</li>
+<li>IMU のケーブルを首に沿って HAT まで上げます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 首と頭を可動範囲いっぱいに動かす。どちらのケーブルも張らない。各関節にゆるい輪を残す。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg">05-head-neck</a></p>
+</section><section id="H12"><h2>H12. 頭を閉じる</h2>
+<p><img loading="lazy" src="img/H12.webp" alt="H12"></p>
+<ol>
+<li><code>soft_mouth_top</code> を前縁の下に両面テープで貼ります。</li>
+<li><code>top_head_shell</code> をかぶせます。これが顔を挟んで固定します。</li>
+<li>下から M2.5×6 ねじを 3 本。</li>
+</ol>
+<p>✓ <strong>確認:</strong> ケーブルの挟み込みがない。くちばし、うなずき、回転、傾きがまだ軽く動く。</p>
+</section><section id="H13"><h2>H13. バッテリーと最初の通電</h2>
+<p><img loading="lazy" src="img/H13.webp" alt="H13"></p>
+<ol>
+<li>アヒルを<strong>スタンド</strong>に載せ、足を浮かせます。スイッチは切っておきます。</li>
+<li>バッテリーの電圧を測ります：<strong>8.4 V</strong> を絶対に超えないこと。</li>
+<li>金色のピンが 2 本とも接点に入るまで、NP-F550 を下から上へ滑り込ませます。</li>
+<li>スイッチを入れ、<strong>最初に非常停止を試します</strong>。調整と動作はその後です。</li>
+</ol>
+<p>✓ <strong>確認:</strong> どこも熱くならず、Studio に 15 個のサーボがすべて表示される。</p>
+<p>⚠ <strong>注意:</strong> 臭い、発熱、動かないサーボがあれば、すぐにスイッチを切ってバッテリーを外してください。</p>
+<p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-front-white.jpg">banana-battery-front-white</a></p>
+</section><h1>その他の既存ガイド</h1>
+<table>
+<thead>
+<tr>
+<th>ガイド</th>
+<th>内容</th>
+<th>違いに注意</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/kissqy/Microduck-kissqy">kissqy/Microduck-kissqy</a></td>
+<td>HD-1910 実機組み立ての最良の写真集</td>
+<td>独自の印刷部品で、一部が私たちのものと違う</td>
+</tr>
+<tr>
+<td><a href="https://github.com/axsystemshq/kryakva">axsystemshq/kryakva</a></td>
+<td>HD-1910 用の対話型 3D ガイド、英語とロシア語</td>
+<td>再設計された部品：ねじの長さは私たちのものと違う</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lsk0522/microduck">lsk0522/microduck</a></td>
+<td>ねじの表が付いた 35 ページの韓国語 PDF</td>
+<td>元の XL330 用部品が対象</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fanhao375/microduck-replica-cad">fanhao375/microduck-replica-cad</a></td>
+<td>私たちの印刷部品の出典、21 ページの説明書付き</td>
+<td>手順ではなく部品の図を示す</td>
+</tr>
+</tbody></table>
+<h1>出典とライセンス</h1>
+<p><strong>CC BY-NC-SA 4.0</strong>：出典を示し、同じライセンスで配布する限り、共有と改変ができます。<strong>商用利用は禁止</strong>です。出典の一覧は <a href="LICENSE.html">LICENSE.md</a> にあります。非公式であり、Pollen Robotics および Feetech とは関係ありません。</p>
+</body></html>

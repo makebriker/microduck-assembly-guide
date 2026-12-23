@@ -2,7 +2,7 @@
 
 Step-by-step assembly of the Microduck robot duck with 15 Feetech HD-1910 servos: legs, torso, neck and head. Every servo is numbered, every cable and screw is shown.
 
-Language: **English** · [Русский](README.ru.md)
+Language: **English** · [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [简体中文](README.zh.md)
 
 [Rotatable 3D version](https://makebriker.github.io/microduck-assembly-guide/#en) · [Printable PDF](pdf/microduck-hd1910-en.pdf)
 

@@ -2,7 +2,7 @@
 
 Пошаговая сборка робота-утки Microduck на 15 сервоприводах Feetech HD-1910: ноги, корпус, шея и голова. Каждый сервопривод пронумерован, показаны все кабели и винты.
 
-Язык: [English](README.md) · **Русский**
+Язык: [English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md) · **Русский** · [简体中文](README.zh.md)
 
 [3D-версия с вращением](https://makebriker.github.io/microduck-assembly-guide/#ru) · [PDF для печати](pdf/microduck-hd1910-ru.pdf)
 
