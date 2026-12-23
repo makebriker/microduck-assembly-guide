@@ -1,0 +1,619 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Microduck HD-1910: build guide in pictures</title><meta name="description" content="Step-by-step assembly of the Microduck robot duck with 15 Feetech HD-1910 servos: legs, torso, neck and head. Every servo is numbered, every cable and screw is shown."><meta property="og:title" content="Microduck HD-1910: build guide in pictures"><meta property="og:description" content="Step-by-step assembly of the Microduck robot duck with 15 Feetech HD-1910 servos: legs, torso, neck and head. Every servo is numbered, every cable and screw is shown."><meta property="og:type" content="article"><meta property="og:image" content="https://makebriker.github.io/microduck-assembly-guide/img/cover.webp"><link rel="canonical" href="https://makebriker.github.io/microduck-assembly-guide/en.html"><link rel="alternate" hreflang="en" href="https://makebriker.github.io/microduck-assembly-guide/en.html"><link rel="alternate" hreflang="ru" href="https://makebriker.github.io/microduck-assembly-guide/ru.html"><style>body{max-width:1100px;margin:0 auto;padding:16px;font:16px/1.5 system-ui,"DejaVu Sans","Liberation Sans",sans-serif;color:#111;background:#fff}img{display:block;max-width:100%;height:auto;margin:8px auto}h1{line-height:1.2;margin-top:1.4em}h1:first-child{margin-top:0}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #bbb;padding:4px 8px;text-align:left;vertical-align:top}blockquote{border-left:4px solid #d11;margin:12px 0;padding:2px 12px;background:#fff6f5}a{color:#0645ad}code{background:#f1f3f5;padding:0 4px;border-radius:4px;overflow-wrap:anywhere}section{border-top:1px solid #ddd;margin-top:28px}
+@page{size:A4 landscape;margin:11mm}@media print{body{max-width:none;padding:0;font-size:12px;line-height:1.4}table{display:table;width:100%}tr{break-inside:avoid}section{break-before:page;break-inside:avoid;border:0;margin:0}section h2{margin:0 0 4px;font-size:17px}section img{max-height:122mm;margin:0 auto}section ol,section p{margin:3px 0}h1{font-size:22px}h1[id]{break-before:page}h1[id]+p+section{break-before:auto}h2,h3{break-after:avoid}img{max-height:128mm}section+h1{break-before:page}}
+</style></head><body><h1>Microduck HD-1910: build guide in pictures</h1>
+<p>Step-by-step assembly of the Microduck robot duck with 15 Feetech HD-1910 servos: legs, torso, neck and head. Every servo is numbered, every cable and screw is shown.</p>
+<p>Language: <strong>English</strong> · <a href="ru.html">Русский</a></p>
+<p><a href="index.html#en">Rotatable 3D version</a> · <a href="pdf/microduck-hd1910-en.pdf">Printable PDF</a></p>
+<blockquote>
+<p><strong>Not yet built on real hardware by us: UNVERIFIED.</strong> Positions come from the 3D files. The order follows kissqy&#39;s photos of a real HD-1910 duck and kryakva&#39;s guide. Cable paths, boards and the battery are drawn approximately.</p>
+</blockquote>
+<p><img loading="lazy" src="img/cover.webp" alt="Microduck HD-1910"></p>
+<p><strong>Yellow number</strong> = servo you are handling now. <strong>White number</strong> = servo already fitted. <strong>Dashed number</strong> = servo hidden behind other parts. <strong>Red</strong> = screws. <strong>Magenta</strong> = cables. <strong>◎</strong> = bearing. <strong>⎯</strong> = servo cable. <strong>✓</strong> = how it looks when done. Left and right are the duck&#39;s own.</p>
+<h2>Contents</h2>
+<ul>
+<li><a href="#R"><strong>Right leg</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
+<li><a href="#L"><strong>Left leg</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
+<li><a href="#T"><strong>Torso and hips</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
+<li><a href="#H"><strong>Neck and head</strong></a>: <a href="#H1">H1</a> <a href="#H2">H2</a> <a href="#H3">H3</a> <a href="#H4">H4</a> <a href="#H5">H5</a> <a href="#H6">H6</a> <a href="#H7">H7</a> <a href="#H8">H8</a> <a href="#H9">H9</a> <a href="#H10">H10</a> <a href="#H11">H11</a> <a href="#H12">H12</a> <a href="#H13">H13</a></li>
+</ul>
+<h2>Servo numbers</h2>
+<p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
+<p>Give each servo its number <strong>one at a time</strong>, stick a label on it, and centre it at <strong>2048</strong> before you build. Never write a number while two servos with the same number share the cable.</p>
+<table>
+<thead>
+<tr>
+<th>Servo</th>
+<th>Joint</th>
+<th>Horn points</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>10</strong></td>
+<td>right hip, turn</td>
+<td>down</td>
+</tr>
+<tr>
+<td><strong>11</strong></td>
+<td>right hip, sideways</td>
+<td>front</td>
+</tr>
+<tr>
+<td><strong>12</strong></td>
+<td>right hip, forward/back</td>
+<td>towards the middle of the duck</td>
+</tr>
+<tr>
+<td><strong>13</strong></td>
+<td>right knee</td>
+<td>towards the middle of the duck</td>
+</tr>
+<tr>
+<td><strong>14</strong></td>
+<td>right ankle</td>
+<td>away from the middle</td>
+</tr>
+<tr>
+<td><strong>20</strong></td>
+<td>left hip, turn</td>
+<td>down</td>
+</tr>
+<tr>
+<td><strong>21</strong></td>
+<td>left hip, sideways</td>
+<td>front</td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td>left hip, forward/back</td>
+<td>towards the middle of the duck</td>
+</tr>
+<tr>
+<td><strong>23</strong></td>
+<td>left knee</td>
+<td>towards the middle of the duck</td>
+</tr>
+<tr>
+<td><strong>24</strong></td>
+<td>left ankle</td>
+<td>away from the middle</td>
+</tr>
+<tr>
+<td><strong>30</strong></td>
+<td>neck, forward/back</td>
+<td>left</td>
+</tr>
+<tr>
+<td><strong>31</strong></td>
+<td>head, nod</td>
+<td>left</td>
+</tr>
+<tr>
+<td><strong>32</strong></td>
+<td>head, turn</td>
+<td>down</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>head, tilt sideways</td>
+<td>front</td>
+</tr>
+<tr>
+<td><strong>34</strong></td>
+<td>beak</td>
+<td>left</td>
+</tr>
+</tbody></table>
+<h2>Wiring</h2>
+<p><img loading="lazy" src="img/wiring.webp" alt="HUB → 10–14, 20–24, 30–34 → HAT"></p>
+<ul>
+<li>Three chains leave the HUB: <strong>10 → 11 → 12 → 13 → 14</strong>, <strong>20 → 21 → 22 → 23 → 24</strong>, and <strong>30 → 31 → 32 → 33 → 34 → HAT</strong>.</li>
+<li>The two sockets on a servo are the same: either can be “in”.</li>
+<li>HD-1910 pins: <strong>1 signal, 2 V, 3 ground</strong>. The XL330 order is reversed, so never use an XL330 lead or adapter without metering it.</li>
+<li><strong>Servo 34 → HAT needs a crossover cable</strong> (2.0 mm plug to 2.5 mm plug, pins 1 and 3 swapped). Meter it before first power.</li>
+<li>Leg current runs from the HUB straight to the legs, never through the HAT (3 A at most).</li>
+<li>Fit a 5 A fuse and a switch between battery and HUB.</li>
+<li>Plug and unplug only with the power <strong>off</strong>. An HD-1910 must never see more than <strong>8.4 V</strong>; a full battery is exactly at that limit. On the bench use 7.4 V with a current limit.</li>
+</ul>
+<h2>Before you start</h2>
+<ul>
+<li>All 15 servos have their numbers, are labelled and stand at 2048. The horns have not moved since.</li>
+<li>Power is off and the battery is out until the last step.</li>
+<li>Rear discs: servos <strong>30 and 31 need the passive disc on the back</strong>, because screws go into it. kryakva removes it from the other servos. <strong>UNVERIFIED</strong> on our parts.</li>
+<li>Meter every servo cable: 1–1, 2–2, 3–3 connected and no other pair. All wires are black, and some cables are sold as “reverse”.</li>
+</ul>
+<p><strong>Counted from the steps.</strong> Screws: 11 × M2.5×6, 6 × M2×4, 102 × M2×5, 9 × M2×6, 4 × ⌀2.3–2.5 ?. Bearings: 3 × 10×15×3, 11 × 16×22×4. M2×4 is not in the BOM: buy it separately.</p>
+<h2>Screw length matters</h2>
+<p>The horn is only <strong>2.5 mm</strong> thick and the servo case starts 0.5 mm behind it. A screw that is too long presses on the case and <strong>jams or damages the servo</strong>. These sizes are calculated from Feetech&#39;s 3D model and our printed parts; none has been tried on real parts (<strong>UNVERIFIED</strong>).</p>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Steps</th>
+<th>Plastic under the head</th>
+<th>Goes in / room</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Into a horn</td>
+<td>R2, R3, R6, T8, T10, H2, H5</td>
+<td>2.6–3.0 mm</td>
+<td>2.0–2.4 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Into a horn or rear disc through thicker plastic</td>
+<td>H3, H11</td>
+<td>3.3–3.4 mm</td>
+<td>1.6–1.7 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Beak on its horn</td>
+<td>H8</td>
+<td>3.7–4.2 mm</td>
+<td>1.8–2.3 / 2.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Into a servo case</td>
+<td>R1, R4, T3, T7, H1, H4</td>
+<td>1.8–2.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Front plate</td>
+<td>T9</td>
+<td>1.5 mm</td>
+<td>3.5 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Trunk plate and back of the hip bracket</td>
+<td>T1, T9</td>
+<td>0.8–1.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×4</strong></td>
+</tr>
+<tr>
+<td>Trunk plate + battery holder tab</td>
+<td>T3</td>
+<td>3.4 mm</td>
+<td>2.6 / 3.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Ankle into foot</td>
+<td>R5</td>
+<td>1.5 mm</td>
+<td>4.5 / 12 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Plastic into plastic</td>
+<td>T6</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Plastic into plastic</td>
+<td>T7</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Plastic into plastic</td>
+<td>H7, H9, H12</td>
+<td>1.6–2.4 mm</td>
+<td>–</td>
+<td><strong>M2.5×6</strong></td>
+</tr>
+<tr>
+<td>Thigh cover, rear centre of the servo</td>
+<td>T11</td>
+<td>1.5 mm</td>
+<td>– / 4.1 mm</td>
+<td><strong>⌀2.3–2.5 ?</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Try one screw first</strong>, by hand. If it goes tight before the head sits down, take it out and use a shorter one. After every horn joint, turn the joint by hand: it must feel the same as before.</li>
+<li>Where the thicker plastic leaves M2×5 only 1.6 mm of grip, M2×6 would go in 2.6–2.7 mm. That is past the horn but just short of the case. Use it only if M2×5 does not hold, and only after trying it by hand.</li>
+<li>The BOM lists only self-tapping screws. The horn holes measure 1.6 mm, the usual size for an M2 <strong>machine</strong> thread. Look into a horn hole first: if you see a thread, use machine screws there.</li>
+</ul>
+<h1 id="R">Right leg</h1>
+<p>On the bench, without the torso.</p>
+<section id="R1"><h2>R1. Servos 12 and 13 on the thigh plate</h2>
+<p><img loading="lazy" src="img/R1.webp" alt="R1"></p>
+<ol>
+<li>Lay servo <strong>12</strong> and servo <strong>13</strong> side by side, horns the same way. 12 lies flat, 13 stands with its tail up.</li>
+<li>Put <code>upper_leg_rigidity_plate</code> over both horns. Each horn sits in the middle of its ring.</li>
+<li>Two screws into each servo.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both horns turn without touching the plate.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="R2"><h2>R2. Hip bracket on servo 12</h2>
+<p><img loading="lazy" src="img/R2.webp" alt="R2"></p>
+<ol>
+<li>Push a 16×22×4 bearing onto the round shoulder of <code>hip_l</code>.</li>
+<li>Servo 12 at 2048: set <code>hip_l</code> on its horn as drawn. The second round face points to the front of the duck.</li>
+<li>Four screws, in a cross pattern. The bearing ends up inside the ring of the plate.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The bracket sits flat on the horn and swings freely.</p>
+<p>⚠ <strong>Note:</strong> The file is called <code>hip_l</code> for both legs: it is the same part, not a left one.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="R3"><h2>R3. Shin on servo 13</h2>
+<p><img loading="lazy" src="img/R3.webp" alt="R3"></p>
+<ol>
+<li>Push a 16×22×4 bearing onto the round shoulder of <code>leg</code>.</li>
+<li>Servo 13 at 2048: hold the shin <strong>straight down</strong>.</li>
+<li>The four holes form an X, not a +. The horn has 8 holes, so they meet <strong>without moving the horn</strong>. Four screws.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The knee is straight at 2048.</p>
+<p>⚠ <strong>Note:</strong> If the holes do not meet, stop. Do not turn the horn or the servo to force a fit.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="R4"><h2>R4. Servo 14 on the shin</h2>
+<p><img loading="lazy" src="img/R4.webp" alt="R4"></p>
+<ol>
+<li>Servo <strong>14</strong> goes on the <strong>inner</strong> side of the shin, horn pointing <strong>outward</strong>, away from the shin.</li>
+<li>Its rear centre lines up with the round pivot at the bottom of the shin.</li>
+<li>Two screws through the shin into the servo.</li>
+</ol>
+<p>✓ <strong>Check:</strong> You can still reach both sockets of servo 14.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="R5"><h2>R5. The foot</h2>
+<p><img loading="lazy" src="img/R5.webp" alt="R5"></p>
+<ol>
+<li>Press the small 10×15×3 bearing into the <strong>inner</strong> wall of <code>ankle_right</code>, from inside.</li>
+<li>Drop <code>ankle_right</code> into <code>foot_right</code>. One M2×6 screw from above.</li>
+<li>Stretch the soft <code>sole_right</code> over the bottom.</li>
+</ol>
+<p>⚠ <strong>Note:</strong> Our <code>ankle_right</code> is one U-shaped piece. kissqy&#39;s version is two pieces, so the photos look different.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="R6"><h2>R6. Foot on servo 14</h2>
+<p><img loading="lazy" src="img/R6.webp" alt="R6"></p>
+<ol>
+<li>Bring the foot up from below. The pivot of the shin goes into the small bearing; the horn goes behind the wall with four holes.</li>
+<li>Servo 14 at 2048: hold the sole level.</li>
+<li>Four screws from the outside.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The foot tips forward and back freely, and the sole is level at 2048.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="R7"><h2>R7. Cables 12 → 13 → 14</h2>
+<p><img loading="lazy" src="img/R7.webp" alt="R7"></p>
+<ol>
+<li>One cable from the <strong>lower</strong> socket of 12 to the <strong>front</strong> socket of 13.</li>
+<li>One cable from the <strong>rear</strong> socket of 13 to the <strong>rear</strong> socket of 14.</li>
+<li>Leave the <strong>upper</strong> socket of 12 empty for step T10. The other socket of 14 stays empty: it is the end of the chain.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Bend knee and ankle all the way both ways. No cable goes tight or gets pinched.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="L">Left leg</h1>
+<p>The mirror image of the right leg: servos 20–24 in place of 10–14.</p>
+<section id="L1"><h2>L1. Servos 22 and 23 on the thigh plate</h2>
+<p><img loading="lazy" src="img/L1.webp" alt="L1"></p>
+<ol>
+<li>Lay servo <strong>22</strong> and servo <strong>23</strong> side by side, horns the same way. 22 lies flat, 23 stands with its tail up.</li>
+<li>Put <code>upper_leg_rigidity_plate</code> over both horns. Each horn sits in the middle of its ring.</li>
+<li>Two screws into each servo.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both horns turn without touching the plate.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="L2"><h2>L2. Hip bracket on servo 22</h2>
+<p><img loading="lazy" src="img/L2.webp" alt="L2"></p>
+<ol>
+<li>Push a 16×22×4 bearing onto the round shoulder of <code>hip_l</code>.</li>
+<li>Servo 22 at 2048: set <code>hip_l</code> on its horn as drawn. The second round face points to the front of the duck.</li>
+<li>Four screws, in a cross pattern. The bearing ends up inside the ring of the plate.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The bracket sits flat on the horn and swings freely.</p>
+<p>⚠ <strong>Note:</strong> The file is called <code>hip_l</code> for both legs: it is the same part, not a left one.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="L3"><h2>L3. Shin on servo 23</h2>
+<p><img loading="lazy" src="img/L3.webp" alt="L3"></p>
+<ol>
+<li>Push a 16×22×4 bearing onto the round shoulder of <code>leg</code>.</li>
+<li>Servo 23 at 2048: hold the shin <strong>straight down</strong>.</li>
+<li>The four holes form an X, not a +. The horn has 8 holes, so they meet <strong>without moving the horn</strong>. Four screws.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The knee is straight at 2048.</p>
+<p>⚠ <strong>Note:</strong> If the holes do not meet, stop. Do not turn the horn or the servo to force a fit.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="L4"><h2>L4. Servo 24 on the shin</h2>
+<p><img loading="lazy" src="img/L4.webp" alt="L4"></p>
+<ol>
+<li>Servo <strong>24</strong> goes on the <strong>inner</strong> side of the shin, horn pointing <strong>outward</strong>, away from the shin.</li>
+<li>Its rear centre lines up with the round pivot at the bottom of the shin.</li>
+<li>Two screws through the shin into the servo.</li>
+</ol>
+<p>✓ <strong>Check:</strong> You can still reach both sockets of servo 24.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="L5"><h2>L5. The foot</h2>
+<p><img loading="lazy" src="img/L5.webp" alt="L5"></p>
+<ol>
+<li>Press the small 10×15×3 bearing into the <strong>inner</strong> wall of <code>ankle_left</code>, from inside.</li>
+<li>Drop <code>ankle_left</code> into <code>foot_left</code>. One M2×6 screw from above.</li>
+<li>Stretch the soft <code>sole_left</code> over the bottom.</li>
+</ol>
+<p>⚠ <strong>Note:</strong> Our <code>ankle_left</code> is one U-shaped piece. kissqy&#39;s version is two pieces, so the photos look different.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="L6"><h2>L6. Foot on servo 24</h2>
+<p><img loading="lazy" src="img/L6.webp" alt="L6"></p>
+<ol>
+<li>Bring the foot up from below. The pivot of the shin goes into the small bearing; the horn goes behind the wall with four holes.</li>
+<li>Servo 24 at 2048: hold the sole level.</li>
+<li>Four screws from the outside.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The foot tips forward and back freely, and the sole is level at 2048.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="L7"><h2>L7. Cables 22 → 23 → 24</h2>
+<p><img loading="lazy" src="img/L7.webp" alt="L7"></p>
+<ol>
+<li>One cable from the <strong>lower</strong> socket of 22 to the <strong>front</strong> socket of 23.</li>
+<li>One cable from the <strong>rear</strong> socket of 23 to the <strong>rear</strong> socket of 24.</li>
+<li>Leave the <strong>upper</strong> socket of 22 empty for step T10. The other socket of 24 stays empty: it is the end of the chain.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Bend knee and ankle all the way both ways. No cable goes tight or gets pinched.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="T">Torso and hips</h1>
+<p>Set servo cables before parts cover them. The legs go on at the end of this chapter.</p>
+<section id="T1"><h2>T1. Servos 10 and 20 on the trunk plate</h2>
+<p><img loading="lazy" src="img/T1.webp" alt="T1"></p>
+<ol>
+<li>Set servo <strong>10</strong> in the right opening of <code>trunk_base</code> and servo <strong>20</strong> in the left one, <strong>horns DOWN</strong> through the holes. Small pins locate the front edges.</li>
+<li>One M2×4 screw from below into the <strong>outer</strong> rear hole of each servo.</li>
+<li>Leave the two <strong>inner</strong> rear holes empty: step T3 uses them.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Right means the duck&#39;s right. The servos stand above the plate, the horns are below it.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-01-studio.webp">torso-01</a></p>
+</section><section id="T2"><h2>T2. Leg cables through the slot</h2>
+<p><img loading="lazy" src="img/T2.webp" alt="T2"></p>
+<ol>
+<li>Plug one cable into the <strong>inner</strong> socket of servo 10 and one into the inner socket of servo 20.</li>
+<li>Pass both down through the slot in the plate. Label them <strong>11</strong> and <strong>21</strong>.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both cables hang below the plate, clear of the horns.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-02-studio.webp">torso-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-03-studio.webp">torso-03</a></p>
+</section><section id="T3"><h2>T3. Battery holder</h2>
+<p><img loading="lazy" src="img/T3.webp" alt="T3"></p>
+<ol>
+<li>Bring <code>power_support</code> up from the back. Its lower tabs go under the plate, its upper tabs over the servos.</li>
+<li>Two M2×6 screws from below through plate and tab.</li>
+<li>Two M2×5 screws from above into the servos.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The holder stands straight, and the leg cables are not pinched under the tabs.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a></p>
+</section><section id="T4"><h2>T4. HUB and its cables</h2>
+<p><img loading="lazy" src="img/T4.webp" alt="T4"></p>
+<ol>
+<li>Lay the HUB across servos 10 and 20.</li>
+<li>One cable each from the HUB to the <strong>outer</strong> sockets of 10 and 20.</li>
+<li>A third cable goes up for the neck. Label it <strong>30</strong>.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Meter the HUB before you close anything: no short between V and G, and the same pin order as the servos.</p>
+<p>⚠ <strong>Note:</strong> The HUB is a placeholder in the picture. kissqy fixes theirs with screws into their own holder; how our HUB kit fastens here is <strong>UNVERIFIED</strong>. Its solder side must not touch metal.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp">torso-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp">torso-05</a></p>
+</section><section id="T5"><h2>T5. Balance sensor (IMU)</h2>
+<p><img loading="lazy" src="img/T5.webp" alt="T5"></p>
+<ol>
+<li>Fix the BNO085 board flat on the front of the battery holder, just below the trunk plate. It must not move at all.</li>
+<li>Solder or plug its four-wire cable first: 3V3, GND, SDA, SCL.</li>
+<li>Lead that cable up through the slot in the plate, beside the neck cable. It ends at the HAT in the head.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The board is tight and square. Write down which way its arrows point: the software needs it.</p>
+<p>⚠ <strong>Note:</strong> The holder has four small holes 21.2 × 25.7 mm apart. Whether our two-hole board fits them is <strong>UNVERIFIED</strong>. A bus IMU (number 200) plugs into the HUB instead.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp">torso-06</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp">torso-08</a></p>
+</section><section id="T6"><h2>T6. Battery contact board</h2>
+<p><img loading="lazy" src="img/T6.webp" alt="T6"></p>
+<ol>
+<li>Put the banana board into the slot at the top of the holder, the two gold pins pointing into the battery bay.</li>
+<li>Lock it with <code>banana_pcb_locker</code> and two M2×5 screws.</li>
+<li>Lead the red and black wires to the HUB: + to V, − to G. Put the fuse and the switch in this pair.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Meter it: + reaches V, − reaches G, and there is no contact between the two.</p>
+<p>⚠ <strong>Note:</strong> Follow the printed marks and the meter, not the wire colours. The battery stays out.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-11-studio.webp">torso-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-rear-white.jpg">banana-battery-rear-white</a></p>
+</section><section id="T7"><h2>T7. Body shells</h2>
+<p><img loading="lazy" src="img/T7.webp" alt="T7"></p>
+<ol>
+<li>Close <code>left_shell</code> first, then <code>right_shell</code>. The neck and IMU cables come out of the top.</li>
+<li>One M2×5 from above through each shell into the rear of servos 10 and 20.</li>
+<li>One M2×6 at the back joins the two shells.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both gold pins stick into the bay without touching a shell. No cable is pinched. The battery path is clear.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-12-studio.webp">torso-12</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-13-studio.webp">torso-13</a></p>
+</section><section id="T8"><h2>T8. Hip brackets</h2>
+<p><img loading="lazy" src="img/T8.webp" alt="T8"></p>
+<ol>
+<li>Push a 16×22×4 bearing onto the round shoulder of each <code>yaw2roll</code>.</li>
+<li>Servos 10 and 20 at 2048: set the brackets on the horns, open side to the <strong>front</strong>. Lead the cables 11 and 21 past the brackets.</li>
+<li>Four screws each, from below.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both brackets turn freely.</p>
+<p>⚠ <strong>Note:</strong> Do this before servos 11 and 21: they cover these screws.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-14-studio.webp">torso-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-15-studio.webp">torso-15</a></p>
+</section><section id="T9"><h2>T9. Servos 11 and 21</h2>
+<p><img loading="lazy" src="img/T9.webp" alt="T9"></p>
+<ol>
+<li>Slide servo <strong>11</strong> into the right bracket and <strong>21</strong> into the left one, <strong>horns to the front</strong>, tails down.</li>
+<li>Two M2×4 screws each from the <strong>back</strong>.</li>
+<li>Front plate <code>bearing_roll</code>: two M2×5 at the top into the bracket, two at the bottom into the servo. Then push the 16×22×4 bearing onto its ring.</li>
+<li>Plug the waiting cables into the <strong>outer</strong> sockets of 11 and 21.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both hips swing sideways without pulling on the cable.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-16-studio.webp">torso-16</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-17-studio.webp">torso-17</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-18-studio.webp">torso-18</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-19-studio.webp">torso-19</a></p>
+</section><section id="T10"><h2>T10. Hang the legs</h2>
+<p><img loading="lazy" src="img/T10.webp" alt="T10"></p>
+<ol>
+<li>Servos 11, 12, 21 and 22 at 2048: hold each leg straight down.</li>
+<li>Put <code>hip_l</code> on the horn of 11 (right leg) or 21 (left leg). Four screws each from the <strong>front</strong>.</li>
+<li>One cable from the <strong>inner</strong> socket of 11 over the top of the leg to the <strong>upper</strong> socket of 12. The same from 21 to 22.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Swing each leg out, in, forward and back. The cable never goes tight.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-14-studio.webp">leg-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-15-studio.webp">leg-15</a></p>
+</section><section id="T11"><h2>T11. Thigh covers</h2>
+<p><img loading="lazy" src="img/T11.webp" alt="T11"></p>
+<ol>
+<li>Check all leg cables first: the covers close over the sockets of 12 and 22.</li>
+<li>Fit <code>right_upper_leg</code> and <code>left_upper_leg</code> from the outside.</li>
+<li>One screw into the rear centre of each servo 12, 13, 22 and 23.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Bend hips and knees all the way once more.</p>
+<p>⚠ <strong>Note:</strong> This screw size is <strong>UNVERIFIED</strong>. The hole is only about 4.1 mm deep and M2.5×6 looks 0.4 mm too long. kryakva uses M2.3×4 on their own cover. Do not force it.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-16-studio.webp">leg-16</a></p>
+</section><h1 id="H">Neck and head</h1>
+<p>The neck and head are built on the bench and go on the torso as one piece.</p>
+<section id="H1"><h2>H1. Neck: servos 30 and 31</h2>
+<p><img loading="lazy" src="img/H1.webp" alt="H1"></p>
+<ol>
+<li>Servo <strong>30</strong> below with its tail up, servo <strong>31</strong> above with its tail down, both horns to the <strong>left</strong>.</li>
+<li>One <code>neck</code> plate on each side, four M2×5 screws each.</li>
+<li>One short cable between 30 and 31.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both servos keep their rear disc. Both horns and both discs turn freely.</p>
+</section><section id="H2"><h2>H2. Neck fork on servo 32</h2>
+<p><img loading="lazy" src="img/H2.webp" alt="H2"></p>
+<ol>
+<li>Servo <strong>32</strong>: horn <strong>down</strong>, tail to the duck&#39;s right.</li>
+<li>Put the 16×22×4 bearing and <code>neck_pitch</code> on from below. Servo 32 at 2048: the fork opens downward, one arm left and one arm right.</li>
+<li>Four screws from below, between the arms.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The fork turns freely.</p>
+<p>⚠ <strong>Note:</strong> The original robot holds this bearing in an extra plate on servo 32 (<code>yaw_bearing_surface</code>). Our printed set has no such plate, so what holds the bearing is <strong>UNVERIFIED</strong>. Do this step before the neck goes in: it covers the screws.</p>
+</section><section id="H3"><h2>H3. Head bracket on servo 33</h2>
+<p><img loading="lazy" src="img/H3.webp" alt="H3"></p>
+<ol>
+<li>Servo <strong>33</strong>: horn to the <strong>front</strong>, tail to the duck&#39;s right.</li>
+<li>Put the first 16×22×4 bearing over the horn side, then <code>yaw_roll_motion</code> on the horn. Servo 33 at 2048: the bracket is level.</li>
+<li>Four screws from the front. Then push the second bearing onto the front shaft.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The bracket turns freely in both bearings.</p>
+<p>⚠ <strong>Note:</strong> Do this before servo 32 goes in: it covers these screws.</p>
+</section><section id="H4"><h2>H4. Servo 32 into the head bracket</h2>
+<p><img loading="lazy" src="img/H4.webp" alt="H4"></p>
+<ol>
+<li>Push servo <strong>32</strong> with its fork up into <code>yaw_roll_motion</code>.</li>
+<li>Four screws from above.</li>
+<li>One cable between 32 and 33.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Turn 32 and 33 by hand. The cable leaves enough slack for both.</p>
+</section><section id="H5"><h2>H5. Neck into the fork</h2>
+<p><img loading="lazy" src="img/H5.webp" alt="H5"></p>
+<ol>
+<li>Push the top of the neck up between the arms of <code>neck_pitch</code>. Servo 31 at 2048: the neck is in line with the fork.</li>
+<li>Four screws from the left into the horn of 31, four from the right into its rear disc.</li>
+<li>One cable between 31 and 32.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Nod and turn the head bracket. The cable must not catch in the fork.</p>
+</section><section id="H6"><h2>H6. Into the lower head shell</h2>
+<p><img loading="lazy" src="img/H6.webp" alt="H6"></p>
+<ol>
+<li>Press the 10×15×3 bearing into the duck&#39;s <strong>right</strong> side wall of <code>bottom_head_shell</code>.</li>
+<li>Lower the neck through the opening. The front and rear roll bearings drop into their half-round seats.</li>
+<li>Set servo <strong>34</strong> into its cradle on the left, horn to the <strong>left</strong>.</li>
+<li>One cable between 33 and 34.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Both roll bearings sit fully down. The head tilts sideways freely.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/head-lower-shell-studio.webp">head-lower-shell</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-bearing-studio.webp">beak-bearing</a></p>
+</section><section id="H7"><h2>H7. Motor support</h2>
+<p><img loading="lazy" src="img/H7.webp" alt="H7"></p>
+<ol>
+<li>Lay <code>motor_support</code> over servos 33 and 34 and the bearings.</li>
+<li>Four M2.5×6 screws from above.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Servo 34 cannot move, and the head still tilts freely. If it binds, loosen the screws and seat the bearings again.</p>
+</section><section id="H8"><h2>H8. Beak</h2>
+<p><img loading="lazy" src="img/H8.webp" alt="H8"></p>
+<ol>
+<li>Stick the soft <code>jaw_soft</code> onto <code>jaw</code> with double-sided tape.</li>
+<li>Bring the beak up from below. Its pin goes into the small bearing on the right, its four holes onto the horn of 34 on the left.</li>
+<li>Servo 34 at 2048: the beak is closed. Four M2×6 screws from the left.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The beak opens and closes without rubbing.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-installed-studio.webp">beak-installed</a></p>
+</section><section id="H9"><h2>H9. Face: eye, sensors, computer</h2>
+<p><img loading="lazy" src="img/H9.webp" alt="H9"></p>
+<ol>
+<li>Glue or tape the eye part <code>noenoeil</code> into <code>face_part</code>.</li>
+<li>ToF distance sensor first, then the camera.</li>
+<li>Plug the camera ribbon into the ZERO 3W. Then screw the ZERO on with four M2.5×6.</li>
+<li>Push the HAT onto the pins of the ZERO. Plug the four ToF wires into the HAT.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The ribbon is straight and locked, and nothing metal touches the back of the ZERO.</p>
+<p>⚠ <strong>Note:</strong> Check the plug order against the marks on your HAT and sensor. Generic four-wire cables have no fixed colours.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/01-tof-mount.jpg">01-tof-mount</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/02-camera-ribbon.jpg">02-camera-ribbon</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/03-zero-clearance.jpg">03-zero-clearance</a></p>
+</section><section id="H10"><h2>H10. Face and speaker into the head</h2>
+<p><img loading="lazy" src="img/H10.webp" alt="H10"></p>
+<ol>
+<li>Set the finished face into the front of the lower shell. Do not screw it: the two head shells clamp it.</li>
+<li>Fix the speaker flat behind the motor support, above servo 33, and plug it into the HAT.</li>
+<li><strong>Crossover cable</strong> from the free socket of 34 to the HAT.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Meter the crossover cable once more: battery voltage may appear only on the middle pin.</p>
+<p>⚠ <strong>Note:</strong> The black speaker wire is <strong>not</strong> ground. Never join it to G.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/04-hat-wiring.jpg">04-hat-wiring</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/05-head-overview.jpg">05-head-overview</a></p>
+</section><section id="H11"><h2>H11. Head onto the torso</h2>
+<p><img loading="lazy" src="img/H11.webp" alt="H11"></p>
+<ol>
+<li>Lower the neck between the two ears of the body shells. Servo 30 at 2048: the neck stands as drawn.</li>
+<li>Four screws from the left into the horn of 30, four from the right into its rear disc.</li>
+<li>Plug the waiting HUB cable into the free socket of 30.</li>
+<li>Lead the IMU cable up the neck to the HAT.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Move neck and head through the full range. Neither cable goes tight. Leave a loose loop at every joint.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg">05-head-neck</a></p>
+</section><section id="H12"><h2>H12. Close the head</h2>
+<p><img loading="lazy" src="img/H12.webp" alt="H12"></p>
+<ol>
+<li>Stick <code>soft_mouth_top</code> under the front edge with double-sided tape.</li>
+<li>Put <code>top_head_shell</code> on. It clamps the face.</li>
+<li>Three M2.5×6 screws from below.</li>
+</ol>
+<p>✓ <strong>Check:</strong> No cable is pinched. Beak, nod, turn and tilt still move freely.</p>
+</section><section id="H13"><h2>H13. Battery and first power</h2>
+<p><img loading="lazy" src="img/H13.webp" alt="H13"></p>
+<ol>
+<li>Put the duck on a <strong>stand</strong>, feet in the air. Switch off.</li>
+<li>Meter the battery: never above <strong>8.4 V</strong>.</li>
+<li>Slide the NP-F550 up from below until both gold pins sit in its contacts.</li>
+<li>Switch on and <strong>test the e-stop first</strong>. Only then calibrate and move.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Nothing gets warm, and Studio lists all 15 servos.</p>
+<p>⚠ <strong>Note:</strong> Smell, heat or a stuck servo: switch off at once and take the battery out.</p>
+<p>Real photos (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-front-white.jpg">banana-battery-front-white</a></p>
+</section><h1>Other ready-made guides</h1>
+<table>
+<thead>
+<tr>
+<th>Guide</th>
+<th>What it is</th>
+<th>Mind the difference</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/kissqy/Microduck-kissqy">kissqy/Microduck-kissqy</a></td>
+<td>Best photos of a real HD-1910 build</td>
+<td>Their own printed parts, some differ from ours</td>
+</tr>
+<tr>
+<td><a href="https://github.com/axsystemshq/kryakva">axsystemshq/kryakva</a></td>
+<td>Interactive 3D guide for HD-1910, English and Russian</td>
+<td>Redesigned parts: their screw lengths are not ours</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lsk0522/microduck">lsk0522/microduck</a></td>
+<td>35-page PDF in Korean with a screw table</td>
+<td>For the original XL330 parts</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fanhao375/microduck-replica-cad">fanhao375/microduck-replica-cad</a></td>
+<td>Source of our printed parts, with a 21-page manual</td>
+<td>Shows part views, not steps</td>
+</tr>
+</tbody></table>
+<h1>Credits and licence</h1>
+<p><strong>CC BY-NC-SA 4.0</strong>: share and adapt with credit and under the same licence, <strong>no commercial use</strong>. The full list of sources is in <a href="LICENSE.html">LICENSE.md</a>. Unofficial: not affiliated with Pollen Robotics or Feetech.</p>
+</body></html>

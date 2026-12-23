@@ -1,0 +1,622 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Microduck HD-1910: сборка в картинках</title><meta name="description" content="Пошаговая сборка робота-утки Microduck на 15 сервоприводах Feetech HD-1910: ноги, корпус, шея и голова. Каждый сервопривод пронумерован, показаны все кабели и винты."><meta property="og:title" content="Microduck HD-1910: сборка в картинках"><meta property="og:description" content="Пошаговая сборка робота-утки Microduck на 15 сервоприводах Feetech HD-1910: ноги, корпус, шея и голова. Каждый сервопривод пронумерован, показаны все кабели и винты."><meta property="og:type" content="article"><meta property="og:image" content="https://makebriker.github.io/microduck-assembly-guide/img/cover.webp"><link rel="canonical" href="https://makebriker.github.io/microduck-assembly-guide/ru.html"><link rel="alternate" hreflang="en" href="https://makebriker.github.io/microduck-assembly-guide/en.html"><link rel="alternate" hreflang="ru" href="https://makebriker.github.io/microduck-assembly-guide/ru.html"><style>body{max-width:1100px;margin:0 auto;padding:16px;font:16px/1.5 system-ui,"DejaVu Sans","Liberation Sans",sans-serif;color:#111;background:#fff}img{display:block;max-width:100%;height:auto;margin:8px auto}h1{line-height:1.2;margin-top:1.4em}h1:first-child{margin-top:0}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #bbb;padding:4px 8px;text-align:left;vertical-align:top}blockquote{border-left:4px solid #d11;margin:12px 0;padding:2px 12px;background:#fff6f5}a{color:#0645ad}code{background:#f1f3f5;padding:0 4px;border-radius:4px;overflow-wrap:anywhere}section{border-top:1px solid #ddd;margin-top:28px}
+@page{size:A4 landscape;margin:11mm}@media print{body{max-width:none;padding:0;font-size:12px;line-height:1.4}table{display:table;width:100%}tr{break-inside:avoid}section{break-before:page;break-inside:avoid;border:0;margin:0}section h2{margin:0 0 4px;font-size:17px}section img{max-height:122mm;margin:0 auto}section ol,section p{margin:3px 0}h1{font-size:22px}h1[id]{break-before:page}h1[id]+p+section{break-before:auto}h2,h3{break-after:avoid}img{max-height:128mm}section+h1{break-before:page}}
+</style></head><body><h1>Microduck HD-1910: сборка в картинках</h1>
+<p>Пошаговая сборка робота-утки Microduck на 15 сервоприводах Feetech HD-1910: ноги, корпус, шея и голова. Каждый сервопривод пронумерован, показаны все кабели и винты.</p>
+<p>Язык: <a href="en.html">English</a> · <strong>Русский</strong></p>
+<p><a href="index.html#ru">3D-версия с вращением</a> · <a href="pdf/microduck-hd1910-ru.pdf">PDF для печати</a></p>
+<blockquote>
+<p>Машинный перевод, носитель языка его ещё не проверял. Если что-то непонятно, верен английский текст.</p>
+</blockquote>
+<blockquote>
+<p><strong>На реальном железе мы это ещё не собирали: UNVERIFIED (не проверено).</strong> Положения деталей взяты из 3D-файлов. Порядок сборки — по фотографиям настоящей утки на HD-1910 от kissqy и инструкции kryakva. Кабели, платы и аккумулятор нарисованы приблизительно.</p>
+</blockquote>
+<p><img loading="lazy" src="img/cover.webp" alt="Microduck HD-1910"></p>
+<p><strong>Жёлтый номер</strong> — сервопривод, с которым вы сейчас работаете. <strong>Белый номер</strong> — уже установленный. <strong>Пунктирный номер</strong> — закрыт другими деталями. <strong>Красное</strong> — винты. <strong>Пурпурное</strong> — кабели. <strong>◎</strong> — подшипник. <strong>⎯</strong> — кабель сервопривода. <strong>✓</strong> — как выглядит готовый шаг. Право и лево — с точки зрения самой утки.</p>
+<h2>Содержание</h2>
+<ul>
+<li><a href="#R"><strong>Правая нога</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
+<li><a href="#L"><strong>Левая нога</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
+<li><a href="#T"><strong>Корпус и бёдра</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
+<li><a href="#H"><strong>Шея и голова</strong></a>: <a href="#H1">H1</a> <a href="#H2">H2</a> <a href="#H3">H3</a> <a href="#H4">H4</a> <a href="#H5">H5</a> <a href="#H6">H6</a> <a href="#H7">H7</a> <a href="#H8">H8</a> <a href="#H9">H9</a> <a href="#H10">H10</a> <a href="#H11">H11</a> <a href="#H12">H12</a> <a href="#H13">H13</a></li>
+</ul>
+<h2>Номера сервоприводов</h2>
+<p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
+<p>Присваивайте номера <strong>по одному</strong>, наклейте на каждый сервопривод метку и до сборки выставьте его в центр, <strong>2048</strong>. Никогда не записывайте номер, если на одном кабеле есть два сервопривода с одинаковым номером.</p>
+<table>
+<thead>
+<tr>
+<th>Сервопривод</th>
+<th>Сустав</th>
+<th>Куда смотрит качалка</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>10</strong></td>
+<td>правое бедро, поворот</td>
+<td>вниз</td>
+</tr>
+<tr>
+<td><strong>11</strong></td>
+<td>правое бедро, вбок</td>
+<td>вперёд</td>
+</tr>
+<tr>
+<td><strong>12</strong></td>
+<td>правое бедро, вперёд/назад</td>
+<td>к середине утки</td>
+</tr>
+<tr>
+<td><strong>13</strong></td>
+<td>правое колено</td>
+<td>к середине утки</td>
+</tr>
+<tr>
+<td><strong>14</strong></td>
+<td>правая лодыжка</td>
+<td>от середины наружу</td>
+</tr>
+<tr>
+<td><strong>20</strong></td>
+<td>левое бедро, поворот</td>
+<td>вниз</td>
+</tr>
+<tr>
+<td><strong>21</strong></td>
+<td>левое бедро, вбок</td>
+<td>вперёд</td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td>левое бедро, вперёд/назад</td>
+<td>к середине утки</td>
+</tr>
+<tr>
+<td><strong>23</strong></td>
+<td>левое колено</td>
+<td>к середине утки</td>
+</tr>
+<tr>
+<td><strong>24</strong></td>
+<td>левая лодыжка</td>
+<td>от середины наружу</td>
+</tr>
+<tr>
+<td><strong>30</strong></td>
+<td>шея, вперёд/назад</td>
+<td>влево</td>
+</tr>
+<tr>
+<td><strong>31</strong></td>
+<td>голова, кивок</td>
+<td>влево</td>
+</tr>
+<tr>
+<td><strong>32</strong></td>
+<td>голова, поворот</td>
+<td>вниз</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>голова, наклон вбок</td>
+<td>вперёд</td>
+</tr>
+<tr>
+<td><strong>34</strong></td>
+<td>клюв</td>
+<td>влево</td>
+</tr>
+</tbody></table>
+<h2>Проводка</h2>
+<p><img loading="lazy" src="img/wiring.webp" alt="HUB → 10–14, 20–24, 30–34 → HAT"></p>
+<ul>
+<li>От HUB идут три цепочки: <strong>10 → 11 → 12 → 13 → 14</strong>, <strong>20 → 21 → 22 → 23 → 24</strong> и <strong>30 → 31 → 32 → 33 → 34 → HAT</strong>.</li>
+<li>Два разъёма на сервоприводе одинаковы: любой может быть «входом».</li>
+<li>Контакты HD-1910: <strong>1 сигнал, 2 V, 3 земля</strong>. У XL330 порядок обратный, поэтому не используйте кабель или переходник от XL330, не прозвонив его.</li>
+<li><strong>Для 34 → HAT нужен перекрёстный кабель</strong> (разъём 2.0 мм на разъём 2.5 мм, контакты 1 и 3 поменяны местами). Прозвоните его до первого включения.</li>
+<li>Ток ног идёт от HUB прямо к ногам и никогда не проходит через HAT (не больше 3 A).</li>
+<li>Между аккумулятором и HUB поставьте предохранитель 5 A и выключатель.</li>
+<li>Подключайте и отключайте разъёмы только при <strong>выключенном</strong> питании. На HD-1910 нельзя подавать больше <strong>8.4 V</strong>; полностью заряженный аккумулятор даёт ровно этот предел. На столе используйте 7.4 V с ограничением тока.</li>
+</ul>
+<h2>Перед началом</h2>
+<ul>
+<li>У всех 15 сервоприводов есть номера и метки, все стоят на 2048. После этого качалки не сдвигались.</li>
+<li>До последнего шага питание выключено, аккумулятор вынут.</li>
+<li>Задние диски: сервоприводам <strong>30 и 31 нужен пассивный диск сзади</strong>, в него вкручиваются винты. С остальных kryakva его снимает. На наших деталях — <strong>UNVERIFIED</strong>.</li>
+<li>Прозвоните каждый кабель: соединены 1–1, 2–2, 3–3 и никакие другие пары. Все провода чёрные, а некоторые кабели продаются как «reverse» (обратные).</li>
+</ul>
+<p><strong>Подсчитано по шагам.</strong> Винты: 11 × M2.5×6, 6 × M2×4, 102 × M2×5, 9 × M2×6, 4 × ⌀2.3–2.5 ?. Подшипники: 3 × 10×15×3, 11 × 16×22×4. Винтов M2×4 нет в списке покупок (BOM): купите их отдельно.</p>
+<h2>Длина винта важна</h2>
+<p>Толщина качалки всего <strong>2.5 мм</strong>, а корпус сервопривода начинается через 0.5 мм за ней. Слишком длинный винт упрётся в корпус и <strong>заклинит или повредит сервопривод</strong>. Размеры рассчитаны по 3D-модели Feetech и нашим печатным деталям; на реальных деталях ни один не проверен (<strong>UNVERIFIED</strong>).</p>
+<table>
+<thead>
+<tr>
+<th>Где</th>
+<th>Шаги</th>
+<th>Пластик под головкой</th>
+<th>Входит / есть места</th>
+<th>Винт</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>В качалку</td>
+<td>R2, R3, R6, T8, T10, H2, H5</td>
+<td>2.6–3.0 mm</td>
+<td>2.0–2.4 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>В качалку или задний диск через более толстый пластик</td>
+<td>H3, H11</td>
+<td>3.3–3.4 mm</td>
+<td>1.6–1.7 / 2.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Клюв на качалке</td>
+<td>H8</td>
+<td>3.7–4.2 mm</td>
+<td>1.8–2.3 / 2.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>В корпус сервопривода</td>
+<td>R1, R4, T3, T7, H1, H4</td>
+<td>1.8–2.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Передняя пластина</td>
+<td>T9</td>
+<td>1.5 mm</td>
+<td>3.5 / 3.5 mm</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Пластина корпуса и задняя стенка кронштейна бедра</td>
+<td>T1, T9</td>
+<td>0.8–1.0 mm</td>
+<td>3.0–3.2 / 3.5 mm</td>
+<td><strong>M2×4</strong></td>
+</tr>
+<tr>
+<td>Пластина корпуса + лапка держателя аккумулятора</td>
+<td>T3</td>
+<td>3.4 mm</td>
+<td>2.6 / 3.5 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Лодыжка в стопу</td>
+<td>R5</td>
+<td>1.5 mm</td>
+<td>4.5 / 12 mm</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Пластик в пластик</td>
+<td>T6</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×5</strong></td>
+</tr>
+<tr>
+<td>Пластик в пластик</td>
+<td>T7</td>
+<td>–</td>
+<td>–</td>
+<td><strong>M2×6</strong></td>
+</tr>
+<tr>
+<td>Пластик в пластик</td>
+<td>H7, H9, H12</td>
+<td>1.6–2.4 mm</td>
+<td>–</td>
+<td><strong>M2.5×6</strong></td>
+</tr>
+<tr>
+<td>Крышка бедра, задний центр сервопривода</td>
+<td>T11</td>
+<td>1.5 mm</td>
+<td>– / 4.1 mm</td>
+<td><strong>⌀2.3–2.5 ?</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Сначала попробуйте один винт</strong>, вручную. Если он пошёл туго раньше, чем села головка, выкрутите его и возьмите короче. После каждого соединения с качалкой поверните сустав рукой: он должен двигаться так же, как раньше.</li>
+<li>Там, где из-за толстого пластика M2×5 входит всего на 1.6 мм, M2×6 вошёл бы на 2.6–2.7 мм. Это дальше качалки, но чуть не доходит до корпуса. Берите его, только если M2×5 не держит, и только после пробы вручную.</li>
+<li>В BOM есть только саморезы. Отверстия в качалке — 1.6 мм, обычный размер под <strong>метрическую</strong> резьбу M2. Сначала загляните в отверстие: если видна резьба, берите винты с метрической резьбой.</li>
+</ul>
+<h1 id="R">Правая нога</h1>
+<p>Собирается на столе, отдельно от корпуса.</p>
+<section id="R1"><h2>R1. Сервоприводы 12 и 13 на пластине бедра</h2>
+<p><img loading="lazy" src="img/R1.webp" alt="R1"></p>
+<ol>
+<li>Положите сервоприводы <strong>12</strong> и <strong>13</strong> рядом, качалками в одну сторону. 12 лежит, 13 стоит хвостом вверх.</li>
+<li>Наденьте <code>upper_leg_rigidity_plate</code> на обе качалки. Каждая качалка — в центре своего кольца.</li>
+<li>По два винта в каждый сервопривод.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Обе качалки вращаются, не задевая пластину.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="R2"><h2>R2. Кронштейн бедра на сервопривод 12</h2>
+<p><img loading="lazy" src="img/R2.webp" alt="R2"></p>
+<ol>
+<li>Наденьте подшипник 16×22×4 на круглый выступ <code>hip_l</code>.</li>
+<li>Сервопривод 12 на 2048: поставьте <code>hip_l</code> на качалку, как на рисунке. Вторая круглая площадка смотрит вперёд по ходу утки.</li>
+<li>Четыре винта крест-накрест. Подшипник окажется внутри кольца пластины.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Кронштейн плотно лежит на качалке и свободно качается.</p>
+<p>⚠ <strong>Важно:</strong> Файл называется <code>hip_l</code> для обеих ног: это одна и та же деталь, а не левая.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="R3"><h2>R3. Голень на сервопривод 13</h2>
+<p><img loading="lazy" src="img/R3.webp" alt="R3"></p>
+<ol>
+<li>Наденьте подшипник 16×22×4 на круглый выступ <code>leg</code>.</li>
+<li>Сервопривод 13 на 2048: держите голень <strong>строго вниз</strong>.</li>
+<li>Четыре отверстия образуют X, а не +. В качалке 8 отверстий, поэтому они совпадут, <strong>если качалку не двигать</strong>. Четыре винта.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> На 2048 колено прямое.</p>
+<p>⚠ <strong>Важно:</strong> Если отверстия не совпадают, остановитесь. Не поворачивайте качалку или сервопривод, чтобы подогнать.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="R4"><h2>R4. Сервопривод 14 на голень</h2>
+<p><img loading="lazy" src="img/R4.webp" alt="R4"></p>
+<ol>
+<li>Сервопривод <strong>14</strong> ставится с <strong>внутренней</strong> стороны голени, качалкой <strong>наружу</strong>, от голени.</li>
+<li>Его задний центр совпадает с круглой осью внизу голени.</li>
+<li>Два винта через голень в сервопривод.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> До обоих разъёмов сервопривода 14 можно дотянуться.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="R5"><h2>R5. Стопа</h2>
+<p><img loading="lazy" src="img/R5.webp" alt="R5"></p>
+<ol>
+<li>Вдавите малый подшипник 10×15×3 во <strong>внутреннюю</strong> стенку <code>ankle_right</code>, изнутри.</li>
+<li>Вставьте <code>ankle_right</code> в <code>foot_right</code>. Один винт M2×6 сверху.</li>
+<li>Натяните мягкую <code>sole_right</code> на низ.</li>
+</ol>
+<p>⚠ <strong>Важно:</strong> Наша <code>ankle_right</code> — одна П-образная деталь. У kissqy их две, поэтому на фото всё выглядит иначе.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="R6"><h2>R6. Стопа на сервопривод 14</h2>
+<p><img loading="lazy" src="img/R6.webp" alt="R6"></p>
+<ol>
+<li>Подведите стопу снизу. Ось голени входит в малый подшипник, качалка — за стенку с четырьмя отверстиями.</li>
+<li>Сервопривод 14 на 2048: держите подошву ровно.</li>
+<li>Четыре винта снаружи.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Стопа свободно наклоняется вперёд и назад, на 2048 подошва ровная.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="R7"><h2>R7. Кабели 12 → 13 → 14</h2>
+<p><img loading="lazy" src="img/R7.webp" alt="R7"></p>
+<ol>
+<li>Один кабель из <strong>нижнего</strong> разъёма 12 в <strong>передний</strong> разъём 13.</li>
+<li>Один кабель из <strong>заднего</strong> разъёма 13 в <strong>задний</strong> разъём 14.</li>
+<li><strong>Верхний</strong> разъём 12 оставьте свободным для шага T10. Второй разъём 14 остаётся пустым: это конец цепочки.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Согните колено и лодыжку до упора в обе стороны. Кабели не натягиваются и не зажимаются.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="L">Левая нога</h1>
+<p>Зеркальная копия правой ноги: сервоприводы 20–24 вместо 10–14.</p>
+<section id="L1"><h2>L1. Сервоприводы 22 и 23 на пластине бедра</h2>
+<p><img loading="lazy" src="img/L1.webp" alt="L1"></p>
+<ol>
+<li>Положите сервоприводы <strong>22</strong> и <strong>23</strong> рядом, качалками в одну сторону. 22 лежит, 23 стоит хвостом вверх.</li>
+<li>Наденьте <code>upper_leg_rigidity_plate</code> на обе качалки. Каждая качалка — в центре своего кольца.</li>
+<li>По два винта в каждый сервопривод.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Обе качалки вращаются, не задевая пластину.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-01-studio.webp">leg-01</a></p>
+</section><section id="L2"><h2>L2. Кронштейн бедра на сервопривод 22</h2>
+<p><img loading="lazy" src="img/L2.webp" alt="L2"></p>
+<ol>
+<li>Наденьте подшипник 16×22×4 на круглый выступ <code>hip_l</code>.</li>
+<li>Сервопривод 22 на 2048: поставьте <code>hip_l</code> на качалку, как на рисунке. Вторая круглая площадка смотрит вперёд по ходу утки.</li>
+<li>Четыре винта крест-накрест. Подшипник окажется внутри кольца пластины.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Кронштейн плотно лежит на качалке и свободно качается.</p>
+<p>⚠ <strong>Важно:</strong> Файл называется <code>hip_l</code> для обеих ног: это одна и та же деталь, а не левая.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-02-studio.webp">leg-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-03-studio.webp">leg-03</a></p>
+</section><section id="L3"><h2>L3. Голень на сервопривод 23</h2>
+<p><img loading="lazy" src="img/L3.webp" alt="L3"></p>
+<ol>
+<li>Наденьте подшипник 16×22×4 на круглый выступ <code>leg</code>.</li>
+<li>Сервопривод 23 на 2048: держите голень <strong>строго вниз</strong>.</li>
+<li>Четыре отверстия образуют X, а не +. В качалке 8 отверстий, поэтому они совпадут, <strong>если качалку не двигать</strong>. Четыре винта.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> На 2048 колено прямое.</p>
+<p>⚠ <strong>Важно:</strong> Если отверстия не совпадают, остановитесь. Не поворачивайте качалку или сервопривод, чтобы подогнать.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-04-studio.webp">leg-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-05-studio.webp">leg-05</a></p>
+</section><section id="L4"><h2>L4. Сервопривод 24 на голень</h2>
+<p><img loading="lazy" src="img/L4.webp" alt="L4"></p>
+<ol>
+<li>Сервопривод <strong>24</strong> ставится с <strong>внутренней</strong> стороны голени, качалкой <strong>наружу</strong>, от голени.</li>
+<li>Его задний центр совпадает с круглой осью внизу голени.</li>
+<li>Два винта через голень в сервопривод.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> До обоих разъёмов сервопривода 24 можно дотянуться.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-06-studio.webp">leg-06</a></p>
+</section><section id="L5"><h2>L5. Стопа</h2>
+<p><img loading="lazy" src="img/L5.webp" alt="L5"></p>
+<ol>
+<li>Вдавите малый подшипник 10×15×3 во <strong>внутреннюю</strong> стенку <code>ankle_left</code>, изнутри.</li>
+<li>Вставьте <code>ankle_left</code> в <code>foot_left</code>. Один винт M2×6 сверху.</li>
+<li>Натяните мягкую <code>sole_left</code> на низ.</li>
+</ol>
+<p>⚠ <strong>Важно:</strong> Наша <code>ankle_left</code> — одна П-образная деталь. У kissqy их две, поэтому на фото всё выглядит иначе.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-07-studio.webp">leg-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-08-studio.webp">leg-08</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-09-studio.webp">leg-09</a></p>
+</section><section id="L6"><h2>L6. Стопа на сервопривод 24</h2>
+<p><img loading="lazy" src="img/L6.webp" alt="L6"></p>
+<ol>
+<li>Подведите стопу снизу. Ось голени входит в малый подшипник, качалка — за стенку с четырьмя отверстиями.</li>
+<li>Сервопривод 24 на 2048: держите подошву ровно.</li>
+<li>Четыре винта снаружи.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Стопа свободно наклоняется вперёд и назад, на 2048 подошва ровная.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-10-studio.webp">leg-10</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-11-studio.webp">leg-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-12-studio.webp">leg-12</a></p>
+</section><section id="L7"><h2>L7. Кабели 22 → 23 → 24</h2>
+<p><img loading="lazy" src="img/L7.webp" alt="L7"></p>
+<ol>
+<li>Один кабель из <strong>нижнего</strong> разъёма 22 в <strong>передний</strong> разъём 23.</li>
+<li>Один кабель из <strong>заднего</strong> разъёма 23 в <strong>задний</strong> разъём 24.</li>
+<li><strong>Верхний</strong> разъём 22 оставьте свободным для шага T10. Второй разъём 24 остаётся пустым: это конец цепочки.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Согните колено и лодыжку до упора в обе стороны. Кабели не натягиваются и не зажимаются.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-13-studio.webp">leg-13</a></p>
+</section><h1 id="T">Корпус и бёдра</h1>
+<p>Подключайте кабели до того, как их закроют детали. Ноги ставятся в конце этой главы.</p>
+<section id="T1"><h2>T1. Сервоприводы 10 и 20 на пластине корпуса</h2>
+<p><img loading="lazy" src="img/T1.webp" alt="T1"></p>
+<ol>
+<li>Поставьте сервопривод <strong>10</strong> в правое окно <code>trunk_base</code>, а <strong>20</strong> — в левое, <strong>качалками ВНИЗ</strong> через отверстия. Маленькие штифты задают положение переднего края.</li>
+<li>По одному винту M2×4 снизу во <strong>внешнее</strong> заднее отверстие каждого сервопривода.</li>
+<li>Два <strong>внутренних</strong> задних отверстия оставьте пустыми: они нужны в шаге T3.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Право — это право самой утки. Сервоприводы стоят над пластиной, качалки под ней.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-01-studio.webp">torso-01</a></p>
+</section><section id="T2"><h2>T2. Кабели ног через прорезь</h2>
+<p><img loading="lazy" src="img/T2.webp" alt="T2"></p>
+<ol>
+<li>Вставьте один кабель во <strong>внутренний</strong> разъём сервопривода 10 и один во внутренний разъём 20.</li>
+<li>Пропустите оба вниз через прорезь пластины. Подпишите их <strong>11</strong> и <strong>21</strong>.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Оба кабеля свисают под пластиной и не касаются качалок.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-02-studio.webp">torso-02</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-03-studio.webp">torso-03</a></p>
+</section><section id="T3"><h2>T3. Держатель аккумулятора</h2>
+<p><img loading="lazy" src="img/T3.webp" alt="T3"></p>
+<ol>
+<li>Подведите <code>power_support</code> сзади. Нижние лапки идут под пластину, верхние — поверх сервоприводов.</li>
+<li>Два винта M2×6 снизу через лапку и пластину.</li>
+<li>Два винта M2×5 сверху в сервоприводы.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Держатель стоит прямо, кабели ног не зажаты лапками.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a></p>
+</section><section id="T4"><h2>T4. HUB и его кабели</h2>
+<p><img loading="lazy" src="img/T4.webp" alt="T4"></p>
+<ol>
+<li>Положите HUB поперёк на сервоприводы 10 и 20.</li>
+<li>По одному кабелю от HUB во <strong>внешние</strong> разъёмы 10 и 20.</li>
+<li>Третий кабель идёт вверх, к шее. Подпишите его <strong>30</strong>.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Прозвоните HUB, пока всё открыто: нет замыкания между V и G, порядок контактов такой же, как у сервоприводов.</p>
+<p>⚠ <strong>Важно:</strong> HUB на рисунке условный. kissqy крепит свой винтами к собственному держателю; как крепится наш комплект HUB — <strong>UNVERIFIED</strong>. Сторона с пайкой не должна касаться металла.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp">torso-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp">torso-05</a></p>
+</section><section id="T5"><h2>T5. Датчик равновесия (IMU)</h2>
+<p><img loading="lazy" src="img/T5.webp" alt="T5"></p>
+<ol>
+<li>Закрепите плату BNO085 плашмя на передней стороне держателя аккумулятора, сразу под пластиной корпуса. Она не должна шевелиться совсем.</li>
+<li>Сначала припаяйте или подключите её четырёхпроводной кабель: 3V3, GND, SDA, SCL.</li>
+<li>Проведите этот кабель вверх через прорезь пластины, рядом с кабелем шеи. Он заканчивается на HAT в голове.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Плата стоит плотно и ровно. Запишите, куда смотрят стрелки осей: это нужно программе.</p>
+<p>⚠ <strong>Важно:</strong> В держателе четыре маленьких отверстия с шагом 21.2 × 25.7 мм. Подойдёт ли к ним наша плата с двумя отверстиями — <strong>UNVERIFIED</strong>. IMU с шиной сервоприводов (номер 200) подключается вместо этого к HUB.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp">torso-06</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp">torso-08</a></p>
+</section><section id="T6"><h2>T6. Плата контактов аккумулятора</h2>
+<p><img loading="lazy" src="img/T6.webp" alt="T6"></p>
+<ol>
+<li>Вставьте плату с «бананами» в прорезь вверху держателя, двумя золотыми штырями внутрь отсека аккумулятора.</li>
+<li>Зафиксируйте её деталью <code>banana_pcb_locker</code> и двумя винтами M2×5.</li>
+<li>Проведите красный и чёрный провода к HUB: + к V, − к G. В эту пару поставьте предохранитель и выключатель.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Прозвоните: + доходит до V, − до G, между собой они не соединены.</p>
+<p>⚠ <strong>Важно:</strong> Верьте надписям на плате и мультиметру, а не цвету проводов. Аккумулятор пока не вставляйте.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-07-studio.webp">torso-07</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-11-studio.webp">torso-11</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-rear-white.jpg">banana-battery-rear-white</a></p>
+</section><section id="T7"><h2>T7. Половины корпуса</h2>
+<p><img loading="lazy" src="img/T7.webp" alt="T7"></p>
+<ol>
+<li>Сначала закройте <code>left_shell</code>, затем <code>right_shell</code>. Кабели шеи и IMU выходят сверху.</li>
+<li>По одному винту M2×5 сверху через каждую половину в заднюю часть сервоприводов 10 и 20.</li>
+<li>Один винт M2×6 сзади стягивает половины.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Оба золотых штыря выступают в отсек и не касаются корпуса. Кабели не зажаты. Путь аккумулятора свободен.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-12-studio.webp">torso-12</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-13-studio.webp">torso-13</a></p>
+</section><section id="T8"><h2>T8. Кронштейны бёдер</h2>
+<p><img loading="lazy" src="img/T8.webp" alt="T8"></p>
+<ol>
+<li>Наденьте подшипник 16×22×4 на круглый выступ каждого <code>yaw2roll</code>.</li>
+<li>Сервоприводы 10 и 20 на 2048: поставьте кронштейны на качалки открытой стороной <strong>вперёд</strong>. Кабели 11 и 21 проведите мимо кронштейнов.</li>
+<li>По четыре винта снизу.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Оба кронштейна свободно вращаются.</p>
+<p>⚠ <strong>Важно:</strong> Сделайте это до установки 11 и 21: они закроют эти винты.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-14-studio.webp">torso-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-15-studio.webp">torso-15</a></p>
+</section><section id="T9"><h2>T9. Сервоприводы 11 и 21</h2>
+<p><img loading="lazy" src="img/T9.webp" alt="T9"></p>
+<ol>
+<li>Вставьте сервопривод <strong>11</strong> в правый кронштейн, а <strong>21</strong> — в левый, <strong>качалками вперёд</strong>, хвостом вниз.</li>
+<li>По два винта M2×4 <strong>сзади</strong>.</li>
+<li>Передняя пластина <code>bearing_roll</code>: два винта M2×5 вверху в кронштейн, два внизу в сервопривод. Затем наденьте на её кольцо подшипник 16×22×4.</li>
+<li>Вставьте ожидающие кабели во <strong>внешние</strong> разъёмы 11 и 21.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Оба бедра качаются вбок и не тянут кабель.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-16-studio.webp">torso-16</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-17-studio.webp">torso-17</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-18-studio.webp">torso-18</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-19-studio.webp">torso-19</a></p>
+</section><section id="T10"><h2>T10. Установка ног</h2>
+<p><img loading="lazy" src="img/T10.webp" alt="T10"></p>
+<ol>
+<li>Сервоприводы 11, 12, 21 и 22 на 2048: держите каждую ногу строго вниз.</li>
+<li>Поставьте <code>hip_l</code> на качалку 11 (правая нога) или 21 (левая нога). По четыре винта <strong>спереди</strong>.</li>
+<li>Один кабель из <strong>внутреннего</strong> разъёма 11 поверх ноги в <strong>верхний</strong> разъём 12. Так же от 21 к 22.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Покачайте каждую ногу наружу, внутрь, вперёд и назад. Кабель нигде не натягивается.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-14-studio.webp">leg-14</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-15-studio.webp">leg-15</a></p>
+</section><section id="T11"><h2>T11. Крышки бёдер</h2>
+<p><img loading="lazy" src="img/T11.webp" alt="T11"></p>
+<ol>
+<li>Сначала проверьте все кабели ног: крышки закроют разъёмы 12 и 22.</li>
+<li>Наденьте <code>right_upper_leg</code> и <code>left_upper_leg</code> снаружи.</li>
+<li>По одному винту в задний центр сервоприводов 12, 13, 22 и 23.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Ещё раз согните бёдра и колени до упора.</p>
+<p>⚠ <strong>Важно:</strong> Размер этого винта — <strong>UNVERIFIED</strong>. Глубина отверстия всего около 4.1 мм, и M2.5×6, похоже, длиннее на 0.4 мм. kryakva на своей крышке использует M2.3×4. Не закручивайте с силой.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/leg-16-studio.webp">leg-16</a></p>
+</section><h1 id="H">Шея и голова</h1>
+<p>Шея и голова собираются на столе и ставятся на корпус целиком.</p>
+<section id="H1"><h2>H1. Шея: сервоприводы 30 и 31</h2>
+<p><img loading="lazy" src="img/H1.webp" alt="H1"></p>
+<ol>
+<li>Сервопривод <strong>30</strong> внизу хвостом вверх, <strong>31</strong> над ним хвостом вниз, обе качалки <strong>влево</strong>.</li>
+<li>По одной пластине <code>neck</code> с каждой стороны, по четыре винта M2×5.</li>
+<li>Один короткий кабель между 30 и 31.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> У обоих сервоприводов остаётся задний диск. Обе качалки и оба диска свободно вращаются.</p>
+</section><section id="H2"><h2>H2. Вилка шеи на сервопривод 32</h2>
+<p><img loading="lazy" src="img/H2.webp" alt="H2"></p>
+<ol>
+<li>Сервопривод <strong>32</strong>: качалка <strong>вниз</strong>, хвост к правому боку утки.</li>
+<li>Поставьте снизу подшипник 16×22×4 и <code>neck_pitch</code>. Сервопривод 32 на 2048: вилка открыта вниз, одна лапа слева, другая справа.</li>
+<li>Четыре винта снизу, между лапами.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Вилка свободно вращается.</p>
+<p>⚠ <strong>Важно:</strong> В оригинальном роботе этот подшипник держит дополнительная пластина на сервоприводе 32 (<code>yaw_bearing_surface</code>). В нашем комплекте её нет, поэтому чем держится подшипник — <strong>UNVERIFIED</strong>. Сделайте этот шаг до установки шеи: она закроет винты.</p>
+</section><section id="H3"><h2>H3. Кронштейн головы на сервопривод 33</h2>
+<p><img loading="lazy" src="img/H3.webp" alt="H3"></p>
+<ol>
+<li>Сервопривод <strong>33</strong>: качалка <strong>вперёд</strong>, хвост к правому боку утки.</li>
+<li>Наденьте первый подшипник 16×22×4 со стороны качалки, затем <code>yaw_roll_motion</code> на качалку. Сервопривод 33 на 2048: кронштейн стоит ровно.</li>
+<li>Четыре винта спереди. Затем наденьте второй подшипник на переднюю ось.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Кронштейн свободно вращается в обоих подшипниках.</p>
+<p>⚠ <strong>Важно:</strong> Сделайте это до установки 32: он закроет эти винты.</p>
+</section><section id="H4"><h2>H4. Сервопривод 32 в кронштейн головы</h2>
+<p><img loading="lazy" src="img/H4.webp" alt="H4"></p>
+<ol>
+<li>Вставьте сервопривод <strong>32</strong> с вилкой снизу в <code>yaw_roll_motion</code>.</li>
+<li>Четыре винта сверху.</li>
+<li>Один кабель между 32 и 33.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Поверните 32 и 33 рукой. Запаса кабеля хватает для обоих движений.</p>
+</section><section id="H5"><h2>H5. Шея в вилку</h2>
+<p><img loading="lazy" src="img/H5.webp" alt="H5"></p>
+<ol>
+<li>Вставьте верх шеи между лапами <code>neck_pitch</code>. Сервопривод 31 на 2048: шея на одной линии с вилкой.</li>
+<li>Четыре винта слева в качалку 31, четыре справа в его задний диск.</li>
+<li>Один кабель между 31 и 32.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Покивайте и поверните кронштейн головы. Кабель не должен цепляться за вилку.</p>
+</section><section id="H6"><h2>H6. В нижнюю половину головы</h2>
+<p><img loading="lazy" src="img/H6.webp" alt="H6"></p>
+<ol>
+<li>Вдавите подшипник 10×15×3 в <strong>правую</strong> (для утки) боковую стенку <code>bottom_head_shell</code>.</li>
+<li>Опустите шею через отверстие. Передний и задний подшипники наклона ложатся в полукруглые гнёзда.</li>
+<li>Поставьте сервопривод <strong>34</strong> в гнездо слева, качалкой <strong>влево</strong>.</li>
+<li>Один кабель между 33 и 34.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Оба подшипника наклона сели до конца. Голова свободно наклоняется вбок.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/head-lower-shell-studio.webp">head-lower-shell</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-bearing-studio.webp">beak-bearing</a></p>
+</section><section id="H7"><h2>H7. Прижим сервоприводов</h2>
+<p><img loading="lazy" src="img/H7.webp" alt="H7"></p>
+<ol>
+<li>Положите <code>motor_support</code> поверх сервоприводов 33 и 34 и подшипников.</li>
+<li>Четыре винта M2.5×6 сверху.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Сервопривод 34 не шевелится, а голова по-прежнему свободно наклоняется. Если заедает, ослабьте винты и уложите подшипники заново.</p>
+</section><section id="H8"><h2>H8. Клюв</h2>
+<p><img loading="lazy" src="img/H8.webp" alt="H8"></p>
+<ol>
+<li>Приклейте мягкую <code>jaw_soft</code> к <code>jaw</code> двусторонним скотчем.</li>
+<li>Подведите клюв снизу. Его ось входит в малый подшипник справа, четыре отверстия — на качалку 34 слева.</li>
+<li>Сервопривод 34 на 2048: клюв закрыт. Четыре винта M2×6 слева.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Клюв открывается и закрывается без трения.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/beak-installed-studio.webp">beak-installed</a></p>
+</section><section id="H9"><h2>H9. Лицо: глаз, датчики, компьютер</h2>
+<p><img loading="lazy" src="img/H9.webp" alt="H9"></p>
+<ol>
+<li>Вклейте деталь глаза <code>noenoeil</code> в <code>face_part</code>.</li>
+<li>Сначала датчик расстояния ToF, затем камера.</li>
+<li>Подключите шлейф камеры к ZERO 3W. Потом прикрутите ZERO четырьмя M2.5×6.</li>
+<li>Наденьте HAT на штыри ZERO. Подключите четыре провода ToF к HAT.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Шлейф вставлен ровно и защёлкнут, металл не касается обратной стороны ZERO.</p>
+<p>⚠ <strong>Важно:</strong> Сверьте порядок контактов с надписями на своём HAT и датчике. У покупных четырёхпроводных кабелей цвета не стандартные.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/01-tof-mount.jpg">01-tof-mount</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/02-camera-ribbon.jpg">02-camera-ribbon</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/03-zero-clearance.jpg">03-zero-clearance</a></p>
+</section><section id="H10"><h2>H10. Лицо и динамик в голову</h2>
+<p><img loading="lazy" src="img/H10.webp" alt="H10"></p>
+<ol>
+<li>Поставьте готовое лицо в переднюю часть нижней половины. Не прикручивайте: его зажмут две половины головы.</li>
+<li>Закрепите динамик плашмя позади прижима сервоприводов, над сервоприводом 33, и подключите к HAT.</li>
+<li><strong>Перекрёстный кабель</strong> из свободного разъёма 34 в HAT.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Ещё раз прозвоните перекрёстный кабель: напряжение аккумулятора может быть только на среднем контакте.</p>
+<p>⚠ <strong>Важно:</strong> Чёрный провод динамика — <strong>не</strong> земля. Никогда не соединяйте его с G.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/04-hat-wiring.jpg">04-hat-wiring</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/head-assembly/05-head-overview.jpg">05-head-overview</a></p>
+</section><section id="H11"><h2>H11. Голова на корпус</h2>
+<p><img loading="lazy" src="img/H11.webp" alt="H11"></p>
+<ol>
+<li>Опустите шею между двумя ушками корпуса. Сервопривод 30 на 2048: шея стоит, как на рисунке.</li>
+<li>Четыре винта слева в качалку 30, четыре справа в его задний диск.</li>
+<li>Вставьте ожидающий кабель от HUB в свободный разъём 30.</li>
+<li>Проведите кабель IMU вдоль шеи к HAT.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Проведите шею и голову через весь ход. Ни один кабель не натягивается. У каждого сустава оставьте свободную петлю.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg">05-head-neck</a></p>
+</section><section id="H12"><h2>H12. Закрыть голову</h2>
+<p><img loading="lazy" src="img/H12.webp" alt="H12"></p>
+<ol>
+<li>Приклейте <code>soft_mouth_top</code> под передний край двусторонним скотчем.</li>
+<li>Поставьте <code>top_head_shell</code>. Она зажимает лицо.</li>
+<li>Три винта M2.5×6 снизу.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Кабели не зажаты. Клюв, кивок, поворот и наклон двигаются свободно.</p>
+</section><section id="H13"><h2>H13. Аккумулятор и первое включение</h2>
+<p><img loading="lazy" src="img/H13.webp" alt="H13"></p>
+<ol>
+<li>Поставьте утку на <strong>подставку</strong>, ноги в воздухе. Выключатель в положении «выкл».</li>
+<li>Измерьте аккумулятор: никогда не больше <strong>8.4 V</strong>.</li>
+<li>Задвиньте NP-F550 снизу вверх, пока оба золотых штыря не войдут в его контакты.</li>
+<li>Включите и <strong>сначала проверьте аварийную остановку</strong>. Только потом калибруйте и двигайте.</li>
+</ol>
+<p>✓ <strong>Проверка:</strong> Ничего не греется, Studio показывает все 15 сервоприводов.</p>
+<p>⚠ <strong>Важно:</strong> Запах, нагрев или заклинивший сервопривод: сразу выключите и выньте аккумулятор.</p>
+<p>Реальные фото (kissqy): <a href="https://kissqy.github.io/Microduck-kissqy/assets/boards/banana-battery-front-white.jpg">banana-battery-front-white</a></p>
+</section><h1>Другие готовые инструкции</h1>
+<table>
+<thead>
+<tr>
+<th>Инструкция</th>
+<th>Что это</th>
+<th>В чём отличие</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/kissqy/Microduck-kissqy">kissqy/Microduck-kissqy</a></td>
+<td>Лучшие фотографии настоящей сборки на HD-1910</td>
+<td>Свои печатные детали, часть отличается от наших</td>
+</tr>
+<tr>
+<td><a href="https://github.com/axsystemshq/kryakva">axsystemshq/kryakva</a></td>
+<td>Интерактивная 3D-инструкция для HD-1910, английский и русский</td>
+<td>Переработанные детали: их длины винтов не наши</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lsk0522/microduck">lsk0522/microduck</a></td>
+<td>PDF на 35 страниц на корейском, с таблицей винтов</td>
+<td>Для оригинальных деталей под XL330</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fanhao375/microduck-replica-cad">fanhao375/microduck-replica-cad</a></td>
+<td>Источник наших печатных деталей, с руководством на 21 странице</td>
+<td>Показывает виды деталей, а не шаги</td>
+</tr>
+</tbody></table>
+<h1>Авторы и лицензия</h1>
+<p><strong>CC BY-NC-SA 4.0</strong>: можно делиться и изменять с указанием авторов и под той же лицензией, <strong>без коммерческого использования</strong>. Полный список источников — в <a href="LICENSE.html">LICENSE.md</a>. Неофициальный проект: не связан с Pollen Robotics или Feetech.</p>
+</body></html>
