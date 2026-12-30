@@ -50,7 +50,7 @@ Asigna el número a los servos **de uno en uno**, pégales una etiqueta y céntr
 
 ![HUB → 10–14, 20–24, 30–34 → HAT](img/wiring.webp)
 
-- Del HUB salen tres cadenas: **10 → 11 → 12 → 13 → 14**, **20 → 21 → 22 → 23 → 24** y **30 → 31 → 32 → 33 → 34 → HAT**.
+- Del HUB salen cuatro ramas: **10 → 11 → 12 → 13 → 14**, **20 → 21 → 22 → 23 → 24**, **30 → 31 → 32 → 33 → 34 → HAT** y el sensor de equilibrio **IMU (número 200)**. Da igual qué rama va en qué conector del HUB.
 - Los dos conectores de un servo son iguales: cualquiera puede ser la «entrada».
 - Pines del HD-1910: **1 señal, 2 V, 3 masa**. En el XL330 el orden es el inverso, así que no uses nunca un cable o adaptador de XL330 sin medirlo.
 - **Servo 34 → HAT necesita un cable cruzado** (conector de 2.0 mm a conector de 2.5 mm, con los pines 1 y 3 intercambiados). Mídelo antes de dar corriente por primera vez.
@@ -360,13 +360,15 @@ Fotos reales (kissqy): [torso-07](https://kissqy.github.io/Microduck-kissqy/asse
 
 ![T4](img/T4.webp)
 
-1. Apoya el HUB atravesado sobre los servos 10 y 20.
-2. Un cable del HUB a cada conector **exterior** de 10 y 20.
-3. Un tercer cable sube hacia el cuello. Etiquétalo **30**.
+1. Nuestro kit de HUB solo trae tres conectores montados. Primero suelda un cuarto conector de 3 pines, del mismo tipo, en el hueco libre `CN7`.
+2. Apoya el HUB atravesado sobre los servos 10 y 20.
+3. Un cable del HUB a cada conector **exterior** de 10 y 20.
+4. Un tercer cable sube hacia el cuello. Etiquétalo **30**.
+5. Un cuarto cable cuelga delante del soporte, para la IMU. Etiquétalo **200**.
 
-✓ **Comprueba:** Mide el HUB antes de cerrar nada: sin cortocircuito entre V y G, y el mismo orden de pines que los servos.
+✓ **Comprueba:** Mide el HUB antes de cerrar nada: sin cortocircuito entre V y G, y los cuatro conectores con el mismo orden de pines que los servos.
 
-⚠ **Atención:** El HUB del dibujo es solo orientativo. kissqy atornilla el suyo a un soporte propio; cómo se fija aquí nuestro kit de HUB está **UNVERIFIED**. La cara de las soldaduras no debe tocar metal.
+⚠ **Atención:** El HUB del dibujo es solo orientativo. kissqy atornilla el suyo a un soporte propio; cómo se fija aquí nuestro kit de HUB está **UNVERIFIED**. La cara de las soldaduras no debe tocar metal. Si `CN7` está conectado al bus también está **UNVERIFIED**: mídelo como los demás conectores. Sin soldar, la IMU puede ir al segundo conector de bus del HAT, con un cable cruzado largo por el cuello.
 
 Fotos reales (kissqy): [torso-04](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp) · [torso-05](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp)
 
@@ -376,13 +378,13 @@ Fotos reales (kissqy): [torso-04](https://kissqy.github.io/Microduck-kissqy/asse
 
 ![T5](img/T5.webp)
 
-1. Fija la placa BNO085 plana en la cara delantera del soporte de batería, justo debajo de la placa del torso. No debe moverse nada.
-2. Suelda o conecta primero su cable de cuatro hilos: 3V3, GND, SDA, SCL.
-3. Sube ese cable por la ranura de la placa, junto al cable del cuello. Termina en el HAT, dentro de la cabeza.
+1. Conecta el cable con la etiqueta **200** al conector de la placa IMU2DXL.
+2. Fija la placa plana en la cara delantera del soporte de batería, justo debajo de la placa del torso, con el conector hacia **arriba**. No debe moverse nada.
+3. Recoge el cable sobrante por el lateral del soporte, lejos del paso de la batería.
 
 ✓ **Comprueba:** La placa está firme y recta. Anota hacia dónde apuntan sus flechas: el software lo necesita.
 
-⚠ **Atención:** El soporte tiene cuatro agujeros pequeños separados 21.2 × 25.7 mm. Si encaja nuestra placa de dos agujeros está **UNVERIFIED**. Una IMU de bus (número 200) se conecta en cambio al HUB.
+⚠ **Atención:** La placa responde en el bus de servos como número **200** (prueba en banco, 2026-12-29). No es un servo: nunca le pongas un número de servo. El soporte tiene cuatro agujeros pequeños separados 21.2 × 25.7 mm, hechos para la placa de kissqy; si encaja la IMU2DXL está **UNVERIFIED**. Si no, usa cinta de espuma fina de doble cara. Montada de otra forma que la de kissqy, necesita una nueva calibración.
 
 Fotos reales (kissqy): [torso-06](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp) · [torso-08](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp)
 
@@ -408,7 +410,7 @@ Fotos reales (kissqy): [torso-07](https://kissqy.github.io/Microduck-kissqy/asse
 
 ![T7](img/T7.webp)
 
-1. Cierra primero `left_shell` y después `right_shell`. Los cables del cuello y de la IMU salen por arriba.
+1. Cierra primero `left_shell` y después `right_shell`. El cable del cuello sale por arriba.
 2. Un M2×5 desde arriba a través de cada carcasa, en la parte trasera de los servos 10 y 20.
 3. Un M2×6 por detrás une las dos carcasas.
 
@@ -629,9 +631,8 @@ Fotos reales (kissqy): [04-hat-wiring](https://kissqy.github.io/Microduck-kissqy
 1. Baja el cuello entre las dos orejas de las carcasas del cuerpo. Servo 30 en 2048: el cuello queda como en el dibujo.
 2. Cuatro tornillos desde la izquierda en el plato de 30 y cuatro desde la derecha en su disco trasero.
 3. Conecta el cable del HUB que esperaba al conector libre de 30.
-4. Sube el cable de la IMU por el cuello hasta el HAT.
 
-✓ **Comprueba:** Mueve el cuello y la cabeza por todo su recorrido. Ningún cable se tensa. Deja un bucle suelto en cada articulación.
+✓ **Comprueba:** Mueve el cuello y la cabeza por todo su recorrido. El cable no se tensa. Deja un bucle suelto en cada articulación.
 
 Fotos reales (kissqy): [05-head-neck](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg)
 

@@ -50,7 +50,7 @@ Gib jedem Servo seine Nummer, **immer nur einem auf einmal**, klebe ein Etikett 
 
 ![HUB → 10–14, 20–24, 30–34 → HAT](img/wiring.webp)
 
-- Vom HUB gehen drei Ketten ab: **10 → 11 → 12 → 13 → 14**, **20 → 21 → 22 → 23 → 24** und **30 → 31 → 32 → 33 → 34 → HAT**.
+- Vom HUB gehen vier Zweige ab: **10 → 11 → 12 → 13 → 14**, **20 → 21 → 22 → 23 → 24**, **30 → 31 → 32 → 33 → 34 → HAT** und der Lagesensor **IMU (Nummer 200)**. Welcher Zweig in welche HUB-Buchse kommt, ist egal.
 - Die beiden Buchsen an einem Servo sind gleich: Jede kann der „Eingang“ sein.
 - Pins am HD-1910: **1 Signal, 2 V, 3 Masse**. Beim XL330 ist die Reihenfolge umgekehrt. Verwende also nie ein XL330-Kabel oder einen Adapter, ohne ihn durchzumessen.
 - **Servo 34 → HAT braucht ein gekreuztes Kabel** (2.0-mm-Stecker auf 2.5-mm-Stecker, Pins 1 und 3 vertauscht). Miss es vor dem ersten Einschalten durch.
@@ -360,13 +360,15 @@ Echte Fotos (kissqy): [torso-07](https://kissqy.github.io/Microduck-kissqy/asset
 
 ![T4](img/T4.webp)
 
-1. Lege den HUB quer über die Servos 10 und 20.
-2. Je ein Kabel vom HUB zu den **äußeren** Buchsen von 10 und 20.
-3. Ein drittes Kabel geht nach oben zum Hals. Beschrifte es mit **30**.
+1. Unser HUB-Bausatz hat nur drei Buchsen bestückt. Löte zuerst eine vierte 3-polige Buchse vom selben Typ in den freien Platz `CN7`.
+2. Lege den HUB quer über die Servos 10 und 20.
+3. Je ein Kabel vom HUB zu den **äußeren** Buchsen von 10 und 20.
+4. Ein drittes Kabel geht nach oben zum Hals. Beschrifte es mit **30**.
+5. Ein viertes Kabel hängt vor dem Halter nach unten, für die IMU. Beschrifte es mit **200**.
 
-✓ **Prüfen:** Miss den HUB, bevor du etwas schließt: kein Kurzschluss zwischen V und G und dieselbe Pin-Reihenfolge wie an den Servos.
+✓ **Prüfen:** Miss den HUB, bevor du etwas schließt: kein Kurzschluss zwischen V und G, und alle vier Buchsen mit derselben Pin-Reihenfolge wie an den Servos.
 
-⚠ **Hinweis:** Der HUB im Bild ist nur ein Platzhalter. kissqy schraubt seinen HUB an einen eigenen Halter; wie unser HUB-Bausatz hier befestigt wird, ist **UNVERIFIED**. Die Lötseite darf kein Metall berühren.
+⚠ **Hinweis:** Der HUB im Bild ist nur ein Platzhalter. kissqy schraubt seinen HUB an einen eigenen Halter; wie unser HUB-Bausatz hier befestigt wird, ist **UNVERIFIED**. Die Lötseite darf kein Metall berühren. Ob `CN7` am Bus angeschlossen ist, ist ebenfalls **UNVERIFIED**: Miss ihn wie die anderen Buchsen. Ohne Löten kann die IMU stattdessen an die zweite Bus-Buchse des HAT, mit einem langen gekreuzten Kabel durch den Hals.
 
 Echte Fotos (kissqy): [torso-04](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp) · [torso-05](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp)
 
@@ -376,13 +378,13 @@ Echte Fotos (kissqy): [torso-04](https://kissqy.github.io/Microduck-kissqy/asset
 
 ![T5](img/T5.webp)
 
-1. Befestige die BNO085-Platine flach vorn am Akkuhalter, direkt unter der Rumpfplatte. Sie darf sich überhaupt nicht bewegen.
-2. Löte oder stecke zuerst ihr vieradriges Kabel an: 3V3, GND, SDA, SCL.
-3. Führe dieses Kabel neben dem Halskabel durch den Schlitz in der Platte nach oben. Es endet am HAT im Kopf.
+1. Stecke das Kabel mit der Aufschrift **200** in die Buchse der IMU2DXL-Platine.
+2. Befestige die Platine flach vorn am Akkuhalter, direkt unter der Rumpfplatte, Buchse nach **oben**. Sie darf sich überhaupt nicht bewegen.
+3. Lege das überschüssige Kabel seitlich am Halter entlang, weg vom Weg des Akkus.
 
 ✓ **Prüfen:** Die Platine sitzt fest und gerade. Notiere, wohin ihre Pfeile zeigen: Die Software braucht das.
 
-⚠ **Hinweis:** Der Halter hat vier kleine Löcher im Abstand 21.2 × 25.7 mm. Ob unsere Platine mit zwei Löchern passt, ist **UNVERIFIED**. Eine Bus-IMU (Nummer 200) wird stattdessen am HUB eingesteckt.
+⚠ **Hinweis:** Die Platine antwortet am Servobus als Nummer **200** (Prüfung auf dem Tisch, 2026-12-29). Sie ist kein Servo: Gib ihr nie eine Servonummer. Der Halter hat vier kleine Löcher im Abstand 21.2 × 25.7 mm, gemacht für kissqys Platine; ob die IMU2DXL passt, ist **UNVERIFIED**. Wenn nicht, nimm dünnes doppelseitiges Schaumklebeband. Anders montiert als bei kissqy braucht sie eine neue Kalibrierung.
 
 Echte Fotos (kissqy): [torso-06](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp) · [torso-08](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp)
 
@@ -408,7 +410,7 @@ Echte Fotos (kissqy): [torso-07](https://kissqy.github.io/Microduck-kissqy/asset
 
 ![T7](img/T7.webp)
 
-1. Schließe zuerst `left_shell`, dann `right_shell`. Hals- und IMU-Kabel kommen oben heraus.
+1. Schließe zuerst `left_shell`, dann `right_shell`. Das Halskabel kommt oben heraus.
 2. Je eine M2×5 von oben durch jede Schale in die Rückseite der Servos 10 und 20.
 3. Eine M2×6 hinten verbindet die beiden Schalen.
 
@@ -629,9 +631,8 @@ Echte Fotos (kissqy): [04-hat-wiring](https://kissqy.github.io/Microduck-kissqy/
 1. Senke den Hals zwischen die beiden Ohren der Rumpfschalen. Servo 30 auf 2048: Der Hals steht wie gezeichnet.
 2. Vier Schrauben von links in das Horn von 30, vier von rechts in seine hintere Scheibe.
 3. Stecke das wartende HUB-Kabel in die freie Buchse von 30.
-4. Führe das IMU-Kabel am Hals entlang hinauf zum HAT.
 
-✓ **Prüfen:** Bewege Hals und Kopf über den ganzen Bereich. Keines der Kabel spannt. Lass an jedem Gelenk eine lockere Schlaufe.
+✓ **Prüfen:** Bewege Hals und Kopf über den ganzen Bereich. Das Kabel spannt nicht. Lass an jedem Gelenk eine lockere Schlaufe.
 
 Echte Fotos (kissqy): [05-head-neck](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg)
 

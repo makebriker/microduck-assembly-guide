@@ -111,7 +111,7 @@
 <h2>配線</h2>
 <p><img loading="lazy" src="img/wiring.webp" alt="HUB → 10–14, 20–24, 30–34 → HAT"></p>
 <ul>
-<li>HUB から 3 本の列が出ます：<strong>10 → 11 → 12 → 13 → 14</strong>、<strong>20 → 21 → 22 → 23 → 24</strong>、<strong>30 → 31 → 32 → 33 → 34 → HAT</strong>。</li>
+<li>HUB から 4 本の枝が出ます：<strong>10 → 11 → 12 → 13 → 14</strong>、<strong>20 → 21 → 22 → 23 → 24</strong>、<strong>30 → 31 → 32 → 33 → 34 → HAT</strong>、そして姿勢センサー <strong>IMU（番号 200）</strong>。どの枝を HUB のどのコネクターに挿してもかまいません。</li>
 <li>サーボの 2 つのコネクターは同じもので、どちらを「入力」にしてもかまいません。</li>
 <li>HD-1910 のピン：<strong>1 信号、2 V、3 グランド</strong>。XL330 は順序が逆なので、XL330 用のケーブルや変換アダプターはテスターで確かめずに使わないでください。</li>
 <li><strong>サーボ 34 → HAT にはクロスケーブルが必要です</strong>（2.0 mm プラグから 2.5 mm プラグ、1 番ピンと 3 番ピンを入れ替え）。初めて通電する前にテスターで確認します。</li>
@@ -394,22 +394,24 @@
 </section><section id="T4"><h2>T4. HUB とケーブル</h2>
 <p><img loading="lazy" src="img/T4.webp" alt="T4"></p>
 <ol>
+<li>私たちの HUB キットにはコネクターが 3 個しか付いていません。まず、空いている <code>CN7</code> に同じ型の 3 ピンコネクターをもう 1 個はんだ付けします。</li>
 <li>HUB をサーボ 10 と 20 の上に渡して置きます。</li>
 <li>HUB から 10 と 20 の<strong>外側</strong>のコネクターへ 1 本ずつ。</li>
 <li>もう 1 本は首へ向けて上に出します。<strong>30</strong> のラベルを付けます。</li>
+<li>さらにもう 1 本を IMU 用にホルダーの前へ垂らします。<strong>200</strong> のラベルを付けます。</li>
 </ol>
-<p>✓ <strong>確認:</strong> 閉じる前に HUB をテスターで確認する：V と G の間に短絡がなく、ピンの順序がサーボと同じ。</p>
-<p>⚠ <strong>注意:</strong> 図の HUB は仮の形です。kissqy は自作のホルダーにねじ留めしています。私たちの HUB キットの固定方法は <strong>UNVERIFIED</strong> です。はんだ面を金属に触れさせないでください。</p>
+<p>✓ <strong>確認:</strong> 閉じる前に HUB をテスターで確認する：V と G の間に短絡がなく、4 つのコネクターすべてのピンの順序がサーボと同じ。</p>
+<p>⚠ <strong>注意:</strong> 図の HUB は仮の形です。kissqy は自作のホルダーにねじ留めしています。私たちの HUB キットの固定方法は <strong>UNVERIFIED</strong> です。はんだ面を金属に触れさせないでください。<code>CN7</code> がバスにつながっているかも <strong>UNVERIFIED</strong> です。ほかのコネクターと同じようにテスターで確認します。はんだ付けしない場合は、IMU を HAT の 2 つ目のバスコネクターにつなぎ、長いクロスケーブルを首に通します。</p>
 <p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp">torso-04</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp">torso-05</a></p>
 </section><section id="T5"><h2>T5. 姿勢センサー（IMU）</h2>
 <p><img loading="lazy" src="img/T5.webp" alt="T5"></p>
 <ol>
-<li>BNO085 基板を、バッテリーホルダーの前面、胴体プレートのすぐ下に平らに固定します。まったく動かないようにします。</li>
-<li>先に 4 芯ケーブルをはんだ付けするか挿しておきます：3V3、GND、SDA、SCL。</li>
-<li>そのケーブルを首のケーブルと並べて、プレートの溝から上へ通します。行き先は頭の HAT です。</li>
+<li><strong>200</strong> のラベルのケーブルを IMU2DXL 基板のコネクターに挿します。</li>
+<li>基板を、バッテリーホルダーの前面、胴体プレートのすぐ下に、コネクターを<strong>上</strong>に向けて平らに固定します。まったく動かないようにします。</li>
+<li>余ったケーブルはホルダーの横に沿わせ、バッテリーの通り道から離します。</li>
 </ol>
 <p>✓ <strong>確認:</strong> 基板がしっかり、まっすぐ付いている。矢印の向きをメモする（ソフトウェアで必要）。</p>
-<p>⚠ <strong>注意:</strong> ホルダーには小さな穴が 4 つ、21.2 × 25.7 mm 間隔であります。2 つ穴の私たちの基板が合うかは <strong>UNVERIFIED</strong> です。バス接続の IMU（番号 200）の場合は HUB に挿します。</p>
+<p>⚠ <strong>注意:</strong> この基板はサーボバス上で番号 <strong>200</strong> として応答します（2026-12-29 に机上で確認）。サーボではないので、サーボ番号を付けないでください。ホルダーには kissqy の基板用の小さな穴が 4 つ、21.2 × 25.7 mm 間隔であります。IMU2DXL が合うかは <strong>UNVERIFIED</strong> です。合わなければ薄い両面フォームテープを使います。kissqy と違う向きに付けた場合は、キャリブレーションをやり直します。</p>
 <p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp">torso-06</a> · <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp">torso-08</a></p>
 </section><section id="T6"><h2>T6. バッテリー接点基板</h2>
 <p><img loading="lazy" src="img/T6.webp" alt="T6"></p>
@@ -424,7 +426,7 @@
 </section><section id="T7"><h2>T7. 胴体の外装</h2>
 <p><img loading="lazy" src="img/T7.webp" alt="T7"></p>
 <ol>
-<li>先に <code>left_shell</code>、次に <code>right_shell</code> を閉じます。首と IMU のケーブルは上から出します。</li>
+<li>先に <code>left_shell</code>、次に <code>right_shell</code> を閉じます。首のケーブルは上から出します。</li>
 <li>上から各外装を通して、サーボ 10 と 20 の後部に M2×5 を 1 本ずつ。</li>
 <li>背面の M2×6 を 1 本で左右の外装をつなぎます。</li>
 </ol>
@@ -566,9 +568,8 @@
 <li>首を胴体外装の 2 つの耳の間に下ろします。サーボ 30 は 2048：首は図の角度。</li>
 <li>左から 30 のホーンにねじ 4 本、右から背面ディスクに 4 本。</li>
 <li>待たせておいた HUB のケーブルを 30 の空いたコネクターに挿します。</li>
-<li>IMU のケーブルを首に沿って HAT まで上げます。</li>
 </ol>
-<p>✓ <strong>確認:</strong> 首と頭を可動範囲いっぱいに動かす。どちらのケーブルも張らない。各関節にゆるい輪を残す。</p>
+<p>✓ <strong>確認:</strong> 首と頭を可動範囲いっぱいに動かす。ケーブルが張らない。各関節にゆるい輪を残す。</p>
 <p>実物の写真（kissqy）: <a href="https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg">05-head-neck</a></p>
 </section><section id="H12"><h2>H12. 頭を閉じる</h2>
 <p><img loading="lazy" src="img/H12.webp" alt="H12"></p>

@@ -48,7 +48,7 @@ Give each servo its number **one at a time**, stick a label on it, and centre it
 
 ![HUB → 10–14, 20–24, 30–34 → HAT](img/wiring.webp)
 
-- Three chains leave the HUB: **10 → 11 → 12 → 13 → 14**, **20 → 21 → 22 → 23 → 24**, and **30 → 31 → 32 → 33 → 34 → HAT**.
+- Four branches leave the HUB: **10 → 11 → 12 → 13 → 14**, **20 → 21 → 22 → 23 → 24**, **30 → 31 → 32 → 33 → 34 → HAT**, and the balance sensor **IMU (number 200)**. Which branch takes which HUB socket does not matter.
 - The two sockets on a servo are the same: either can be “in”.
 - HD-1910 pins: **1 signal, 2 V, 3 ground**. The XL330 order is reversed, so never use an XL330 lead or adapter without metering it.
 - **Servo 34 → HAT needs a crossover cable** (2.0 mm plug to 2.5 mm plug, pins 1 and 3 swapped). Meter it before first power.
@@ -358,13 +358,15 @@ Real photos (kissqy): [torso-07](https://kissqy.github.io/Microduck-kissqy/asset
 
 ![T4](img/T4.webp)
 
-1. Lay the HUB across servos 10 and 20.
-2. One cable each from the HUB to the **outer** sockets of 10 and 20.
-3. A third cable goes up for the neck. Label it **30**.
+1. Our HUB kit has only three sockets fitted. First solder a fourth 3-pin socket, the same type as the others, into the empty `CN7` footprint.
+2. Lay the HUB across servos 10 and 20.
+3. One cable each from the HUB to the **outer** sockets of 10 and 20.
+4. A third cable goes up for the neck. Label it **30**.
+5. A fourth cable hangs down in front of the holder, for the IMU. Label it **200**.
 
-✓ **Check:** Meter the HUB before you close anything: no short between V and G, and the same pin order as the servos.
+✓ **Check:** Meter the HUB before you close anything: no short between V and G, and all four sockets with the same pin order as the servos.
 
-⚠ **Note:** The HUB is a placeholder in the picture. kissqy fixes theirs with screws into their own holder; how our HUB kit fastens here is **UNVERIFIED**. Its solder side must not touch metal.
+⚠ **Note:** The HUB is a placeholder in the picture. kissqy fixes theirs with screws into their own holder; how our HUB kit fastens here is **UNVERIFIED**. Its solder side must not touch metal. Whether `CN7` is wired to the bus is **UNVERIFIED** too: meter it like the other sockets. Without soldering, the IMU can go on the HAT's second bus socket instead, with a long crossover cable up the neck.
 
 Real photos (kissqy): [torso-04](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-04-studio.webp) · [torso-05](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-05-studio.webp)
 
@@ -374,13 +376,13 @@ Real photos (kissqy): [torso-04](https://kissqy.github.io/Microduck-kissqy/asset
 
 ![T5](img/T5.webp)
 
-1. Fix the BNO085 board flat on the front of the battery holder, just below the trunk plate. It must not move at all.
-2. Solder or plug its four-wire cable first: 3V3, GND, SDA, SCL.
-3. Lead that cable up through the slot in the plate, beside the neck cable. It ends at the HAT in the head.
+1. Plug the cable labelled **200** into the socket of the IMU2DXL board.
+2. Fix the board flat on the front of the battery holder, just below the trunk plate, socket pointing **up**. It must not move at all.
+3. Tuck the spare cable along the side of the holder, clear of the battery path.
 
 ✓ **Check:** The board is tight and square. Write down which way its arrows point: the software needs it.
 
-⚠ **Note:** The holder has four small holes 21.2 × 25.7 mm apart. Whether our two-hole board fits them is **UNVERIFIED**. A bus IMU (number 200) plugs into the HUB instead.
+⚠ **Note:** The board answers on the servo bus as number **200** (bench check, 2026-12-29). It is not a servo: never give it a servo number. The holder has four small holes 21.2 × 25.7 mm apart, made for kissqy's board; whether the IMU2DXL fits them is **UNVERIFIED**. If not, use thin double-sided foam tape. Mounted any other way than kissqy's, it needs a new calibration.
 
 Real photos (kissqy): [torso-06](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-06-studio.webp) · [torso-08](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/torso-08-studio.webp)
 
@@ -406,7 +408,7 @@ Real photos (kissqy): [torso-07](https://kissqy.github.io/Microduck-kissqy/asset
 
 ![T7](img/T7.webp)
 
-1. Close `left_shell` first, then `right_shell`. The neck and IMU cables come out of the top.
+1. Close `left_shell` first, then `right_shell`. The neck cable comes out of the top.
 2. One M2×5 from above through each shell into the rear of servos 10 and 20.
 3. One M2×6 at the back joins the two shells.
 
@@ -627,9 +629,8 @@ Real photos (kissqy): [04-hat-wiring](https://kissqy.github.io/Microduck-kissqy/
 1. Lower the neck between the two ears of the body shells. Servo 30 at 2048: the neck stands as drawn.
 2. Four screws from the left into the horn of 30, four from the right into its rear disc.
 3. Plug the waiting HUB cable into the free socket of 30.
-4. Lead the IMU cable up the neck to the HAT.
 
-✓ **Check:** Move neck and head through the full range. Neither cable goes tight. Leave a loose loop at every joint.
+✓ **Check:** Move neck and head through the full range. The cable does not go tight. Leave a loose loop at every joint.
 
 Real photos (kissqy): [05-head-neck](https://kissqy.github.io/Microduck-kissqy/assets/body-assembly/05-head-neck.jpg)
 
