@@ -16,6 +16,7 @@
 <p><strong>黄色编号</strong> = 当前要装的舵机。<strong>白色编号</strong> = 已经装好的舵机。<strong>虚线编号</strong> = 被其他零件挡住的舵机。<strong>红色</strong> = 螺丝。<strong>洋红色</strong> = 线缆。<strong>◎</strong> = 轴承。<strong>⎯</strong> = 舵机线。<strong>✓</strong> = 完成后的样子。左右以鸭子自身为准。</p>
 <h2>目录</h2>
 <ul>
+<li><a href="#S"><strong>舵机设置</strong></a>: <a href="#S1">S1</a> <a href="#S2">S2</a> <a href="#S3">S3</a> <a href="#S4">S4</a> <a href="#S5">S5</a> <a href="#S6">S6</a> <a href="#S7">S7</a> <a href="#S8">S8</a></li>
 <li><a href="#R"><strong>右腿</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
 <li><a href="#L"><strong>左腿</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
 <li><a href="#T"><strong>躯干和髋部</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
@@ -23,7 +24,7 @@
 </ul>
 <h2>舵机编号</h2>
 <p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
-<p><strong>一次只接一个</strong>舵机写编号，贴上标签，装配前把它回到中位 <strong>2048</strong>。同一条线上有两个相同编号的舵机时，绝不要写编号。</p>
+<p><strong>一次只接一个</strong>舵机写编号，贴上标签，装配前把它回到中位 <strong>2048</strong>。同一条线上有两个相同编号的舵机时，绝不要写编号。步骤 S1–S8 说明具体做法。</p>
 <table>
 <thead>
 <tr>
@@ -229,7 +230,84 @@
 <li>塑料较厚的地方，M2×5 只能咬住 1.6 mm，M2×6 会拧入 2.6–2.7 mm。这已经穿过舵盘，但刚好还没碰到外壳。只有 M2×5 固定不住时才用它，而且要先用手试。</li>
 <li>BOM 里只有自攻螺丝。舵盘孔是 1.6 mm，这是 M2 <strong>机牙</strong>螺纹的常见底孔。先看一眼舵盘孔：如果有螺纹，就用机牙螺丝。</li>
 </ul>
-<h1 id="R">右腿</h1>
+<h1 id="S">舵机设置</h1>
+<p>组装之前，15 个舵机每个都要做一遍。需要 FE-URT-2 调试板、一台 Windows 电脑和飞特的 <a href="https://www.feetechrc.com/software.html">FD</a> 软件（我们用的是 1.9.8.3）。图中的蓝色数字对应下面各行的编号。这些步骤我们用自己的舵机做过。</p>
+<section id="S1"><h2>S1. 连接一个舵机</h2>
+<p><img loading="lazy" src="img/S1.webp" alt="S1"></p>
+<ol>
+<li>把<strong>一个</strong>舵机接到 URT-2 上白色的 3 针 <code>TTL-Bus</code> 插座。两边插头不同（2.0 mm 和 2.5 mm），所以需要一根转接线。</li>
+<li>先用万用表量这根线：舵机 1 脚接 <code>S</code>，2 脚接 <code>V1</code>，3 脚接 <code>G</code>。我们的线是白色接 <code>S</code>、红色接 <code>V1</code>、黑色接 <code>G</code>。颜色可能不同，以万用表为准。</li>
+<li>用 USB <strong>数据线</strong>把 URT-2 接到电脑。舵机由 USB 供电。</li>
+</ol>
+<p>✓ <strong>检查:</strong> Windows 设备管理器的 <strong>Ports (COM &amp; LPT)</strong>（端口）下出现带 <strong>CH343</strong> 的一行。记住它的 COM 号。</p>
+<p>⚠ <strong>注意:</strong> 开关 <code>3V3</code> / <code>5V</code> 只决定信号电平；我们用 <code>3V3</code> 可以正常工作。</p>
+</section><section id="S2"><h2>S2. 用电池供电</h2>
+<p><img loading="lazy" src="img/S2.webp" alt="S2"></p>
+<ol>
+<li>凡是带负载转动，都要再接电池或电源，并且 <strong>USB 保持连接</strong>。<strong>+</strong> 接 <code>V1</code>，<strong>−</strong> 接 <code>G</code>，也就是 <code>TTL-Bus</code> 一侧的那一对。<code>V2</code> / <code>G</code> 那一对保持空着。</li>
+<li>用 7.4 V，绝不超过 <strong>8.4 V</strong>。板子最高可接 12 V，但舵机不行。先量一下电池电压，并在 <strong>+</strong> 线上串一个 2 A 保险丝。</li>
+<li>通电：先 USB，后电池。断电：先电池，后 USB。</li>
+<li>查找舵机和写编号，只用 USB 就够了：调试板会把约 5 V 供给舵机。舵机上没有固定任何东西时，我们也是这样把它转到中位的。这时蓝色螺丝端子保持空着。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 用万用表量 <code>V1</code> 和 <code>G</code> 之间：只接 USB 时约 5 V，接上电池后为电池电压。</p>
+<p>⚠ <strong>注意:</strong> 两个可以同时接吗？可以，这就是厂家自己的接法：<a href="https://akizukidenshi.com/goodsaffix/URT-2.pdf">飞特的说明页</a>画的就是 USB 和外部电源同时连接，<a href="https://armdojo.com/blogs/guides/feetech-servo-setup-guide-fe-urt-2-wiring-voltage-ids">ArmDojo 的教程</a>对 HD-1910 也是这样写的。有些制作教程提醒电流可能倒流进电脑；在我们的板子上没有发现这种迹象。接线以板上的字母为准：飞特说明页里有一张图把 + 和 − 标反了。</p>
+</section><section id="S3"><h2>S3. 让 FD 连上调试板</h2>
+<p><img loading="lazy" src="img/S3.webp" alt="S3"></p>
+<ol>
+<li>启动 FD。在 <strong>Com</strong> 处选择你的 COM 号。</li>
+<li>把 <strong>BaudR</strong> 设为 <strong>1000000</strong>。FD 启动时是 115200，新舵机在这个速率下不会应答。</li>
+<li>点击 <strong>Open</strong>。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 按钮现在显示 <strong>Close</strong>。</p>
+<p>⚠ <strong>注意:</strong> 列表里没有 COM 号？先换一根 USB 线：有些线只能充电。再试试 WCH 的 <code>CH341SER</code> 驱动。</p>
+</section><section id="S4"><h2>S4. 找到舵机</h2>
+<p><img loading="lazy" src="img/S4.webp" alt="S4"></p>
+<ol>
+<li>点击 <strong>Search</strong>。</li>
+<li>新舵机会出现在列表里，ID 为 <strong>1</strong>，名称为 HDS1910。</li>
+<li>点击它所在的行，选中它。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 列表上方显示 <strong>Select ID:1</strong>。右侧 <strong>Voltage</strong> 在 USB 供电时约为 4.5 V，接电池时为电池电压，<strong>State</strong> 显示 <strong>Normal</strong>。</p>
+<p>⚠ <strong>注意:</strong> 什么都没找到？检查 <strong>BaudR</strong> 和线缆。只接一个舵机：新舵机的编号都是 1，会互相干扰。</p>
+</section><section id="S5"><h2>S5. 写入编号</h2>
+<p><img loading="lazy" src="img/S5.webp" alt="S5"></p>
+<ol>
+<li>打开 <strong>Programming</strong> 选项卡。</li>
+<li>点击 <strong>Main ID</strong> 这一行。</li>
+<li>在右下角输入新编号，例如 <strong>10</strong>。需要哪个编号，见上面的舵机编号表。</li>
+<li>点击旁边的 <strong>Save</strong> 按钮，<strong>不是</strong>上方的那个。</li>
+</ol>
+<p>⚠ <strong>注意:</strong> 这张表里的其他内容都不要改。</p>
+</section><section id="S6"><h2>S6. 出现“Parameter save failed”是正常的</h2>
+<p><img loading="lazy" src="img/S6.webp" alt="S6"></p>
+<ol>
+<li>FD 这时可能提示 <strong>Parameter save failed</strong>（参数保存失败）。点击 <strong>OK</strong>，不要再次保存。</li>
+<li>点击 <strong>Search</strong>。</li>
+<li>舵机以新编号出现。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 列表里只有新编号。</p>
+<p>⚠ <strong>注意:</strong> 舵机会立刻改用新编号应答，而 FD 很可能还在等旧编号。如果列表里仍是旧编号，请重做步骤 S5。</p>
+</section><section id="S7"><h2>S7. 转到 2048</h2>
+<p><img loading="lazy" src="img/S7.webp" alt="S7"></p>
+<ol>
+<li>舵机上不能固定任何东西，输出轴必须能自由转动。打开 <strong>Debug</strong> 选项卡，点击舵机所在的行。</li>
+<li>填入 <strong>Acc 10</strong>、<strong>Speed 200</strong> 和 <strong>Goal 2048</strong>。</li>
+<li>点击 <strong>Set</strong>。如果舵机不动，勾选 <strong>Torque Enable</strong>，再点一次 <strong>Set</strong>。</li>
+<li>等它停稳，再看 <strong>Position</strong>。</li>
+</ol>
+<p>✓ <strong>检查:</strong> <strong>Position</strong> 显示 2048，多一步或少一步都可以。</p>
+<p>⚠ <strong>注意:</strong> <strong>Acc</strong> 绝不要留在 0：那表示最大加速度，舵机会猛地一跳。不需要用 <strong>Offset</strong> 按钮。</p>
+</section><section id="S8"><h2>S8. 贴标签，然后做下一个</h2>
+<p><img loading="lazy" src="img/S8.webp" alt="S8"></p>
+<ol>
+<li>如果接了电池，先断开电池，再拔 USB 线，最后拔舵机。</li>
+<li>把编号写在舵机上白色的 <strong>ID</strong> 栏里，或者贴上标签。</li>
+<li>之后不要再转动输出轴。如果动过了，请重做步骤 S7。</li>
+<li>对下一个舵机重复步骤 S1 到 S7。每完成一个，就在图上打勾。</li>
+</ol>
+<p>✓ <strong>检查:</strong> 15 个舵机，15 个不同的编号，全部停在 2048。</p>
+<p>⚠ <strong>注意:</strong> 舵盘还没装？现在装上：舵机停在 2048，并且已经拔线。选择孔位与外壳边缘对得最齐的位置。在我们的零件上 <strong>UNVERIFIED</strong>。</p>
+</section><h1 id="R">右腿</h1>
 <p>在桌面上组装，先不接躯干。</p>
 <section id="R1"><h2>R1. 舵机 12 和 13 装到大腿板</h2>
 <p><img loading="lazy" src="img/R1.webp" alt="R1"></p>

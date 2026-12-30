@@ -16,6 +16,7 @@
 <p><strong>Gelbe Nummer</strong> = Servo, an dem du gerade arbeitest. <strong>Weiße Nummer</strong> = schon eingebautes Servo. <strong>Gestrichelte Nummer</strong> = Servo hinter anderen Teilen. <strong>Rot</strong> = Schrauben. <strong>Magenta</strong> = Kabel. <strong>◎</strong> = Kugellager. <strong>⎯</strong> = Servokabel. <strong>✓</strong> = so sieht es fertig aus. Links und rechts gelten aus Sicht der Ente.</p>
 <h2>Inhalt</h2>
 <ul>
+<li><a href="#S"><strong>Servos einrichten</strong></a>: <a href="#S1">S1</a> <a href="#S2">S2</a> <a href="#S3">S3</a> <a href="#S4">S4</a> <a href="#S5">S5</a> <a href="#S6">S6</a> <a href="#S7">S7</a> <a href="#S8">S8</a></li>
 <li><a href="#R"><strong>Rechtes Bein</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
 <li><a href="#L"><strong>Linkes Bein</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
 <li><a href="#T"><strong>Rumpf und Hüften</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
@@ -23,7 +24,7 @@
 </ul>
 <h2>Servonummern</h2>
 <p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
-<p>Gib jedem Servo seine Nummer, <strong>immer nur einem auf einmal</strong>, klebe ein Etikett darauf und stelle es vor dem Einbau auf die Mitte, <strong>2048</strong>. Schreibe nie eine Nummer, solange zwei Servos mit gleicher Nummer am selben Kabel hängen.</p>
+<p>Gib jedem Servo seine Nummer, <strong>immer nur einem auf einmal</strong>, klebe ein Etikett darauf und stelle es vor dem Einbau auf die Mitte, <strong>2048</strong>. Schreibe nie eine Nummer, solange zwei Servos mit gleicher Nummer am selben Kabel hängen. Wie das geht, zeigen die Schritte S1–S8.</p>
 <table>
 <thead>
 <tr>
@@ -229,7 +230,84 @@
 <li>Wo der dickere Kunststoff einer M2×5 nur 1.6 mm Halt lässt, ginge M2×6 um 2.6–2.7 mm hinein. Das ist weiter als das Horn, endet aber knapp vor dem Gehäuse. Nimm sie nur, wenn M2×5 nicht hält, und erst nach einer Probe von Hand.</li>
 <li>Die BOM nennt nur selbstschneidende Schrauben. Die Hornlöcher messen 1.6 mm, das übliche Maß für ein <strong>metrisches</strong> M2-Gewinde. Schau zuerst in ein Hornloch: Siehst du ein Gewinde, nimm dort metrische Schrauben.</li>
 </ul>
-<h1 id="R">Rechtes Bein</h1>
+<h1 id="S">Servos einrichten</h1>
+<p>Mach das einmal für jedes der 15 Servos, bevor du etwas zusammenbaust. Du brauchst die Platine FE-URT-2, einen Windows-Computer und Feetechs Programm <a href="https://www.feetechrc.com/software.html">FD</a> (wir hatten 1.9.8.3). Die blauen Zahlen in den Bildern gehören zu den nummerierten Zeilen. Wir haben diese Schritte mit unseren eigenen Servos gemacht.</p>
+<section id="S1"><h2>S1. Ein Servo anschließen</h2>
+<p><img loading="lazy" src="img/S1.webp" alt="S1"></p>
+<ol>
+<li>Stecke <strong>ein</strong> Servo in eine weiße 3-polige Buchse <code>TTL-Bus</code> der URT-2. Die Stecker sind verschieden (2.0 mm und 2.5 mm), du brauchst also ein Adapterkabel.</li>
+<li>Miss das Kabel vorher durch: Servo-Pin 1 an <code>S</code>, Pin 2 an <code>V1</code>, Pin 3 an <code>G</code>. Bei unserem Kabel ist Weiß <code>S</code>, Rot <code>V1</code> und Schwarz <code>G</code>. Die Farben können anders sein, also verlass dich auf das Messgerät.</li>
+<li>Verbinde die URT-2 über ein USB-<strong>Datenkabel</strong> mit dem Computer. Der Strom für das Servo kommt über USB.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Im Windows-Geräte-Manager erscheint unter <strong>Ports (COM &amp; LPT)</strong> (Anschlüsse) eine Zeile mit <strong>CH343</strong>. Merke dir ihre COM-Nummer.</p>
+<p>⚠ <strong>Hinweis:</strong> Der Schalter <code>3V3</code> / <code>5V</code> stellt nur den Signalpegel ein; bei uns funktioniert <code>3V3</code>.</p>
+</section><section id="S2"><h2>S2. Mit dem Akku versorgen</h2>
+<p><img loading="lazy" src="img/S2.webp" alt="S2"></p>
+<ol>
+<li>Für jede Bewegung unter Last kommt ein Akku oder ein Netzteil dazu, und <strong>USB bleibt angeschlossen</strong>. Verbinde <strong>+</strong> mit <code>V1</code> und <strong>−</strong> mit <code>G</code>, dem Paar auf der Seite <code>TTL-Bus</code>. Das Paar <code>V2</code> / <code>G</code> bleibt leer.</li>
+<li>Nimm 7.4 V und nie mehr als <strong>8.4 V</strong>. Die Platine verträgt bis zu 12 V, das Servo nicht. Miss den Akku vorher und setze eine Sicherung mit 2 A in die <strong>+</strong>-Leitung.</li>
+<li>Einschalten: zuerst USB, dann der Akku. Ausschalten: zuerst der Akku, dann USB.</li>
+<li>Zum Finden und Nummerieren reicht USB allein: Die Platine gibt etwa 5 V an das Servo weiter. Auch zur Mitte haben sich unsere Servos so bewegt, ohne dass etwas an ihnen befestigt war. Die blauen Schraubklemmen bleiben dann leer.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Zwischen <code>V1</code> und <code>G</code> zeigt das Messgerät etwa 5 V nur mit USB oder die Akkuspannung mit angeschlossenem Akku.</p>
+<p>⚠ <strong>Hinweis:</strong> Darf man beides zugleich anschließen? Ja, so sieht es der Hersteller vor: <a href="https://akizukidenshi.com/goodsaffix/URT-2.pdf">Feetechs Datenblatt</a> zeigt USB und externe Versorgung zusammen, und <a href="https://armdojo.com/blogs/guides/feetech-servo-setup-guide-fe-urt-2-wiring-voltage-ids">ArmDojos Anleitung</a> sagt dasselbe für den HD-1910. Manche Bauanleitungen warnen, dass Strom in den Computer zurückfließen könnte; an unserer Platine haben wir davon nichts bemerkt. Richte dich nach den Buchstaben auf der Platine: In einem Bild im Datenblatt sind + und − vertauscht.</p>
+</section><section id="S3"><h2>S3. FD mit der Platine verbinden</h2>
+<p><img loading="lazy" src="img/S3.webp" alt="S3"></p>
+<ol>
+<li>Starte FD. Wähle bei <strong>Com</strong> deine COM-Nummer.</li>
+<li>Stelle <strong>BaudR</strong> auf <strong>1000000</strong>. FD startet mit 115200, und bei dieser Geschwindigkeit antwortet ein neues Servo nicht.</li>
+<li>Klicke auf <strong>Open</strong>.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Auf der Taste steht jetzt <strong>Close</strong>.</p>
+<p>⚠ <strong>Hinweis:</strong> Keine COM-Nummer in der Liste? Probiere zuerst ein anderes USB-Kabel: Manche laden nur. Probiere danach den Treiber <code>CH341SER</code> von WCH.</p>
+</section><section id="S4"><h2>S4. Das Servo finden</h2>
+<p><img loading="lazy" src="img/S4.webp" alt="S4"></p>
+<ol>
+<li>Klicke auf <strong>Search</strong>.</li>
+<li>Ein neues Servo erscheint mit ID <strong>1</strong> und dem Namen HDS1910.</li>
+<li>Klicke auf seine Zeile, um es auszuwählen.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> Über der Liste steht <strong>Select ID:1</strong>. Rechts zeigt <strong>Voltage</strong> etwa 4.5 V mit USB oder die Akkuspannung und <strong>State</strong> zeigt <strong>Normal</strong>.</p>
+<p>⚠ <strong>Hinweis:</strong> Nichts gefunden? Prüfe <strong>BaudR</strong> und das Kabel. Schließe nur ein Servo an: Neue Servos haben alle die Nummer 1 und stören sich gegenseitig.</p>
+</section><section id="S5"><h2>S5. Die Nummer vergeben</h2>
+<p><img loading="lazy" src="img/S5.webp" alt="S5"></p>
+<ol>
+<li>Öffne den Reiter <strong>Programming</strong>.</li>
+<li>Klicke auf die Zeile <strong>Main ID</strong>.</li>
+<li>Tippe unten rechts die neue Nummer ein, zum Beispiel <strong>10</strong>. Welche du brauchst, steht oben in der Tabelle der Servonummern.</li>
+<li>Klicke auf die Taste <strong>Save</strong> direkt daneben, <strong>nicht</strong> auf die oben.</li>
+</ol>
+<p>⚠ <strong>Hinweis:</strong> Ändere sonst nichts in dieser Tabelle.</p>
+</section><section id="S6"><h2>S6. „Parameter save failed“ ist hier normal</h2>
+<p><img loading="lazy" src="img/S6.webp" alt="S6"></p>
+<ol>
+<li>FD meldet jetzt vielleicht <strong>Parameter save failed</strong> (Speichern fehlgeschlagen). Klicke auf <strong>OK</strong>. Speichere nicht noch einmal.</li>
+<li>Klicke auf <strong>Search</strong>.</li>
+<li>Das Servo erscheint mit seiner neuen Nummer.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> In der Liste steht nur die neue Nummer.</p>
+<p>⚠ <strong>Hinweis:</strong> Das Servo antwortet sofort unter der neuen Nummer. FD wartet wahrscheinlich noch auf die alte. Steht die alte Nummer noch in der Liste, wiederhole Schritt S5.</p>
+</section><section id="S7"><h2>S7. Auf 2048 stellen</h2>
+<p><img loading="lazy" src="img/S7.webp" alt="S7"></p>
+<ol>
+<li>Am Servo darf nichts befestigt sein, und die Welle muss sich frei drehen können. Öffne den Reiter <strong>Debug</strong> und klicke auf die Zeile des Servos.</li>
+<li>Trage <strong>Acc 10</strong>, <strong>Speed 200</strong> und <strong>Goal 2048</strong> ein.</li>
+<li>Klicke auf <strong>Set</strong>. Bewegt sich das Servo nicht, setze das Häkchen bei <strong>Torque Enable</strong> und klicke noch einmal auf <strong>Set</strong>.</li>
+<li>Warte, bis es stillsteht, und lies dann <strong>Position</strong> ab.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> <strong>Position</strong> zeigt 2048 oder einen Schritt mehr oder weniger.</p>
+<p>⚠ <strong>Hinweis:</strong> Lass <strong>Acc</strong> nie auf 0: Das bedeutet volle Beschleunigung, und das Servo springt. Die Taste <strong>Offset</strong> brauchst du nicht.</p>
+</section><section id="S8"><h2>S8. Beschriften, dann das nächste</h2>
+<p><img loading="lazy" src="img/S8.webp" alt="S8"></p>
+<ol>
+<li>Trenne zuerst den Akku, falls du einen benutzt, dann das USB-Kabel, dann das Servo.</li>
+<li>Schreibe die Nummer in das weiße Feld <strong>ID</strong> auf dem Servo oder klebe ein Etikett darauf.</li>
+<li>Drehe die Welle ab jetzt nicht mehr. Hat sie sich bewegt, wiederhole Schritt S7.</li>
+<li>Mach die Schritte S1 bis S7 mit dem nächsten Servo. Hake jedes im Bild ab.</li>
+</ol>
+<p>✓ <strong>Prüfen:</strong> 15 Servos mit 15 verschiedenen Nummern, alle auf 2048.</p>
+<p>⚠ <strong>Hinweis:</strong> Das Horn ist noch nicht montiert? Setze es jetzt auf, das Servo steht auf 2048 und ist abgesteckt. Wähle die Stellung, in der die Löcher am besten zu den Gehäusekanten ausgerichtet sind. An unseren Teilen <strong>UNVERIFIED</strong>.</p>
+</section><h1 id="R">Rechtes Bein</h1>
 <p>Auf der Werkbank, ohne den Rumpf.</p>
 <section id="R1"><h2>R1. Servos 12 und 13 an die Oberschenkelplatte</h2>
 <p><img loading="lazy" src="img/R1.webp" alt="R1"></p>

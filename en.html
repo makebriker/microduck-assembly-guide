@@ -13,6 +13,7 @@
 <p><strong>Yellow number</strong> = servo you are handling now. <strong>White number</strong> = servo already fitted. <strong>Dashed number</strong> = servo hidden behind other parts. <strong>Red</strong> = screws. <strong>Magenta</strong> = cables. <strong>◎</strong> = bearing. <strong>⎯</strong> = servo cable. <strong>✓</strong> = how it looks when done. Left and right are the duck&#39;s own.</p>
 <h2>Contents</h2>
 <ul>
+<li><a href="#S"><strong>Servo setup</strong></a>: <a href="#S1">S1</a> <a href="#S2">S2</a> <a href="#S3">S3</a> <a href="#S4">S4</a> <a href="#S5">S5</a> <a href="#S6">S6</a> <a href="#S7">S7</a> <a href="#S8">S8</a></li>
 <li><a href="#R"><strong>Right leg</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
 <li><a href="#L"><strong>Left leg</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
 <li><a href="#T"><strong>Torso and hips</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
@@ -20,7 +21,7 @@
 </ul>
 <h2>Servo numbers</h2>
 <p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
-<p>Give each servo its number <strong>one at a time</strong>, stick a label on it, and centre it at <strong>2048</strong> before you build. Never write a number while two servos with the same number share the cable.</p>
+<p>Give each servo its number <strong>one at a time</strong>, stick a label on it, and centre it at <strong>2048</strong> before you build. Never write a number while two servos with the same number share the cable. Steps S1–S8 show how.</p>
 <table>
 <thead>
 <tr>
@@ -226,7 +227,84 @@
 <li>Where the thicker plastic leaves M2×5 only 1.6 mm of grip, M2×6 would go in 2.6–2.7 mm. That is past the horn but just short of the case. Use it only if M2×5 does not hold, and only after trying it by hand.</li>
 <li>The BOM lists only self-tapping screws. The horn holes measure 1.6 mm, the usual size for an M2 <strong>machine</strong> thread. Look into a horn hole first: if you see a thread, use machine screws there.</li>
 </ul>
-<h1 id="R">Right leg</h1>
+<h1 id="S">Servo setup</h1>
+<p>Do this once for each of the 15 servos, before you build anything. You need the FE-URT-2 board, a Windows computer and Feetech&#39;s program <a href="https://www.feetechrc.com/software.html">FD</a> (we used 1.9.8.3). The blue numbers in the pictures match the numbered lines. We did these steps with our own servos.</p>
+<section id="S1"><h2>S1. Connect one servo</h2>
+<p><img loading="lazy" src="img/S1.webp" alt="S1"></p>
+<ol>
+<li>Plug <strong>one</strong> servo into a white 3-pin <code>TTL-Bus</code> socket of the URT-2. The plugs differ (2.0 mm and 2.5 mm), so you need an adapter cable.</li>
+<li>Meter the cable first: servo pin 1 to <code>S</code>, pin 2 to <code>V1</code>, pin 3 to <code>G</code>. On our cable, white is <code>S</code>, red is <code>V1</code> and black is <code>G</code>. Colours can differ, so trust the meter.</li>
+<li>Connect the URT-2 to the computer with a USB <strong>data</strong> cable. USB powers the servo.</li>
+</ol>
+<p>✓ <strong>Check:</strong> In the Windows Device Manager, a line with <strong>CH343</strong> appears under <strong>Ports (COM &amp; LPT)</strong>. Remember its COM number.</p>
+<p>⚠ <strong>Note:</strong> The switch <code>3V3</code> / <code>5V</code> sets only the signal level; ours works at <code>3V3</code>.</p>
+</section><section id="S2"><h2>S2. Power it with the battery</h2>
+<p><img loading="lazy" src="img/S2.webp" alt="S2"></p>
+<ol>
+<li>For every movement under load, add a battery or a power supply, and <strong>leave USB connected</strong>. Connect <strong>+</strong> to <code>V1</code> and <strong>−</strong> to <code>G</code>, the pair on the <code>TTL-Bus</code> side. The pair <code>V2</code> / <code>G</code> stays empty.</li>
+<li>Use 7.4 V and never more than <strong>8.4 V</strong>. The board takes up to 12 V, but the servo does not. Measure the battery first, and put a 2 A fuse in the <strong>+</strong> wire.</li>
+<li>Switching on: USB first, then the battery. Switching off: the battery first, then USB.</li>
+<li>USB alone is enough to find a servo and give it a number: the board passes about 5 V on to it. Our servos also moved to the middle this way, with nothing fixed to them. Then the blue screw terminals stay empty.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Between <code>V1</code> and <code>G</code>, a meter shows about 5 V with USB alone, or the battery voltage with the battery connected.</p>
+<p>⚠ <strong>Note:</strong> Is it safe to connect both? Yes, this is the maker&#39;s own wiring: <a href="https://akizukidenshi.com/goodsaffix/URT-2.pdf">Feetech&#39;s sheet</a> shows USB and the external supply connected together, and <a href="https://armdojo.com/blogs/guides/feetech-servo-setup-guide-fe-urt-2-wiring-voltage-ids">ArmDojo&#39;s guide</a> says the same for the HD-1910. Some build guides warn that current could flow back into the computer; we saw no sign of that on our board. Go by the letters on the board: one picture in Feetech&#39;s sheet has + and − swapped.</p>
+</section><section id="S3"><h2>S3. Connect FD to the board</h2>
+<p><img loading="lazy" src="img/S3.webp" alt="S3"></p>
+<ol>
+<li>Start FD. At <strong>Com</strong>, choose your COM number.</li>
+<li>Set <strong>BaudR</strong> to <strong>1000000</strong>. FD starts with 115200, and a new servo does not answer at that speed.</li>
+<li>Click <strong>Open</strong>.</li>
+</ol>
+<p>✓ <strong>Check:</strong> The button now says <strong>Close</strong>.</p>
+<p>⚠ <strong>Note:</strong> No COM number in the list? Try another USB cable first: some only charge. Then try the <code>CH341SER</code> driver from WCH.</p>
+</section><section id="S4"><h2>S4. Find the servo</h2>
+<p><img loading="lazy" src="img/S4.webp" alt="S4"></p>
+<ol>
+<li>Click <strong>Search</strong>.</li>
+<li>A new servo appears with ID <strong>1</strong> and the name HDS1910.</li>
+<li>Click its line to select it.</li>
+</ol>
+<p>✓ <strong>Check:</strong> <strong>Select ID:1</strong> appears above the list. On the right, <strong>Voltage</strong> shows about 4.5 V on USB, or the battery voltage, and <strong>State</strong> shows <strong>Normal</strong>.</p>
+<p>⚠ <strong>Note:</strong> Nothing found? Check <strong>BaudR</strong> and the cable. Connect only one servo: new servos all have number 1 and disturb each other.</p>
+</section><section id="S5"><h2>S5. Give it its number</h2>
+<p><img loading="lazy" src="img/S5.webp" alt="S5"></p>
+<ol>
+<li>Open the <strong>Programming</strong> tab.</li>
+<li>Click the line <strong>Main ID</strong>.</li>
+<li>Type the new number at the bottom right, for example <strong>10</strong>. The table of servo numbers above shows which one you need.</li>
+<li>Click the <strong>Save</strong> button next to it, <strong>not</strong> the one at the top.</li>
+</ol>
+<p>⚠ <strong>Note:</strong> Change nothing else in this table.</p>
+</section><section id="S6"><h2>S6. “Parameter save failed” is normal here</h2>
+<p><img loading="lazy" src="img/S6.webp" alt="S6"></p>
+<ol>
+<li>FD may now say <strong>Parameter save failed</strong>. Click <strong>OK</strong>. Do not save again.</li>
+<li>Click <strong>Search</strong>.</li>
+<li>The servo appears with its new number.</li>
+</ol>
+<p>✓ <strong>Check:</strong> Only the new number is in the list.</p>
+<p>⚠ <strong>Note:</strong> The servo answers under its new number at once. FD is probably still waiting for the old one. If the old number is still in the list, repeat step S5.</p>
+</section><section id="S7"><h2>S7. Move it to 2048</h2>
+<p><img loading="lazy" src="img/S7.webp" alt="S7"></p>
+<ol>
+<li>Nothing may be fixed to the servo, and its shaft must turn freely. Open the <strong>Debug</strong> tab and click the servo&#39;s line.</li>
+<li>Enter <strong>Acc 10</strong>, <strong>Speed 200</strong> and <strong>Goal 2048</strong>.</li>
+<li>Click <strong>Set</strong>. If the servo does not move, tick <strong>Torque Enable</strong> and click <strong>Set</strong> again.</li>
+<li>Wait until it stands still, then read <strong>Position</strong>.</li>
+</ol>
+<p>✓ <strong>Check:</strong> <strong>Position</strong> shows 2048, or one step more or less.</p>
+<p>⚠ <strong>Note:</strong> Never leave <strong>Acc</strong> at 0: that means full acceleration, and the servo jumps. You do not need the <strong>Offset</strong> button.</p>
+</section><section id="S8"><h2>S8. Label it, then take the next one</h2>
+<p><img loading="lazy" src="img/S8.webp" alt="S8"></p>
+<ol>
+<li>Disconnect the battery first if you use one, then the USB cable, then the servo.</li>
+<li>Write its number in the white <strong>ID</strong> field on the servo, or stick a label on it.</li>
+<li>Do not turn its shaft any more. If it moved, repeat step S7.</li>
+<li>Do steps S1 to S7 with the next servo. Tick off each one in the picture.</li>
+</ol>
+<p>✓ <strong>Check:</strong> 15 servos with 15 different numbers, all at 2048.</p>
+<p>⚠ <strong>Note:</strong> Horn not fitted yet? Fit it now, with the servo at 2048 and unplugged. Choose the position where the holes line up best with the edges of the case. <strong>UNVERIFIED</strong> on our parts.</p>
+</section><h1 id="R">Right leg</h1>
 <p>On the bench, without the torso.</p>
 <section id="R1"><h2>R1. Servos 12 and 13 on the thigh plate</h2>
 <p><img loading="lazy" src="img/R1.webp" alt="R1"></p>

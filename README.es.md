@@ -16,6 +16,7 @@ Idioma: [English](README.md) · [Deutsch](README.de.md) · **Español** · [日�
 
 ## Contenido
 
+- <a href="#S">**Preparar los servos**</a>: <a href="#S1">S1</a> <a href="#S2">S2</a> <a href="#S3">S3</a> <a href="#S4">S4</a> <a href="#S5">S5</a> <a href="#S6">S6</a> <a href="#S7">S7</a> <a href="#S8">S8</a>
 - <a href="#R">**Pata derecha**</a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a>
 - <a href="#L">**Pata izquierda**</a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a>
 - <a href="#T">**Torso y caderas**</a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a>
@@ -25,7 +26,7 @@ Idioma: [English](README.md) · [Deutsch](README.de.md) · **Español** · [日�
 
 ![10–14, 20–24, 30–34](img/servo-map.webp)
 
-Asigna el número a los servos **de uno en uno**, pégales una etiqueta y céntralos en **2048** antes de montar. Nunca escribas un número si dos servos con el mismo número comparten el cable.
+Asigna el número a los servos **de uno en uno**, pégales una etiqueta y céntralos en **2048** antes de montar. Nunca escribas un número si dos servos con el mismo número comparten el cable. Los pasos S1–S8 muestran cómo.
 
 | Servo | Articulación | El plato apunta |
 |---|---|---|
@@ -90,6 +91,126 @@ El plato solo tiene **2.5 mm** de grosor y la carcasa del servo empieza 0.5 mm d
 - **Prueba primero un tornillo**, a mano. Si se pone duro antes de que asiente la cabeza, sácalo y usa uno más corto. Después de cada unión con un plato, gira la articulación a mano: debe sentirse igual que antes.
 - Donde el plástico más grueso deja a M2×5 solo 1.6 mm de agarre, M2×6 entraría 2.6–2.7 mm. Eso sobrepasa el plato, pero se queda justo antes de la carcasa. Úsalo solo si M2×5 no sujeta, y solo después de probarlo a mano.
 - La BOM solo incluye tornillos autorroscantes. Los agujeros del plato miden 1.6 mm, lo habitual para una rosca **métrica** M2. Mira primero dentro de un agujero: si ves rosca, usa ahí tornillos métricos.
+
+<a id="S"></a>
+
+# Preparar los servos
+
+Haz esto una vez con cada uno de los 15 servos, antes de montar nada. Necesitas la placa FE-URT-2, un ordenador con Windows y el programa [FD](https://www.feetechrc.com/software.html) de Feetech (usamos la versión 1.9.8.3). Los números azules de las imágenes corresponden a las líneas numeradas. Hicimos estos pasos con nuestros propios servos.
+
+<a id="S1"></a>
+
+## S1. Conecta un servo
+
+![S1](img/S1.webp)
+
+1. Conecta **un solo** servo a un conector blanco `TTL-Bus` de 3 pines de la URT-2. Los conectores son distintos (2.0 mm y 2.5 mm), así que necesitas un cable adaptador.
+2. Mide antes el cable: pin 1 del servo a `S`, pin 2 a `V1`, pin 3 a `G`. En nuestro cable, el blanco es `S`, el rojo `V1` y el negro `G`. Los colores pueden variar: fíate del multímetro.
+3. Conecta la URT-2 al ordenador con un cable USB **de datos**. El servo se alimenta por USB.
+
+✓ **Comprueba:** En el Administrador de dispositivos de Windows aparece una línea con **CH343** en **Ports (COM & LPT)** (Puertos). Recuerda su número COM.
+
+⚠ **Atención:** El interruptor `3V3` / `5V` solo ajusta el nivel de la señal; a nosotros nos funciona en `3V3`.
+
+<a id="S2"></a>
+
+## S2. Aliméntalo con la batería
+
+![S2](img/S2.webp)
+
+1. Para cualquier movimiento con carga, añade una batería o una fuente de alimentación y **deja el USB conectado**. Conecta **+** a `V1` y **−** a `G`, el par del lado `TTL-Bus`. El par `V2` / `G` queda vacío.
+2. Usa 7.4 V y nunca más de **8.4 V**. La placa admite hasta 12 V, pero el servo no. Mide antes la batería y pon un fusible de 2 A en el cable **+**.
+3. Para encender: primero el USB, después la batería. Para apagar: primero la batería, después el USB.
+4. Para encontrar un servo y darle su número basta el USB: la placa le pasa unos 5 V. Nuestros servos también se movieron así hasta el centro, sin nada fijado a ellos. En ese caso, los bornes azules quedan vacíos.
+
+✓ **Comprueba:** Entre `V1` y `G`, el multímetro marca unos 5 V solo con USB, o la tensión de la batería si está conectada.
+
+⚠ **Atención:** ¿Se pueden conectar los dos a la vez? Sí, es el cableado del propio fabricante: [la hoja de Feetech](https://akizukidenshi.com/goodsaffix/URT-2.pdf) muestra el USB y la alimentación externa conectados juntos, y [la guía de ArmDojo](https://armdojo.com/blogs/guides/feetech-servo-setup-guide-fe-urt-2-wiring-voltage-ids) dice lo mismo para el HD-1910. Algunas guías advierten que la corriente podría volver al ordenador; en nuestra placa no vimos ninguna señal de ello. Guíate por las letras de la placa: en una imagen de la hoja de Feetech, + y − están intercambiados.
+
+<a id="S3"></a>
+
+## S3. Conecta FD con la placa
+
+![S3](img/S3.webp)
+
+1. Abre FD. En **Com**, elige tu número COM.
+2. Pon **BaudR** en **1000000**. FD empieza con 115200 y un servo nuevo no responde a esa velocidad.
+3. Haz clic en **Open**.
+
+✓ **Comprueba:** El botón ahora dice **Close**.
+
+⚠ **Atención:** ¿No hay ningún número COM en la lista? Prueba primero otro cable USB: algunos solo cargan. Después prueba el controlador `CH341SER` de WCH.
+
+<a id="S4"></a>
+
+## S4. Encuentra el servo
+
+![S4](img/S4.webp)
+
+1. Haz clic en **Search**.
+2. Un servo nuevo aparece con el ID **1** y el nombre HDS1910.
+3. Haz clic en su línea para seleccionarlo.
+
+✓ **Comprueba:** Encima de la lista aparece **Select ID:1**. A la derecha, **Voltage** marca unos 4.5 V con USB, o la tensión de la batería, y **State** indica **Normal**.
+
+⚠ **Atención:** ¿No encuentra nada? Revisa **BaudR** y el cable. Conecta solo un servo: todos los servos nuevos tienen el número 1 y se estorban entre sí.
+
+<a id="S5"></a>
+
+## S5. Asígnale su número
+
+![S5](img/S5.webp)
+
+1. Abre la pestaña **Programming**.
+2. Haz clic en la línea **Main ID**.
+3. Escribe el número nuevo abajo a la derecha, por ejemplo **10**. La tabla de números de los servos, más arriba, indica cuál necesitas.
+4. Haz clic en el botón **Save** que está al lado, **no** en el de arriba.
+
+⚠ **Atención:** No cambies nada más en esta tabla.
+
+<a id="S6"></a>
+
+## S6. «Parameter save failed» es normal aquí
+
+![S6](img/S6.webp)
+
+1. Puede que FD diga ahora **Parameter save failed** (error al guardar). Haz clic en **OK**. No guardes otra vez.
+2. Haz clic en **Search**.
+3. El servo aparece con su número nuevo.
+
+✓ **Comprueba:** En la lista solo está el número nuevo.
+
+⚠ **Atención:** El servo responde enseguida con su número nuevo. Es probable que FD siga esperando al antiguo. Si el número antiguo sigue en la lista, repite el paso S5.
+
+<a id="S7"></a>
+
+## S7. Muévelo a 2048
+
+![S7](img/S7.webp)
+
+1. No debe haber nada fijado al servo y su eje debe girar libremente. Abre la pestaña **Debug** y haz clic en la línea del servo.
+2. Escribe **Acc 10**, **Speed 200** y **Goal 2048**.
+3. Haz clic en **Set**. Si el servo no se mueve, marca **Torque Enable** y haz clic otra vez en **Set**.
+4. Espera a que se detenga y lee **Position**.
+
+✓ **Comprueba:** **Position** marca 2048, o un paso más o menos.
+
+⚠ **Atención:** Nunca dejes **Acc** en 0: significa aceleración máxima y el servo da un salto. El botón **Offset** no hace falta.
+
+<a id="S8"></a>
+
+## S8. Etiquétalo y pasa al siguiente
+
+![S8](img/S8.webp)
+
+1. Desconecta primero la batería, si la usas, después el cable USB y por último el servo.
+2. Escribe su número en el campo blanco **ID** del servo o pégale una etiqueta.
+3. No gires más su eje. Si se ha movido, repite el paso S7.
+4. Haz los pasos S1 a S7 con el siguiente servo. Marca cada uno en la imagen.
+
+✓ **Comprueba:** 15 servos con 15 números distintos, todos en 2048.
+
+⚠ **Atención:** ¿El plato aún no está montado? Móntalo ahora, con el servo en 2048 y desconectado. Elige la posición en la que los agujeros queden mejor alineados con los bordes de la carcasa. En nuestras piezas, **UNVERIFIED**.
 
 <a id="R"></a>
 

@@ -16,6 +16,7 @@
 <p><strong>黄色の番号</strong> = いま扱うサーボ。<strong>白い番号</strong> = 取り付け済みのサーボ。<strong>破線の番号</strong> = 他の部品に隠れたサーボ。<strong>赤</strong> = ねじ。<strong>マゼンタ</strong> = ケーブル。<strong>◎</strong> = ベアリング。<strong>⎯</strong> = サーボケーブル。<strong>✓</strong> = 完成した状態。左右はアヒル自身から見た向きです。</p>
 <h2>目次</h2>
 <ul>
+<li><a href="#S"><strong>サーボの設定</strong></a>: <a href="#S1">S1</a> <a href="#S2">S2</a> <a href="#S3">S3</a> <a href="#S4">S4</a> <a href="#S5">S5</a> <a href="#S6">S6</a> <a href="#S7">S7</a> <a href="#S8">S8</a></li>
 <li><a href="#R"><strong>右脚</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
 <li><a href="#L"><strong>左脚</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
 <li><a href="#T"><strong>胴体と股関節</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
@@ -23,7 +24,7 @@
 </ul>
 <h2>サーボ番号</h2>
 <p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
-<p>番号は<strong>必ず 1 個ずつ</strong>書き込み、ラベルを貼り、組み立て前に中央の <strong>2048</strong> に合わせます。同じ番号のサーボが 2 個つながった状態では、絶対に番号を書き込まないでください。</p>
+<p>番号は<strong>必ず 1 個ずつ</strong>書き込み、ラベルを貼り、組み立て前に中央の <strong>2048</strong> に合わせます。同じ番号のサーボが 2 個つながった状態では、絶対に番号を書き込まないでください。やり方は手順 S1–S8 にあります。</p>
 <table>
 <thead>
 <tr>
@@ -229,7 +230,84 @@
 <li>樹脂が厚い場所では M2×5 のかかりは 1.6 mm しかなく、M2×6 なら 2.6–2.7 mm 入ります。これはホーンを抜けますが、ケースの直前で止まります。M2×5 で固定できないときだけ、手で試してから使ってください。</li>
 <li>BOM にはタッピングねじしかありません。ホーンの穴は 1.6 mm で、M2 の<strong>小ねじ</strong>用ねじ山によくある寸法です。先に穴をのぞき、ねじ山が見えたら小ねじを使います。</li>
 </ul>
-<h1 id="R">右脚</h1>
+<h1 id="S">サーボの設定</h1>
+<p>組み立てを始める前に、15 個のサーボそれぞれに一度ずつ行います。必要なものは、FE-URT-2 基板、Windows パソコン、Feetech のソフト <a href="https://www.feetechrc.com/software.html">FD</a> です（使用したのは 1.9.8.3）。図の青い数字は、下の行の番号に対応しています。この手順は、私たちのサーボで実際に行ったものです。</p>
+<section id="S1"><h2>S1. サーボをつなぐ</h2>
+<p><img loading="lazy" src="img/S1.webp" alt="S1"></p>
+<ol>
+<li>サーボを<strong>一つだけ</strong>、URT-2 の白い 3 ピンの <code>TTL-Bus</code> コネクターにつなぎます。プラグの大きさが違う（2.0 mm と 2.5 mm）ので、変換ケーブルが必要です。</li>
+<li>先にケーブルをテスターで確認します：サーボのピン 1 が <code>S</code>、ピン 2 が <code>V1</code>、ピン 3 が <code>G</code>。私たちのケーブルは、白が <code>S</code>、赤が <code>V1</code>、黒が <code>G</code> です。色は違うことがあるので、テスターの結果を信じてください。</li>
+<li>URT-2 を USB の<strong>データ用</strong>ケーブルでパソコンにつなぎます。サーボの電源は USB から来ます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> Windows のデバイスマネージャーの <strong>Ports (COM &amp; LPT)</strong>（ポート）に <strong>CH343</strong> の行が現れる。その COM 番号を覚えておく。</p>
+<p>⚠ <strong>注意:</strong> <code>3V3</code> / <code>5V</code> スイッチは信号レベルを決めるだけです。私たちの環境では <code>3V3</code> で動きます。</p>
+</section><section id="S2"><h2>S2. バッテリーで給電する</h2>
+<p><img loading="lazy" src="img/S2.webp" alt="S2"></p>
+<ol>
+<li>負荷をかけて動かすときは、バッテリーか電源を追加し、<strong>USB はつないだまま</strong>にします。<strong>+</strong> を <code>V1</code> に、<strong>−</strong> を <code>G</code> につなぎます。<code>TTL-Bus</code> 側の組です。<code>V2</code> / <code>G</code> の組は空のままにします。</li>
+<li>7.4 V を使い、<strong>8.4 V</strong> を絶対に超えないでください。基板は 12 V まで使えますが、サーボは使えません。先にバッテリーの電圧を測り、<strong>+</strong> の線に 2 A のヒューズを入れます。</li>
+<li>入れる順番：先に USB、次にバッテリー。切る順番：先にバッテリー、次に USB。</li>
+<li>サーボを見つけて番号を付けるだけなら、USB だけで足ります。基板が約 5 V をサーボへ送ります。何も取り付けていない状態なら、中央への移動もこの方法でできました。このとき青いねじ端子は空のままです。</li>
+</ol>
+<p>✓ <strong>確認:</strong> <code>V1</code> と <code>G</code> の間をテスターで測ると、USB だけなら約 5 V、バッテリーをつないだときはバッテリーの電圧になる。</p>
+<p>⚠ <strong>注意:</strong> 両方を同時につないでも大丈夫か。大丈夫です。これはメーカー自身の配線です。<a href="https://akizukidenshi.com/goodsaffix/URT-2.pdf">Feetech の資料</a>には USB と外部電源を同時につないだ図があり、<a href="https://armdojo.com/blogs/guides/feetech-servo-setup-guide-fe-urt-2-wiring-voltage-ids">ArmDojo のガイド</a>も HD-1910 について同じ説明をしています。電流がパソコンへ逆流するおそれがあると注意する製作ガイドもありますが、私たちの基板ではその兆候はありませんでした。配線は基板の文字に従ってください。Feetech の資料には、+ と − が逆になっている図が一つあります。</p>
+</section><section id="S3"><h2>S3. FD を基板に接続する</h2>
+<p><img loading="lazy" src="img/S3.webp" alt="S3"></p>
+<ol>
+<li>FD を起動します。<strong>Com</strong> で自分の COM 番号を選びます。</li>
+<li><strong>BaudR</strong> を <strong>1000000</strong> にします。FD は 115200 で起動しますが、新品のサーボはその速度では応答しません。</li>
+<li><strong>Open</strong> をクリックします。</li>
+</ol>
+<p>✓ <strong>確認:</strong> ボタンの表示が <strong>Close</strong> に変わる。</p>
+<p>⚠ <strong>注意:</strong> 一覧に COM 番号がない場合は、まず別の USB ケーブルを試してください。充電専用のケーブルもあります。次に WCH の <code>CH341SER</code> ドライバーを試してください。</p>
+</section><section id="S4"><h2>S4. サーボを見つける</h2>
+<p><img loading="lazy" src="img/S4.webp" alt="S4"></p>
+<ol>
+<li><strong>Search</strong> をクリックします。</li>
+<li>新品のサーボが ID <strong>1</strong>、名前 HDS1910 で表示されます。</li>
+<li>その行をクリックして選択します。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 一覧の上に <strong>Select ID:1</strong> と出る。右側の <strong>Voltage</strong> がUSB なら約 4.5 V、バッテリーならその電圧、<strong>State</strong> が <strong>Normal</strong> になる。</p>
+<p>⚠ <strong>注意:</strong> 何も見つからない場合は、<strong>BaudR</strong> とケーブルを確認してください。つなぐサーボは一つだけにします。新品はすべて番号 1 なので、互いに邪魔をします。</p>
+</section><section id="S5"><h2>S5. 番号を書き込む</h2>
+<p><img loading="lazy" src="img/S5.webp" alt="S5"></p>
+<ol>
+<li><strong>Programming</strong> タブを開きます。</li>
+<li><strong>Main ID</strong> の行をクリックします。</li>
+<li>右下に新しい番号を入力します。例：<strong>10</strong>。必要な番号は、上のサーボ番号の表にあります。</li>
+<li>すぐ横の <strong>Save</strong> ボタンをクリックします。上にある方では<strong>ありません</strong>。</li>
+</ol>
+<p>⚠ <strong>注意:</strong> この表のほかの項目は変更しないでください。</p>
+</section><section id="S6"><h2>S6. 「Parameter save failed」が出ても正常</h2>
+<p><img loading="lazy" src="img/S6.webp" alt="S6"></p>
+<ol>
+<li>FD に <strong>Parameter save failed</strong>（保存失敗）と出ることがあります。<strong>OK</strong> をクリックします。もう一度保存しないでください。</li>
+<li><strong>Search</strong> をクリックします。</li>
+<li>サーボが新しい番号で表示されます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 一覧にあるのは新しい番号だけ。</p>
+<p>⚠ <strong>注意:</strong> サーボはすぐに新しい番号で応答します。FD はおそらく、まだ古い番号の応答を待っています。古い番号が一覧に残っている場合は、手順 S5 をやり直してください。</p>
+</section><section id="S7"><h2>S7. 2048 に動かす</h2>
+<p><img loading="lazy" src="img/S7.webp" alt="S7"></p>
+<ol>
+<li>サーボには何も取り付けず、軸が自由に回る状態にします。<strong>Debug</strong> タブを開き、サーボの行をクリックします。</li>
+<li><strong>Acc 10</strong>、<strong>Speed 200</strong>、<strong>Goal 2048</strong> と入力します。</li>
+<li><strong>Set</strong> をクリックします。動かない場合は <strong>Torque Enable</strong> にチェックを入れ、もう一度 <strong>Set</strong> をクリックします。</li>
+<li>止まるまで待ってから <strong>Position</strong> を読みます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> <strong>Position</strong> が 2048、または一つだけ前後した値になる。</p>
+<p>⚠ <strong>注意:</strong> <strong>Acc</strong> を 0 のままにしないでください。最大加速の意味になり、サーボが急に動きます。<strong>Offset</strong> ボタンは使いません。</p>
+</section><section id="S8"><h2>S8. ラベルを貼り、次のサーボへ</h2>
+<p><img loading="lazy" src="img/S8.webp" alt="S8"></p>
+<ol>
+<li>バッテリーを使っている場合は先に外し、次に USB ケーブル、最後にサーボを抜きます。</li>
+<li>サーボの白い <strong>ID</strong> 欄に番号を書くか、ラベルを貼ります。</li>
+<li>この後は軸を回さないでください。動いてしまったら、手順 S7 をやり直します。</li>
+<li>次のサーボで手順 S1 から S7 を行います。終わったものは図にチェックを付けます。</li>
+</ol>
+<p>✓ <strong>確認:</strong> 15 個のサーボに 15 通りの番号が付き、すべて 2048 で止まっている。</p>
+<p>⚠ <strong>注意:</strong> ホーンがまだ付いていない場合は、ここで取り付けます。サーボは 2048 で、ケーブルは抜いた状態です。穴がケースの縁と最もよくそろう位置を選びます。私たちの部品では <strong>UNVERIFIED</strong> です。</p>
+</section><h1 id="R">右脚</h1>
 <p>胴体とは別に、作業台の上で組み立てます。</p>
 <section id="R1"><h2>R1. サーボ 12 と 13 を太ももプレートへ</h2>
 <p><img loading="lazy" src="img/R1.webp" alt="R1"></p>

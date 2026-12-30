@@ -16,6 +16,7 @@
 <p><strong>Número amarillo</strong> = servo con el que trabajas ahora. <strong>Número blanco</strong> = servo ya montado. <strong>Número con borde discontinuo</strong> = servo oculto tras otras piezas. <strong>Rojo</strong> = tornillos. <strong>Magenta</strong> = cables. <strong>◎</strong> = rodamiento. <strong>⎯</strong> = cable de servo. <strong>✓</strong> = cómo queda al terminar. Izquierda y derecha son las del propio pato.</p>
 <h2>Contenido</h2>
 <ul>
+<li><a href="#S"><strong>Preparar los servos</strong></a>: <a href="#S1">S1</a> <a href="#S2">S2</a> <a href="#S3">S3</a> <a href="#S4">S4</a> <a href="#S5">S5</a> <a href="#S6">S6</a> <a href="#S7">S7</a> <a href="#S8">S8</a></li>
 <li><a href="#R"><strong>Pata derecha</strong></a>: <a href="#R1">R1</a> <a href="#R2">R2</a> <a href="#R3">R3</a> <a href="#R4">R4</a> <a href="#R5">R5</a> <a href="#R6">R6</a> <a href="#R7">R7</a></li>
 <li><a href="#L"><strong>Pata izquierda</strong></a>: <a href="#L1">L1</a> <a href="#L2">L2</a> <a href="#L3">L3</a> <a href="#L4">L4</a> <a href="#L5">L5</a> <a href="#L6">L6</a> <a href="#L7">L7</a></li>
 <li><a href="#T"><strong>Torso y caderas</strong></a>: <a href="#T1">T1</a> <a href="#T2">T2</a> <a href="#T3">T3</a> <a href="#T4">T4</a> <a href="#T5">T5</a> <a href="#T6">T6</a> <a href="#T7">T7</a> <a href="#T8">T8</a> <a href="#T9">T9</a> <a href="#T10">T10</a> <a href="#T11">T11</a></li>
@@ -23,7 +24,7 @@
 </ul>
 <h2>Números de los servos</h2>
 <p><img loading="lazy" src="img/servo-map.webp" alt="10–14, 20–24, 30–34"></p>
-<p>Asigna el número a los servos <strong>de uno en uno</strong>, pégales una etiqueta y céntralos en <strong>2048</strong> antes de montar. Nunca escribas un número si dos servos con el mismo número comparten el cable.</p>
+<p>Asigna el número a los servos <strong>de uno en uno</strong>, pégales una etiqueta y céntralos en <strong>2048</strong> antes de montar. Nunca escribas un número si dos servos con el mismo número comparten el cable. Los pasos S1–S8 muestran cómo.</p>
 <table>
 <thead>
 <tr>
@@ -229,7 +230,84 @@
 <li>Donde el plástico más grueso deja a M2×5 solo 1.6 mm de agarre, M2×6 entraría 2.6–2.7 mm. Eso sobrepasa el plato, pero se queda justo antes de la carcasa. Úsalo solo si M2×5 no sujeta, y solo después de probarlo a mano.</li>
 <li>La BOM solo incluye tornillos autorroscantes. Los agujeros del plato miden 1.6 mm, lo habitual para una rosca <strong>métrica</strong> M2. Mira primero dentro de un agujero: si ves rosca, usa ahí tornillos métricos.</li>
 </ul>
-<h1 id="R">Pata derecha</h1>
+<h1 id="S">Preparar los servos</h1>
+<p>Haz esto una vez con cada uno de los 15 servos, antes de montar nada. Necesitas la placa FE-URT-2, un ordenador con Windows y el programa <a href="https://www.feetechrc.com/software.html">FD</a> de Feetech (usamos la versión 1.9.8.3). Los números azules de las imágenes corresponden a las líneas numeradas. Hicimos estos pasos con nuestros propios servos.</p>
+<section id="S1"><h2>S1. Conecta un servo</h2>
+<p><img loading="lazy" src="img/S1.webp" alt="S1"></p>
+<ol>
+<li>Conecta <strong>un solo</strong> servo a un conector blanco <code>TTL-Bus</code> de 3 pines de la URT-2. Los conectores son distintos (2.0 mm y 2.5 mm), así que necesitas un cable adaptador.</li>
+<li>Mide antes el cable: pin 1 del servo a <code>S</code>, pin 2 a <code>V1</code>, pin 3 a <code>G</code>. En nuestro cable, el blanco es <code>S</code>, el rojo <code>V1</code> y el negro <code>G</code>. Los colores pueden variar: fíate del multímetro.</li>
+<li>Conecta la URT-2 al ordenador con un cable USB <strong>de datos</strong>. El servo se alimenta por USB.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> En el Administrador de dispositivos de Windows aparece una línea con <strong>CH343</strong> en <strong>Ports (COM &amp; LPT)</strong> (Puertos). Recuerda su número COM.</p>
+<p>⚠ <strong>Atención:</strong> El interruptor <code>3V3</code> / <code>5V</code> solo ajusta el nivel de la señal; a nosotros nos funciona en <code>3V3</code>.</p>
+</section><section id="S2"><h2>S2. Aliméntalo con la batería</h2>
+<p><img loading="lazy" src="img/S2.webp" alt="S2"></p>
+<ol>
+<li>Para cualquier movimiento con carga, añade una batería o una fuente de alimentación y <strong>deja el USB conectado</strong>. Conecta <strong>+</strong> a <code>V1</code> y <strong>−</strong> a <code>G</code>, el par del lado <code>TTL-Bus</code>. El par <code>V2</code> / <code>G</code> queda vacío.</li>
+<li>Usa 7.4 V y nunca más de <strong>8.4 V</strong>. La placa admite hasta 12 V, pero el servo no. Mide antes la batería y pon un fusible de 2 A en el cable <strong>+</strong>.</li>
+<li>Para encender: primero el USB, después la batería. Para apagar: primero la batería, después el USB.</li>
+<li>Para encontrar un servo y darle su número basta el USB: la placa le pasa unos 5 V. Nuestros servos también se movieron así hasta el centro, sin nada fijado a ellos. En ese caso, los bornes azules quedan vacíos.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> Entre <code>V1</code> y <code>G</code>, el multímetro marca unos 5 V solo con USB, o la tensión de la batería si está conectada.</p>
+<p>⚠ <strong>Atención:</strong> ¿Se pueden conectar los dos a la vez? Sí, es el cableado del propio fabricante: <a href="https://akizukidenshi.com/goodsaffix/URT-2.pdf">la hoja de Feetech</a> muestra el USB y la alimentación externa conectados juntos, y <a href="https://armdojo.com/blogs/guides/feetech-servo-setup-guide-fe-urt-2-wiring-voltage-ids">la guía de ArmDojo</a> dice lo mismo para el HD-1910. Algunas guías advierten que la corriente podría volver al ordenador; en nuestra placa no vimos ninguna señal de ello. Guíate por las letras de la placa: en una imagen de la hoja de Feetech, + y − están intercambiados.</p>
+</section><section id="S3"><h2>S3. Conecta FD con la placa</h2>
+<p><img loading="lazy" src="img/S3.webp" alt="S3"></p>
+<ol>
+<li>Abre FD. En <strong>Com</strong>, elige tu número COM.</li>
+<li>Pon <strong>BaudR</strong> en <strong>1000000</strong>. FD empieza con 115200 y un servo nuevo no responde a esa velocidad.</li>
+<li>Haz clic en <strong>Open</strong>.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> El botón ahora dice <strong>Close</strong>.</p>
+<p>⚠ <strong>Atención:</strong> ¿No hay ningún número COM en la lista? Prueba primero otro cable USB: algunos solo cargan. Después prueba el controlador <code>CH341SER</code> de WCH.</p>
+</section><section id="S4"><h2>S4. Encuentra el servo</h2>
+<p><img loading="lazy" src="img/S4.webp" alt="S4"></p>
+<ol>
+<li>Haz clic en <strong>Search</strong>.</li>
+<li>Un servo nuevo aparece con el ID <strong>1</strong> y el nombre HDS1910.</li>
+<li>Haz clic en su línea para seleccionarlo.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> Encima de la lista aparece <strong>Select ID:1</strong>. A la derecha, <strong>Voltage</strong> marca unos 4.5 V con USB, o la tensión de la batería, y <strong>State</strong> indica <strong>Normal</strong>.</p>
+<p>⚠ <strong>Atención:</strong> ¿No encuentra nada? Revisa <strong>BaudR</strong> y el cable. Conecta solo un servo: todos los servos nuevos tienen el número 1 y se estorban entre sí.</p>
+</section><section id="S5"><h2>S5. Asígnale su número</h2>
+<p><img loading="lazy" src="img/S5.webp" alt="S5"></p>
+<ol>
+<li>Abre la pestaña <strong>Programming</strong>.</li>
+<li>Haz clic en la línea <strong>Main ID</strong>.</li>
+<li>Escribe el número nuevo abajo a la derecha, por ejemplo <strong>10</strong>. La tabla de números de los servos, más arriba, indica cuál necesitas.</li>
+<li>Haz clic en el botón <strong>Save</strong> que está al lado, <strong>no</strong> en el de arriba.</li>
+</ol>
+<p>⚠ <strong>Atención:</strong> No cambies nada más en esta tabla.</p>
+</section><section id="S6"><h2>S6. «Parameter save failed» es normal aquí</h2>
+<p><img loading="lazy" src="img/S6.webp" alt="S6"></p>
+<ol>
+<li>Puede que FD diga ahora <strong>Parameter save failed</strong> (error al guardar). Haz clic en <strong>OK</strong>. No guardes otra vez.</li>
+<li>Haz clic en <strong>Search</strong>.</li>
+<li>El servo aparece con su número nuevo.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> En la lista solo está el número nuevo.</p>
+<p>⚠ <strong>Atención:</strong> El servo responde enseguida con su número nuevo. Es probable que FD siga esperando al antiguo. Si el número antiguo sigue en la lista, repite el paso S5.</p>
+</section><section id="S7"><h2>S7. Muévelo a 2048</h2>
+<p><img loading="lazy" src="img/S7.webp" alt="S7"></p>
+<ol>
+<li>No debe haber nada fijado al servo y su eje debe girar libremente. Abre la pestaña <strong>Debug</strong> y haz clic en la línea del servo.</li>
+<li>Escribe <strong>Acc 10</strong>, <strong>Speed 200</strong> y <strong>Goal 2048</strong>.</li>
+<li>Haz clic en <strong>Set</strong>. Si el servo no se mueve, marca <strong>Torque Enable</strong> y haz clic otra vez en <strong>Set</strong>.</li>
+<li>Espera a que se detenga y lee <strong>Position</strong>.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> <strong>Position</strong> marca 2048, o un paso más o menos.</p>
+<p>⚠ <strong>Atención:</strong> Nunca dejes <strong>Acc</strong> en 0: significa aceleración máxima y el servo da un salto. El botón <strong>Offset</strong> no hace falta.</p>
+</section><section id="S8"><h2>S8. Etiquétalo y pasa al siguiente</h2>
+<p><img loading="lazy" src="img/S8.webp" alt="S8"></p>
+<ol>
+<li>Desconecta primero la batería, si la usas, después el cable USB y por último el servo.</li>
+<li>Escribe su número en el campo blanco <strong>ID</strong> del servo o pégale una etiqueta.</li>
+<li>No gires más su eje. Si se ha movido, repite el paso S7.</li>
+<li>Haz los pasos S1 a S7 con el siguiente servo. Marca cada uno en la imagen.</li>
+</ol>
+<p>✓ <strong>Comprueba:</strong> 15 servos con 15 números distintos, todos en 2048.</p>
+<p>⚠ <strong>Atención:</strong> ¿El plato aún no está montado? Móntalo ahora, con el servo en 2048 y desconectado. Elige la posición en la que los agujeros queden mejor alineados con los bordes de la carcasa. En nuestras piezas, <strong>UNVERIFIED</strong>.</p>
+</section><h1 id="R">Pata derecha</h1>
 <p>Sobre la mesa, sin el torso.</p>
 <section id="R1"><h2>R1. Servos 12 y 13 en la placa del muslo</h2>
 <p><img loading="lazy" src="img/R1.webp" alt="R1"></p>
