@@ -104,7 +104,7 @@ Haz esto una vez con cada uno de los 15 servos, antes de montar nada. Necesitas 
 
 ![S1](img/S1.webp)
 
-1. Conecta **un solo** servo a un conector blanco `TTL-Bus` de 3 pines de la URT-2. Los conectores son distintos (2.0 mm y 2.5 mm), así que necesitas un cable adaptador.
+1. Conecta **un solo** servo a un conector blanco `TTL-Bus` de 3 pines de la URT-2. Los conectores son distintos (2.0 mm y 2.5 mm), así que necesitas un cable adaptador. En el servo, el conector está en la muesca del lado de la etiqueta.
 2. Mide antes el cable: pin 1 del servo a `S`, pin 2 a `V1`, pin 3 a `G`. En nuestro cable, el blanco es `S`, el rojo `V1` y el negro `G`. Los colores pueden variar: fíate del multímetro.
 3. Conecta la URT-2 al ordenador con un cable USB **de datos**. El servo se alimenta por USB.
 

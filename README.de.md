@@ -104,7 +104,7 @@ Mach das einmal für jedes der 15 Servos, bevor du etwas zusammenbaust. Du brauc
 
 ![S1](img/S1.webp)
 
-1. Stecke **ein** Servo in eine weiße 3-polige Buchse `TTL-Bus` der URT-2. Die Stecker sind verschieden (2.0 mm und 2.5 mm), du brauchst also ein Adapterkabel.
+1. Stecke **ein** Servo in eine weiße 3-polige Buchse `TTL-Bus` der URT-2. Die Stecker sind verschieden (2.0 mm und 2.5 mm), du brauchst also ein Adapterkabel. Am Servo sitzt die Buchse in der Aussparung auf der Seite mit dem Etikett.
 2. Miss das Kabel vorher durch: Servo-Pin 1 an `S`, Pin 2 an `V1`, Pin 3 an `G`. Bei unserem Kabel ist Weiß `S`, Rot `V1` und Schwarz `G`. Die Farben können anders sein, also verlass dich auf das Messgerät.
 3. Verbinde die URT-2 über ein USB-**Datenkabel** mit dem Computer. Der Strom für das Servo kommt über USB.
 

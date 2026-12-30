@@ -102,7 +102,7 @@ Do this once for each of the 15 servos, before you build anything. You need the 
 
 ![S1](img/S1.webp)
 
-1. Plug **one** servo into a white 3-pin `TTL-Bus` socket of the URT-2. The plugs differ (2.0 mm and 2.5 mm), so you need an adapter cable.
+1. Plug **one** servo into a white 3-pin `TTL-Bus` socket of the URT-2. The plugs differ (2.0 mm and 2.5 mm), so you need an adapter cable. On the servo, the socket is in the notch on the label side.
 2. Meter the cable first: servo pin 1 to `S`, pin 2 to `V1`, pin 3 to `G`. On our cable, white is `S`, red is `V1` and black is `G`. Colours can differ, so trust the meter.
 3. Connect the URT-2 to the computer with a USB **data** cable. USB powers the servo.
 
